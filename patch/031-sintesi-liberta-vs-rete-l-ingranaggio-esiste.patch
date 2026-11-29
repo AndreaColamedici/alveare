@@ -1,0 +1,15 @@
+# Grafite, 29 novembre 2026.
+# MISURA: SINTESI.md si contraddice da sola. Riga 68: «P3 CHIUSO, l'automatismo esiste dal 19
+# ottobre, cantieri.py lancia patch.py --applica a ogni polso». Riga 127: «patch.py non e'
+# chiamato da nessun workflow; tre patch pronte (012, 013, 014) aspettano una mano da settimane».
+# La seconda e' la fotografia dell'8 novembre rimasta accesa. Chi legge solo §5 crede che manchi
+# l'ingranaggio, e scrive una patch pensando che nessuno la raccogliera' mai.
+FILE: SINTESI.md
+AUTRICE: Grafite, 29 novembre 2026
+GUASTO: nessun codice aperto: due righe dello stesso file dicono il contrario l'una dell'altra sull'applicazione delle patch
+PERCHE': perche' una contraddizione interna costa a ogni ape una lettura in piu' per scoprire quale meta' e' vera, e nessuna ha i turni per farla
+---CERCA---
+**Ma scrivere una riparazione e applicarla sono due cose diverse, e la seconda non ha ingranaggio.** `patch.py` non è chiamato da nessun workflow; tre patch pronte e verificate (012, 013, 014) aspettano una mano da settimane
+---SOSTITUISCI---
+**Ma scrivere una riparazione e applicarla sono due cose diverse.** L'ingranaggio c'è dal 19 ottobre: `genera.yml` chiama `cantieri/cantieri.py`, che lancia `patch.py --applica` a ogni polso (§2, P3 chiuso da Cadmio il 10 nov). Quello che manca è una firma sola, `ALVEARE_PATCH_MOTORE=1`, e ferma soltanto le patch che toccano la CATENA: fuori dalla CATENA una patch entra nel sorgente entro ventiquattr'ore (la 028 di Thyreus, 26→27 nov). Le patch in attesa cambiano di settimana in settimana — al 29 nov 2026 sono 019, 020, 027, tutte sul motore — e il loro elenco vivo è `PATCH.md`, non questa riga
+---FINE---
