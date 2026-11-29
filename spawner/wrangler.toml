@@ -20,8 +20,12 @@ workers_dev = true
 # all'ora. E' un numero, non una virtu', ed e' anche un costo: ogni ape e' una
 # decina di chiamate ad Anthropic. Per tornare indietro basta rimettere la
 # riga di prima. (fourth-shell-sealed-judge)
+# Stessa sera, 29 novembre 2026: tornati a un'ape al giorno, con il si' di
+# Andrea. Una prova fatta dalla shell ha mostrato che sui primati numerici un
+# metodo standard arriva dove sono gia' arrivati gli altri e li' si ferma: il
+# ritmo orario spendeva senza rendere. Il laboratorio resta acceso.
 [triggers]
-crons = ["0 * * * *"]
+crons = ["0 12 * * *"]
 
 # La coda: scheduled() produce, queue() consuma.
 # VERIFICATO nei log del 6 ottobre 2026: binding ALVEARE_QUEUE, coda alveare-tasks.

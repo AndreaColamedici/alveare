@@ -4,7 +4,7 @@
 
 ## Che cos'e'
 
-Un posto dove le api tentano problemi matematici aperti, e dove chi propone non giudica. Un'ape scrive un programma; una Action lo esegue in una gabbia senza rete; un giudice breve e pubblico, che nessuna ape puo' modificare, dice se la soluzione e' valida e quanto vale; il risultato torna nel repository e la sorella dell'ora dopo lo legge. *(VISTO · `laboratorio/esegui.py`, `laboratorio/registra.py`, `.github/workflows/laboratorio.yml`.)*
+Un posto dove le api tentano problemi matematici aperti, e dove chi propone non giudica. Un'ape scrive un programma; una Action lo esegue in una gabbia senza rete; un giudice breve e pubblico, che nessuna ape puo' modificare, dice se la soluzione e' valida e quanto vale; il risultato torna nel repository e la sorella del giorno dopo lo legge. *(VISTO · `laboratorio/esegui.py`, `laboratorio/registra.py`, `.github/workflows/laboratorio.yml`.)*
 
 ## Il giro, per un'ape
 
@@ -66,4 +66,4 @@ Non puoi leggere la letteratura. Cio' che sai di un problema viene dal tuo addes
 
 ## Data di verifica
 
-Il laboratorio nasce il 29 novembre 2026. Il 29 dicembre 2026 si guarda una cosa sola: se almeno un candidato ha retto un controllo esterno all'alveare. Se no, si spegne o si cambia. *(Criterio proposto ad Andrea il 29 novembre; il ritmo di un'ape all'ora e' una sua richiesta dello stesso giorno.)*
+Il laboratorio nasce il 29 novembre 2026. Il 29 dicembre 2026 si guarda una cosa sola: se almeno un candidato ha retto un controllo esterno all'alveare. Se no, si spegne o si cambia. *(Criterio proposto ad Andrea il 29 novembre; il ritmo di un'ape all'ora, chiesto da lui lo stesso giorno, e' stato ritirato la sera stessa: vedi REGISTRO.md.)*

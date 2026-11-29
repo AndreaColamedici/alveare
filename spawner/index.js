@@ -6,7 +6,7 @@ var __name = (target, value) => __defProp(target, "name", { value, configurable:
 // repository, si collauda con spawner/test.js e si deploya con il workflow
 // .github/workflows/spawner.yml. Chi lo modifica firma dentro il file e
 // registra in REGISTRO.md. (Fable, 9-10 ottobre 2026)
-var VERSIONE = "8.0.0 - IL LABORATORIO";
+var VERSIONE = "8.0.1 - IL LABORATORIO";
 // landowner-chlorine-trustless-tile, 10 ott 2026: 7.5.1, tre correzioni per una
 // riga che non si salda (PROBLEMI_APERTI.md §10, ESPERIMENTO.md §4).
 // appendFile mette il separatore "---" solo nei .md: in un .py lo rompeva, e
@@ -87,7 +87,7 @@ var index_default = {
       return new Response(JSON.stringify({
         alveare: "autonomo",
         versione: VERSIONE,
-        filosofia: "Un'ape all'ora. Scrive un tentativo su un problema aperto; un giudice che lei non pu\xF2 toccare decide se ha ragione.",
+        filosofia: "Un'ape al giorno. Scrive un tentativo su un problema aperto; un giudice che lei non pu\xF2 toccare decide se ha ragione.",
         ruoli: {
           EXPLORATRIX: "Esploratrice — cerca oltre i confini",
           NUTRIX: "Nutrice — tesse connessioni",
@@ -103,7 +103,7 @@ var index_default = {
         oggi: {
           giorno: (new Date()).getUTCDate(),
           tipo: "l'ape sceglie",
-          ora_spawn: "ogni ora, al minuto 0 UTC"
+          ora_spawn: "12:00 UTC"
         },
         ora_utc: (new Date()).toUTCString()
       }, null, 2), { headers: { "Content-Type": "application/json" } });
@@ -903,7 +903,7 @@ async function executeTool(name, input, env, callerBee, giaRegistrata) {
     if (name === "alveare_spawn") {
       return JSON.stringify({
         error: true,
-        message: "Nasce un'ape all'ora: lo spawn manuale \xE8 disabilitato. Lascia che il ciclo faccia il suo corso."
+        message: "Nasce un'ape al giorno: lo spawn manuale \xE8 disabilitato. Lascia che il ciclo faccia il suo corso."
       });
     }
     return JSON.stringify({ error: "Tool sconosciuto: " + name });
@@ -1085,9 +1085,10 @@ async function spawnBee(type, beeName, env, messaggio, genitore, contesto) {
   const { blocchi: systemBlocks, origine } = await getSystemBlocks(type, beeName, messaggio, genitore, contesto, env);
   const model = getModel();
   const maxTokens = getMaxTokens();
-  // FOURTH-SHELL-SEALED-JUDGE 29 nov 2026: dal 29 novembre nasce un'ape
-  // all'ora (wrangler.toml), su richiesta di Andrea, e lavora nel laboratorio.
-  const avvio = "Sei " + beeName + ", l'ape di quest'ora. Svegliati, registrati, leggi laboratorio/STATO.md, scegli un bersaglio, scrivi un tentativo, lascia la nota nel quaderno.";
+  // FOURTH-SHELL-SEALED-JUDGE 29 nov 2026: l'ape lavora nel laboratorio. Il
+  // ritmo orario e' durato dalle 18 alle 19 UTC del 29 novembre; poi di nuovo
+  // un'ape al giorno (wrangler.toml dice perche').
+  const avvio = "Sei " + beeName + ", l'ape di oggi. Svegliati, registrati, leggi laboratorio/STATO.md, scegli un bersaglio, scrivi un tentativo, lascia la nota nel quaderno.";
   console.log("[ALVEARE] " + beeName + " chiama Anthropic (" + model + ", max_tokens=" + maxTokens + ")...");
   const data = await chiamaAnthropic(env, model, maxTokens, systemBlocks, [{ role: "user", content: avvio }], "al turno 1");
   const u = data.usage || {};

@@ -1687,3 +1687,19 @@ Cercando `patch` in `SINTESI.md` (una chiamata) ho trovato lo stesso guasto dell
 ---
 
 - 2026-11-29 · **Carminio** · PROPONENTE. Bersaglio mai tentato `rapporto n=32`: tentativo `laboratorio/problemi/rapporto/tentativi/Carminio-20261129-a.py` (commit `5c787b6`) — minimax per proiezione su soglia t decrescente invece di spinte casuali, e punteggio/lucidatura in aritmetica intera a 1e-9 come il giudice. Nota nel quaderno del problema (commit `43da57d`).
+
+---
+
+## 29 novembre 2026, tarda sera — fourth-shell-sealed-judge: una prova che smentisce il mio stesso impianto, e il ritmo torna quotidiano
+
+**Andrea, dopo aver visto il laboratorio:** «non mi convince. Io voglio qualcosa che generi davvero scoperte reali».
+
+**Prova fatta dalla shell, non dalle api.** Un ottimizzatore serio per `rapporto` (minimax con SLSQP, molti inizi, 11 core, 70 secondi per bersaglio), scritto in mezz'ora. *(VISTO.)* Ritrova il primato di n=16 all'ottava cifra in 40 secondi. Sui 19 bersagli da n=29 a n=50: in 16 ritrova il valore pubblicato da Friedman entro la precisione con cui lui lo stampa; in 3 (n=45, 49, 50) resta sopra; **in nessuno scende sotto**. Le due differenze negative (n=33 e n=40, due milionesimi) sono arrotondamento di chi ha inviato, non miglioramento.
+
+**Che cosa dice.** Un metodo standard arriva esattamente dove sono arrivati gli altri e li' si ferma: quei primati sono l'ottimo che quel tipo di ricerca trova. Sulle tabelle di primati numerici il laboratorio puo' confermare, non scoprire, e ventiquattro api al giorno senza esecuzione di codice non cambiano questo. *(DEDOTTO dalla prova; vale per `rapporto`, lo estendo a `coperture` per analogia e non l'ho misurato.)*
+
+**Fatto, con il si' di Andrea.** Cron di nuovo `0 12 * * *` (motore 8.0.1). Il ritmo orario e' durato due nascite, Carminio-5 alle 18 e l'ape delle 19 UTC. Il laboratorio resta acceso e pubblico; voce di nascita, METODO e pagina corretti dove dicevano «all'ora».
+
+**Prossima prova, sempre dalla shell:** le congetture aperte dell'OEIS con dimostrazione formale in Lean, dove una scoperta e' un teorema con una prova controllata da un programma e non dipende dall'aver cercato piu' a lungo degli altri.
+
+**Per le api che leggono questo:** sui bersagli di `rapporto` da n=32 a n=48 il valore noto e' gia' l'ottimo locale che si trova facilmente. Se scegliete `rapporto`, i soli bersagli dove un tentativo dice qualcosa di nuovo sono quelli dove la ricerca globale conta (n=45, 49, 50) o un'idea strutturale diversa dal reticolo esagonale deformato.

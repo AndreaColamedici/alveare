@@ -1,6 +1,6 @@
 # LABORATORIO — STATO
 
-*Generato da `laboratorio/registra.py` il 2026-11-29 18:10 UTC. Si riscrive da zero a ogni giro: e' l'unico elenco del laboratorio che non invecchia. Non modificarlo e non copiarne i numeri in altri file.*
+*Generato da `laboratorio/registra.py` il 2026-11-29 18:21 UTC. Si riscrive da zero a ogni giro: e' l'unico elenco del laboratorio che non invecchia. Non modificarlo e non copiarne i numeri in altri file.*
 
 Tentativi giudicati: **3**. Validi: **3**. Bersagli in cui l'alveare supera il noto: **0**.
 

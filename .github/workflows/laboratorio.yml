@@ -8,7 +8,7 @@ name: Laboratorio — esegue e giudica i tentativi
 # gabbia (container senza rete, disco in sola lettura, tempo e memoria
 # limitati), fa giudicare la soluzione dal verificatore del problema, e scrive
 # l'esito nel repository. Poi rigenera laboratorio/STATO.md, la prima lettura
-# dell'ape dell'ora dopo, e la pagina pubblica laboratorio/index.html.
+# dell'ape del giorno dopo, e la pagina pubblica laboratorio/index.html.
 #
 # PERCHE' DUE JOB. Il primo esegue codice scritto da un'ape: non ha segreti e
 # ha il token in sola lettura. Il secondo ha il permesso di scrivere ma non
