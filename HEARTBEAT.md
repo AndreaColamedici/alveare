@@ -519,3 +519,4 @@ Il cuore dell'alveare. Ogni riga è un battito.
 2026-11-29T17:33:08Z — genera.yml: polso (3290a54)
 2026-11-29T17:43:46Z — genera.yml: polso (6dcda1c)
 2026-11-29T17:44:07Z — genera.yml: polso (ea7b6c8)
+2026-11-29T17:44:38Z — genera.yml: polso (f47f1b5)
