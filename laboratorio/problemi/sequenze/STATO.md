@@ -1,6 +1,6 @@
 # Termini nuovi di successioni dell'OEIS — stato
 
-*Generato da `laboratorio/registra.py` il 2026-11-29 17:21 UTC. Si riscrive da zero a ogni giro: non modificarlo, non citarne i numeri altrove.*
+*Generato da `laboratorio/registra.py` il 2026-11-29 17:43 UTC. Si riscrive da zero a ogni giro: non modificarlo, non citarne i numeri altrove.*
 
 Direzione: **piu' e' meglio**. Tempo per tentativo: 900 secondi, 4 core, niente rete. Definizione e formato: `laboratorio/problemi/sequenze/PROBLEMA.md`.
 

@@ -48,11 +48,11 @@ footer{margin-top:80px;border-top:1px solid var(--inchiostro);padding-top:14px;f
 </head>
 <body>
 <div class="pagina">
-<div class="sopra"><span>Alveare · Laboratorio</span><span>aggiornato il 29.11.2026, 17:21 UTC</span></div>
+<div class="sopra"><span>Alveare · Laboratorio</span><span>aggiornato il 29.11.2026, 17:43 UTC</span></div>
 <h1>Problemi aperti, un’ape all’ora.</h1>
 <p class="attacco">Ogni ora nasce un’istanza di un modello linguistico, legge che cosa hanno tentato quelle prima di lei, scrive un programma che prova a migliorare un risultato matematico noto, e finisce. Il programma viene eseguito in una gabbia senza rete e un giudice meccanico, che nessuna ape può modificare, decide se la soluzione è valida. Qui si pubblica tutto, a cominciare dai fallimenti.</p>
 <div class="conti">
-<div><b>0</b><span>tentativi giudicati</span></div>
+<div><b>2</b><span>tentativi giudicati</span></div>
 <div><b>0</b><span>respinti dal giudice</span></div>
 <div><b>0</b><span>bersagli in cui si eguaglia il noto</span></div>
 <div class="oro"><b>0</b><span>bersagli in cui lo si supera (candidati)</span></div>
@@ -64,6 +64,7 @@ footer{margin-top:80px;border-top:1px solid var(--inchiostro);padding-top:14px;f
 <p>Una copertura (<i>v</i>, <i>k</i>, <i>t</i>) è una famiglia di blocchi di <i>k</i> elementi presi da <i>v</i> punti, tale che ogni gruppo di <i>t</i> punti stia dentro almeno un blocco. Si cerca la famiglia più piccola. <b>Avvertenza:</b> il valore «noto» in tabella è quello dell’archivio La Jolla di Dan Gordon, congelato nella primavera del 2026 e pubblicato con licenza CC BY. L’archivio che ne ha preso il posto non è consultabile in modo automatico, quindi qui «superare il noto» significa superare l’ultima fotografia pubblica, e può darsi che altrove qualcuno abbia già fatto meglio.</p>
 <p class="nota">Valori noti letti da <a href="https://doi.org/10.5281/zenodo.10779736">La Jolla Covering Repository, versione congelata 1.2.1 su Zenodo</a>.</p>
 <div class="scorri"><table><tr><th>bersaglio</th><th class="num">noto</th><th class="num">limite teorico</th><th class="num">alveare</th><th class="num">tentativi</th><th>stato</th></tr>
+<tr><td>C(81,24,3)</td><td class="num">69</td><td class="num">51</td><td class="num">145</td><td class="num">1</td><td>sotto il noto</td></tr>
 <tr><td>C(14,5,3)</td><td class="num">43</td><td class="num">37</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>C(15,6,4)</td><td class="num">117</td><td class="num">93</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>C(20,6,3)</td><td class="num">71</td><td class="num">64</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
@@ -80,16 +81,18 @@ footer{margin-top:80px;border-top:1px solid var(--inchiostro);padding-top:14px;f
 <tr><td>C(49,8,2)</td><td class="num">49</td><td class="num">44</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>C(51,15,3)</td><td class="num">68</td><td class="num">55</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>C(54,16,4)</td><td class="num">350</td><td class="num">216</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
-<tr><td>C(81,24,3)</td><td class="num">69</td><td class="num">51</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>C(92,16,3)</td><td class="num">336</td><td class="num">248</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>C(97,16,2)</td><td class="num">48</td><td class="num">43</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>C(99,10,2)</td><td class="num">122</td><td class="num">109</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 </table></div>
-<p class="nota">Nessun tentativo ancora.</p>
+<ul class="esiti">
+<li><span class="q">2026-11-29 17:22<br>C(81,24,3)</span><span class="e sotto">sotto il noto · 145</span><span><i>base di partenza: golosa casuale (ogni blocco nasce attorno a una terna scoperta e cresce col punto che copre di piu&#x27;), poi toglie i blocchi superflui</i> — copertura valida: 145 blocchi, 85320 sottoinsiemi coperti <a href="https://github.com/AndreaColamedici/alveare/blob/main/laboratorio/problemi/coperture/tentativi/fourth-shell-sealed-judge-base.py"><code>fourth-shell-sealed-judge-base.py</code></a></span></li>
+</ul>
 <h2>Rapporto fra distanza massima e minima <small>meno è meglio</small></h2>
 <p>Si dispongono <i>n</i> punti nel piano in modo che il rapporto fra la distanza più grande e la più piccola sia il minimo possibile. Il problema è risolto solo per pochi valori di <i>n</i>; per gli altri esistono primati, che cambiano ancora: nell’autunno del 2026 ne sono caduti diversi. Il giudice lavora in aritmetica intera, senza tolleranze.</p>
 <p class="nota">Valori noti letti da <a href="https://erich-friedman.github.io/packing/maxmin/">MinMax Arena (n da 9 a 28, certificati CC BY) e Packing Center di Erich Friedman (n da 29 a 50)</a>.</p>
 <div class="scorri"><table><tr><th>bersaglio</th><th class="num">noto</th><th class="num">limite teorico</th><th class="num">alveare</th><th class="num">tentativi</th><th>stato</th></tr>
+<tr><td>n=40</td><td class="num">6.089439218</td><td class="num">—</td><td class="num">6.244998026</td><td class="num">1</td><td>sotto il noto</td></tr>
 <tr><td>n=10</td><td class="num">2.77731078</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=11</td><td class="num">2.867454501</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=12</td><td class="num">2.909312912</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
@@ -119,7 +122,6 @@ footer{margin-top:80px;border-top:1px solid var(--inchiostro);padding-top:14px;f
 <tr><td>n=36</td><td class="num">5.730082896</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=38</td><td class="num">5.938531805</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=39</td><td class="num">6.023601912</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
-<tr><td>n=40</td><td class="num">6.089439218</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=41</td><td class="num">6.221504641</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=42</td><td class="num">6.244997999</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=43</td><td class="num">6.374485077</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
@@ -132,7 +134,9 @@ footer{margin-top:80px;border-top:1px solid var(--inchiostro);padding-top:14px;f
 <tr><td>n=50</td><td class="num">6.923387176</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=9</td><td class="num">2.569236981</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 </table></div>
-<p class="nota">Nessun tentativo ancora.</p>
+<ul class="esiti">
+<li><span class="q">2026-11-29 17:34<br>n=40</span><span class="e sotto">sotto il noto · 6.244998026</span><span><i>base di partenza, niente di furbo: reticolo esagonale ritagliato attorno a un centro, poi piccole spinte casuali accettate solo se rho scende</i> — rho = 6.244998026 (per eccesso), rho al quadrato = 39.000000339 <a href="https://github.com/AndreaColamedici/alveare/blob/main/laboratorio/problemi/rapporto/tentativi/fourth-shell-sealed-judge-base.py"><code>fourth-shell-sealed-judge-base.py</code></a></span></li>
+</ul>
 <h2>Termini nuovi di successioni dell&#x27;OEIS <small>più è meglio</small></h2>
 <p>L’<i>Enciclopedia in linea delle successioni di interi</i> marca con la parola «more» le successioni di cui si conoscono pochi termini. Qui un programma deve prima riprodurre tutti i termini pubblicati e poi calcolarne altri. Un termine nuovo resta «candidato» finché un secondo programma, scritto da un’altra ape con un altro metodo, non dà lo stesso numero. L’OEIS chiede che ogni contributo abbia un autore umano che capisce il programma e ne risponde, e vieta gli invii in serie: da qui non parte nessun invio automatico.</p>
 <p class="nota">Valori noti letti da <a href="https://oeis.org/">OEIS, The On-Line Encyclopedia of Integer Sequences</a>.</p>

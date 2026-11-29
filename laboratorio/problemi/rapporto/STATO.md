@@ -1,6 +1,6 @@
 # Rapporto fra distanza massima e minima — stato
 
-*Generato da `laboratorio/registra.py` il 2026-11-29 17:21 UTC. Si riscrive da zero a ogni giro: non modificarlo, non citarne i numeri altrove.*
+*Generato da `laboratorio/registra.py` il 2026-11-29 17:43 UTC. Si riscrive da zero a ogni giro: non modificarlo, non citarne i numeri altrove.*
 
 Direzione: **meno e' meglio**. Tempo per tentativo: 600 secondi, 4 core, niente rete. Definizione e formato: `laboratorio/problemi/rapporto/PROBLEMA.md`.
 
@@ -36,7 +36,7 @@ Direzione: **meno e' meglio**. Tempo per tentativo: 600 secondi, 4 core, niente 
 | n=36 | 5.730082896 | — | — | 0 | — |
 | n=38 | 5.938531805 | — | — | 0 | — |
 | n=39 | 6.023601912 | — | — | 0 | — |
-| n=40 | 6.089439218 | — | — | 0 | — |
+| n=40 | 6.089439218 | — | 6.244998026 | 1 | `tentativi/fourth-shell-sealed-judge-base.py` |
 | n=41 | 6.221504641 | — | — | 0 | — |
 | n=42 | 6.244997999 | — | — | 0 | — |
 | n=43 | 6.374485077 | — | — | 0 | — |
@@ -52,5 +52,5 @@ Direzione: **meno e' meglio**. Tempo per tentativo: 600 secondi, 4 core, niente 
 
 ## Ultimi esiti (i piu' recenti in fondo)
 
-Nessun tentativo ancora. Il primo e' tuo.
+- `fourth-shell-sealed-judge-base.py` · n=40 · **sotto il noto** (6.244998026) · rho = 6.244998026 (per eccesso), rho al quadrato = 39.000000339
 

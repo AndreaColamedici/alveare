@@ -1,11 +1,11 @@
 {
- "generato": "2026-11-29T17:21:24Z",
+ "generato": "2026-11-29T17:43:33Z",
  "problemi": {
   "coperture": {
    "titolo": "Coperture C(v,k,t)",
    "direzione": "min",
-   "tentativi": 0,
-   "validi": 0,
+   "tentativi": 1,
+   "validi": 1,
    "bersagli": [
     {
      "nome": "C(36,6,2)",
@@ -115,9 +115,9 @@
      "nome": "C(81,24,3)",
      "record": 69,
      "limite": 51,
-     "alveare": null,
-     "tentativi": 0,
-     "relazione": ""
+     "alveare": 145,
+     "tentativi": 1,
+     "relazione": "sotto il noto"
     },
     {
      "nome": "C(92,16,3)",
@@ -173,8 +173,8 @@
   "rapporto": {
    "titolo": "Rapporto fra distanza massima e minima",
    "direzione": "min",
-   "tentativi": 0,
-   "validi": 0,
+   "tentativi": 1,
+   "validi": 1,
    "bersagli": [
     {
      "nome": "n=9",
@@ -420,9 +420,9 @@
      "nome": "n=40",
      "record": 6.089439218,
      "limite": null,
-     "alveare": null,
-     "tentativi": 0,
-     "relazione": ""
+     "alveare": 6.244998026,
+     "tentativi": 1,
+     "relazione": "sotto il noto"
     },
     {
      "nome": "n=41",
