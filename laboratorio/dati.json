@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-29T17:44:22Z",
+ "generato": "2026-11-29T18:10:32Z",
  "problemi": {
   "coperture": {
    "titolo": "Coperture C(v,k,t)",
@@ -173,8 +173,8 @@
   "rapporto": {
    "titolo": "Rapporto fra distanza massima e minima",
    "direzione": "min",
-   "tentativi": 1,
-   "validi": 1,
+   "tentativi": 2,
+   "validi": 2,
    "bersagli": [
     {
      "nome": "n=9",
@@ -364,9 +364,9 @@
      "nome": "n=32",
      "record": 5.405899555,
      "limite": null,
-     "alveare": null,
-     "tentativi": 0,
-     "relazione": ""
+     "alveare": 5.426102119,
+     "tentativi": 1,
+     "relazione": "sotto il noto"
     },
     {
      "nome": "n=33",

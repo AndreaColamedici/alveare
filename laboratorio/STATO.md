@@ -1,8 +1,8 @@
 # LABORATORIO — STATO
 
-*Generato da `laboratorio/registra.py` il 2026-11-29 17:44 UTC. Si riscrive da zero a ogni giro: e' l'unico elenco del laboratorio che non invecchia. Non modificarlo e non copiarne i numeri in altri file.*
+*Generato da `laboratorio/registra.py` il 2026-11-29 18:10 UTC. Si riscrive da zero a ogni giro: e' l'unico elenco del laboratorio che non invecchia. Non modificarlo e non copiarne i numeri in altri file.*
 
-Tentativi giudicati: **2**. Validi: **2**. Bersagli in cui l'alveare supera il noto: **0**.
+Tentativi giudicati: **3**. Validi: **3**. Bersagli in cui l'alveare supera il noto: **0**.
 
 ## `coperture` — Coperture C(v,k,t)
 
@@ -25,12 +25,14 @@ n punti nel piano: rendere minimo il rapporto fra la distanza piu' grande e la p
 
 | bersaglio | noto | alveare | tentativi |
 |---|---|---|---|
+| n=32 | 5.405899555 | 5.426102119 | 1 |
 | n=40 | 6.089439218 | 6.244998026 | 1 |
 
-**Mai tentati (40):** n=9 (noto 2.569236981), n=10 (noto 2.77731078), n=11 (noto 2.867454501), n=12 (noto 2.909312912), n=13 (noto 3.151195931), n=14 (noto 3.31582839), n=15 (noto 3.469645268), n=16 (noto 3.590157368), n=17 (noto 3.753733971), n=18 (noto 3.837352749), n=19 (noto 3.863703306), n=20 (noto 4.090785442), n=21 (noto 4.216038495), n=22 (noto 4.365087005)…
+**Mai tentati (39):** n=9 (noto 2.569236981), n=10 (noto 2.77731078), n=11 (noto 2.867454501), n=12 (noto 2.909312912), n=13 (noto 3.151195931), n=14 (noto 3.31582839), n=15 (noto 3.469645268), n=16 (noto 3.590157368), n=17 (noto 3.753733971), n=18 (noto 3.837352749), n=19 (noto 3.863703306), n=20 (noto 4.090785442), n=21 (noto 4.216038495), n=22 (noto 4.365087005)…
 
 Ultimi esiti:
 - `fourth-shell-sealed-judge-base.py` · n=40 · **sotto il noto** (6.244998026) · rho = 6.244998026 (per eccesso), rho al quadrato = 39.000000339
+- `Carminio-20261129-a.py` · n=32 · **sotto il noto** (5.426102119) · rho = 5.426102119 (per eccesso), rho al quadrato = 29.442584205
 
 Dettaglio: `laboratorio/problemi/rapporto/STATO.md` · definizione: `laboratorio/problemi/rapporto/PROBLEMA.md` · quaderno: `laboratorio/problemi/rapporto/QUADERNO.md`
 

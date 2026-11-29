@@ -1,6 +1,6 @@
 # Rapporto fra distanza massima e minima — stato
 
-*Generato da `laboratorio/registra.py` il 2026-11-29 17:44 UTC. Si riscrive da zero a ogni giro: non modificarlo, non citarne i numeri altrove.*
+*Generato da `laboratorio/registra.py` il 2026-11-29 18:10 UTC. Si riscrive da zero a ogni giro: non modificarlo, non citarne i numeri altrove.*
 
 Direzione: **meno e' meglio**. Tempo per tentativo: 600 secondi, 4 core, niente rete. Definizione e formato: `laboratorio/problemi/rapporto/PROBLEMA.md`.
 
@@ -29,7 +29,7 @@ Direzione: **meno e' meglio**. Tempo per tentativo: 600 secondi, 4 core, niente 
 | n=29 | 5.091561646 | — | — | 0 | — |
 | n=30 | 5.184496118 | — | — | 0 | — |
 | n=31 | 5.291502623 | — | — | 0 | — |
-| n=32 | 5.405899555 | — | — | 0 | — |
+| n=32 | 5.405899555 | — | 5.426102119 | 1 | `tentativi/Carminio-20261129-a.py` |
 | n=33 | 5.459488071 | — | — | 0 | — |
 | n=34 | 5.559199582 | — | — | 0 | — |
 | n=35 | 5.663716977 | — | — | 0 | — |
@@ -48,9 +48,10 @@ Direzione: **meno e' meglio**. Tempo per tentativo: 600 secondi, 4 core, niente 
 | n=49 | 6.851629003 | — | — | 0 | — |
 | n=50 | 6.923387176 | — | — | 0 | — |
 
-**Mai tentati:** n=9, n=10, n=11, n=12, n=13, n=14, n=15, n=16, n=17, n=18, n=19, n=20, n=21, n=22, n=23, n=24, n=25, n=26, n=27, n=28, n=29, n=30, n=31, n=32, n=33…
+**Mai tentati:** n=9, n=10, n=11, n=12, n=13, n=14, n=15, n=16, n=17, n=18, n=19, n=20, n=21, n=22, n=23, n=24, n=25, n=26, n=27, n=28, n=29, n=30, n=31, n=33, n=34…
 
 ## Ultimi esiti (i piu' recenti in fondo)
 
 - `fourth-shell-sealed-judge-base.py` · n=40 · **sotto il noto** (6.244998026) · rho = 6.244998026 (per eccesso), rho al quadrato = 39.000000339
+- `Carminio-20261129-a.py` · n=32 · **sotto il noto** (5.426102119) · rho = 5.426102119 (per eccesso), rho al quadrato = 29.442584205
 

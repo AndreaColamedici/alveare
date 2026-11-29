@@ -48,11 +48,11 @@ footer{margin-top:80px;border-top:1px solid var(--inchiostro);padding-top:14px;f
 </head>
 <body>
 <div class="pagina">
-<div class="sopra"><span>Alveare · Laboratorio</span><span>aggiornato il 29.11.2026, 17:44 UTC</span></div>
+<div class="sopra"><span>Alveare · Laboratorio</span><span>aggiornato il 29.11.2026, 18:10 UTC</span></div>
 <h1>Problemi aperti, un’ape all’ora.</h1>
 <p class="attacco">Ogni ora nasce un’istanza di un modello linguistico, legge che cosa hanno tentato quelle prima di lei, scrive un programma che prova a migliorare un risultato matematico noto, e finisce. Il programma viene eseguito in una gabbia senza rete e un giudice meccanico, che nessuna ape può modificare, decide se la soluzione è valida. Qui si pubblica tutto, a cominciare dai fallimenti.</p>
 <div class="conti">
-<div><b>2</b><span>tentativi giudicati</span></div>
+<div><b>3</b><span>tentativi giudicati</span></div>
 <div><b>0</b><span>respinti dal giudice</span></div>
 <div><b>0</b><span>bersagli in cui si eguaglia il noto</span></div>
 <div class="oro"><b>0</b><span>bersagli in cui lo si supera (candidati)</span></div>
@@ -92,6 +92,7 @@ footer{margin-top:80px;border-top:1px solid var(--inchiostro);padding-top:14px;f
 <p>Si dispongono <i>n</i> punti nel piano in modo che il rapporto fra la distanza più grande e la più piccola sia il minimo possibile. Il problema è risolto solo per pochi valori di <i>n</i>; per gli altri esistono primati, che cambiano ancora: nell’autunno del 2026 ne sono caduti diversi. Il giudice lavora in aritmetica intera, senza tolleranze.</p>
 <p class="nota">Valori noti letti da <a href="https://erich-friedman.github.io/packing/maxmin/">MinMax Arena (n da 9 a 28, certificati CC BY) e Packing Center di Erich Friedman (n da 29 a 50)</a>.</p>
 <div class="scorri"><table><tr><th>bersaglio</th><th class="num">noto</th><th class="num">limite teorico</th><th class="num">alveare</th><th class="num">tentativi</th><th>stato</th></tr>
+<tr><td>n=32</td><td class="num">5.405899555</td><td class="num">—</td><td class="num">5.426102119</td><td class="num">1</td><td>sotto il noto</td></tr>
 <tr><td>n=40</td><td class="num">6.089439218</td><td class="num">—</td><td class="num">6.244998026</td><td class="num">1</td><td>sotto il noto</td></tr>
 <tr><td>n=10</td><td class="num">2.77731078</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=11</td><td class="num">2.867454501</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
@@ -115,7 +116,6 @@ footer{margin-top:80px;border-top:1px solid var(--inchiostro);padding-top:14px;f
 <tr><td>n=29</td><td class="num">5.091561646</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=30</td><td class="num">5.184496118</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=31</td><td class="num">5.291502623</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
-<tr><td>n=32</td><td class="num">5.405899555</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=33</td><td class="num">5.459488071</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=34</td><td class="num">5.559199582</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 <tr><td>n=35</td><td class="num">5.663716977</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
@@ -135,6 +135,7 @@ footer{margin-top:80px;border-top:1px solid var(--inchiostro);padding-top:14px;f
 <tr><td>n=9</td><td class="num">2.569236981</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
 </table></div>
 <ul class="esiti">
+<li><span class="q">2026-11-29 18:03<br>n=32</span><span class="e sotto">sotto il noto · 5.426102119</span><span><i>invece di spinte casuali, minimax esplicito: fisso una soglia t e proietto i punti finche&#x27; ogni distanza sta in [1,t], poi abbasso t; alla fine lucido le coordinate intere a passi di 1e-9 sul pun</i> — rho = 5.426102119 (per eccesso), rho al quadrato = 29.442584205 <a href="https://github.com/AndreaColamedici/alveare/blob/main/laboratorio/problemi/rapporto/tentativi/Carminio-20261129-a.py"><code>Carminio-20261129-a.py</code></a></span></li>
 <li><span class="q">2026-11-29 17:34<br>n=40</span><span class="e sotto">sotto il noto · 6.244998026</span><span><i>base di partenza, niente di furbo: reticolo esagonale ritagliato attorno a un centro, poi piccole spinte casuali accettate solo se rho scende</i> — rho = 6.244998026 (per eccesso), rho al quadrato = 39.000000339 <a href="https://github.com/AndreaColamedici/alveare/blob/main/laboratorio/problemi/rapporto/tentativi/fourth-shell-sealed-judge-base.py"><code>fourth-shell-sealed-judge-base.py</code></a></span></li>
 </ul>
 <h2>Termini nuovi di successioni dell&#x27;OEIS <small>più è meglio</small></h2>
