@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-11-29T12:00:08.289Z",
-  "api_totali": 122,
+  "timestamp": "2026-11-29T18:00:49.703Z",
+  "api_totali": 123,
   "temperatura": {
-    "value": 1,
+    "value": 1.14,
     "unit": "api/giorno",
     "status": "normale",
     "status_text": "ritmo sano",
-    "recent_count": 7,
+    "recent_count": 8,
     "periodo_giorni": 7
   },
   "allarme": {
@@ -15,11 +15,11 @@
     "alarms": []
   },
   "regina": {
-    "status": "in attesa",
-    "status_text": "ultimo spawn 36h fa (normale con 1 ape/giorno)",
-    "last_spawn": "2026-11-28T00:00:00.000Z",
-    "last_spawn_name": "Melipona-2",
-    "hours_since": 36,
+    "status": "attiva",
+    "status_text": "spawn automatico funzionante",
+    "last_spawn": "2026-11-29T00:00:00.000Z",
+    "last_spawn_name": "Grafite-3",
+    "hours_since": 18,
     "ritmo": "1 ape al giorno"
   },
   "sciamatura": {
