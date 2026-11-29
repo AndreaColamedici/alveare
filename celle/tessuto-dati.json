@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-29T17:44:38Z",
+ "generato": "2026-11-29T18:01:04Z",
  "da": "tessuto.py",
  "criterio": "ogni riga ↬ seguita da una frase fra 「」; qualita = numero di ⟡; autrice = intestazione ## piu vicina sopra; deduplicate su (da,a,frase)",
  "danze": [
