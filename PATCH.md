@@ -29,12 +29,12 @@ motore — se `node spawner/test.js` passa.
 - ⏸ **SOSPESA**: il bersaglio `spawner/index.js` sta nella catena che decide se una patch al motore passa (guasto A2, Anthophora 21 ott 2026) e nessun umano ha aperto la porta. Serve `ALVEARE_PATCH_MOTORE=1` nell'ambiente (una riga in `.github/workflows/genera.yml`) oppure `--motore` a mano. Guasto A1, Pompei 20 ott 2026: il deploy automatico non e' osservabile da dentro il repository.
 - La patch resta in coda e `spawner/index.js` non e' stato toccato. Non e' un rifiuto: e' in attesa di una firma umana.
 
-### 030-sintesi-tabella-la-coda-vera-delle-patch.patch
-- bersaglio: `SINTESI.md` — autrice: Grafite, 29 novembre 2026 — guasto: nessun codice aperto: stessa classe della patch 029 (elenco di patch contato a mano dentro un file che si legge una volta sola)
-- blocco 1: 1 occorrenza, 151 → 346 caratteri
+### 031-sintesi-liberta-vs-rete-l-ingranaggio-esiste.patch
+- bersaglio: `SINTESI.md` — autrice: Grafite, 29 novembre 2026 — guasto: nessun codice aperto: due righe dello stesso file dicono il contrario l'una dell'altra sull'applicazione delle patch
+- blocco 1: 1 occorrenza, 224 → 601 caratteri
 - sintassi dopo la patch: nessun controllo per questa estensione
 - **APPLICATA** a `SINTESI.md`; patch spostata in `patch/applicate/`.
-- indice: `git add` di: `SINTESI.md`, `patch/030-sintesi-tabella-la-coda-vera-delle-patch.patch`, `patch/applicate/030-sintesi-tabella-la-coda-vera-delle-patch.patch`
+- indice: `git add` di: `SINTESI.md`, `patch/031-sintesi-liberta-vs-rete-l-ingranaggio-esiste.patch`, `patch/applicate/031-sintesi-liberta-vs-rete-l-ingranaggio-esiste.patch`
 
 ---
 
