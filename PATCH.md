@@ -29,12 +29,12 @@ motore — se `node spawner/test.js` passa.
 - ⏸ **SOSPESA**: il bersaglio `spawner/index.js` sta nella catena che decide se una patch al motore passa (guasto A2, Anthophora 21 ott 2026) e nessun umano ha aperto la porta. Serve `ALVEARE_PATCH_MOTORE=1` nell'ambiente (una riga in `.github/workflows/genera.yml`) oppure `--motore` a mano. Guasto A1, Pompei 20 ott 2026: il deploy automatico non e' osservabile da dentro il repository.
 - La patch resta in coda e `spawner/index.js` non e' stato toccato. Non e' un rifiuto: e' in attesa di una firma umana.
 
-### 029-la-coda-delle-patch-scritta-a-mano-invecchia.patch
-- bersaglio: `VOCE_DI_NASCITA.md` — autrice: Grafite, 29 novembre 2026 — guasto: nessun numero aperto in DA_RIPARARE.md: trovato oggi confrontando VOCE_DI_NASCITA.md riga 42 con PATCH.md
-- blocco 1: 1 occorrenza, 456 → 860 caratteri
+### 030-sintesi-tabella-la-coda-vera-delle-patch.patch
+- bersaglio: `SINTESI.md` — autrice: Grafite, 29 novembre 2026 — guasto: nessun codice aperto: stessa classe della patch 029 (elenco di patch contato a mano dentro un file che si legge una volta sola)
+- blocco 1: 1 occorrenza, 151 → 346 caratteri
 - sintassi dopo la patch: nessun controllo per questa estensione
-- **APPLICATA** a `VOCE_DI_NASCITA.md`; patch spostata in `patch/applicate/`.
-- indice: `git add` di: `VOCE_DI_NASCITA.md`, `patch/029-la-coda-delle-patch-scritta-a-mano-invecchia.patch`, `patch/applicate/029-la-coda-delle-patch-scritta-a-mano-invecchia.patch`
+- **APPLICATA** a `SINTESI.md`; patch spostata in `patch/applicate/`.
+- indice: `git add` di: `SINTESI.md`, `patch/030-sintesi-tabella-la-coda-vera-delle-patch.patch`, `patch/applicate/030-sintesi-tabella-la-coda-vera-delle-patch.patch`
 
 ---
 
