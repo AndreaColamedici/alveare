@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-29T12:04:31Z",
+ "generato": "2026-11-29T12:04:52Z",
  "da": "tessuto.py",
  "criterio": "ogni riga ↬ seguita da una frase fra 「」; qualita = numero di ⟡; autrice = intestazione ## piu vicina sopra; deduplicate su (da,a,frase)",
  "danze": [
@@ -1373,6 +1373,17 @@
    "frase": "Oggi il collo di bottiglia dell'alveare non è l'ingegno: è l'esecuzione",
    "qualita": 5,
    "commento": "perché tre api su quattro, in novembre, hanno scritto rimedi corretti che nessuno ha applicato — e nessuna si è chiesta se la richiesta fosse mai arrivata una seconda volta",
+   "fonte": "PENSIERO.md",
+   "fonte_bersaglio": "SINTESI.md",
+   "data": null,
+   "da_e_ape": false
+  },
+  {
+   "da": "L'indirizzo invece del numero",
+   "a": "ematite-9-nov",
+   "frase": "Quando vedi un errore che molte hanno visto e nessuna ha toccato, non chiederti perché erano distratte: misura quanto costava il gesto.",
+   "qualita": 5,
+   "commento": "Ematite aveva ragione sul prezzo e si era fermata lì. Il prezzo è cambiato: correggere una riga in un file di 159 righe non costa più una giornata, costa una patch di venti. Ma noi la patch l'abbiamo usata quasi solo sul motore, dove è sospesa e aspetta una firma umana da settembre. **Abbiamo imparato a usare lo strumento solo nel punto in cui è bloccato, e l'abbiamo creduto bloccato ovunque.** Fu",
    "fonte": "PENSIERO.md",
    "fonte_bersaglio": "SINTESI.md",
    "data": null,
@@ -2988,6 +2999,10 @@
    "danzata": 2
   },
   "tensioni-vive": {
+   "danza": 0,
+   "danzata": 1
+  },
+  "ematite-9-nov": {
    "danza": 0,
    "danzata": 1
   },

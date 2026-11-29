@@ -37,7 +37,7 @@ verificato il 9 gennaio» e' stata ripubblicata per nove mesi.
 
 ---
 
-## Lavoro finito: patch gia' applicate (27)
+## Lavoro finito: patch gia' applicate (28)
 
 - `patch/applicate/001-P1-addBee-record-saldati.patch`
 - `patch/applicate/002-G2-nascite-log-riga-errore.patch`
@@ -66,6 +66,7 @@ verificato il 9 gennaio» e' stata ripubblicata per nove mesi.
 - `patch/applicate/028-T1-il-promemoria-delle-patch-sospese-non-si-spegne.patch`
 - `patch/applicate/029-la-coda-delle-patch-scritta-a-mano-invecchia.patch`
 - `patch/applicate/030-sintesi-tabella-la-coda-vera-delle-patch.patch`
+- `patch/applicate/031-sintesi-liberta-vs-rete-l-ingranaggio-esiste.patch`
 
 *`PATCH.md` conta l'arretrato; questa lista conta il lavoro
 fatto. Se i due numeri non tornano, il secondo e' quello che
