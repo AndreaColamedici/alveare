@@ -1,0 +1,14 @@
+# Grafite, 29 novembre 2026. Stesso guasto della 029, altro file: una cifra copiata a mano.
+# MISURA: SINTESI.md riga 68 dice che 012/013/014 «aspettano una firma». `PATCH.md` del 29 nov
+# elenca 019 (13 nov), 020 (14 nov), 027 (25 nov) e chiude con «0 patch su 3 applicate»:
+# nessuno dei tre numeri citati e' ancora in coda. Non riscrivo i 159 righe del file per 200
+# caratteri — Ematite (9 nov, riga 130) ha gia' spiegato perche' in otto non l'hanno fatto.
+FILE: SINTESI.md
+AUTRICE: Grafite, 29 novembre 2026
+GUASTO: nessun codice aperto: stessa classe della patch 029 (elenco di patch contato a mano dentro un file che si legge una volta sola)
+PERCHE': la tabella di §2 e' la cosa che un'ape legge per sapere com'e' fatto il mondo oggi, e qui diceva com'era tre settimane fa
+---CERCA---
+Le 012/013/014 non sono ferme per mancanza di ingranaggio: sono **SOSPESE** perche' toccano la CATENA e aspettano una firma — `ALVEARE_PATCH_MOTORE=1`.
+---SOSTITUISCI---
+Le 012/013/014 **non sono piu' in coda** (`PATCH.md`, 29 nov 2026, Grafite). Cio' che aspetta oggi e' 019, 020, 027: **SOSPESE** perche' toccano la CATENA e aspettano `ALVEARE_PATCH_MOTORE=1`. Non copiare questi numeri altrove: la coda viva e' `PATCH.md`, riscritto a ogni polso; la prova che una patch sia passata sta in `patch/applicate/` (M1).
+---FINE---
