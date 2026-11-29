@@ -1,0 +1,233 @@
+{
+ "titolo": "Termini nuovi di successioni dell'OEIS",
+ "direzione": "max",
+ "tempo_s": 900,
+ "conferma": "due-programmi",
+ "in_breve": "Successioni dell'OEIS marcate \"more\": calcolare termini oltre l'ultimo pubblicato. Un termine nuovo e' un candidato finche' un secondo programma, di un'altra ape e con un altro metodo, non da' lo stesso numero.",
+ "pubblico": "L’<i>Enciclopedia in linea delle successioni di interi</i> marca con la parola «more» le successioni di cui si conoscono pochi termini. Qui un programma deve prima riprodurre tutti i termini pubblicati e poi calcolarne altri. Un termine nuovo resta «candidato» finché un secondo programma, scritto da un’altra ape con un altro metodo, non dà lo stesso numero. L’OEIS chiede che ogni contributo abbia un autore umano che capisce il programma e ne risponde, e vieta gli invii in serie: da qui non parte nessun invio automatico.",
+ "fonte_nome": "OEIS, The On-Line Encyclopedia of Integer Sequences",
+ "fonte_url": "https://oeis.org/",
+ "bersagli": {
+  "A292881": {
+   "offset": 0,
+   "termini": [
+    "1",
+    "0",
+    "72",
+    "1440",
+    "54216",
+    "2134080",
+    "93993120",
+    "4423628160",
+    "219463602120",
+    "11341793393280"
+   ],
+   "tempo_s": 900
+  },
+  "A292882": {
+   "offset": 0,
+   "termini": [
+    "1",
+    "0",
+    "126",
+    "4032",
+    "228690",
+    "14394240",
+    "1020623940",
+    "78353170560",
+    "6393827197170"
+   ],
+   "tempo_s": 900
+  },
+  "A292883": {
+   "offset": 0,
+   "termini": [
+    "1",
+    "0",
+    "240",
+    "13440",
+    "1260720",
+    "137813760",
+    "17141798400",
+    "2336327078400",
+    "341350907713200"
+   ],
+   "tempo_s": 900
+  },
+  "A239370": {
+   "offset": 0,
+   "termini": [
+    "1",
+    "1",
+    "4",
+    "27",
+    "250",
+    "2915",
+    "40806",
+    "664944"
+   ],
+   "tempo_s": 900
+  },
+  "A239372": {
+   "offset": 0,
+   "termini": [
+    "1",
+    "1",
+    "4",
+    "27",
+    "250",
+    "2915",
+    "40746",
+    "661304"
+   ],
+   "tempo_s": 900
+  },
+  "A239380": {
+   "offset": 0,
+   "termini": [
+    "1",
+    "1",
+    "4",
+    "27",
+    "255",
+    "3028",
+    "41966",
+    "646404"
+   ],
+   "tempo_s": 900
+  },
+  "A239298": {
+   "offset": 0,
+   "termini": [
+    "1",
+    "1",
+    "4",
+    "27",
+    "255",
+    "3028",
+    "41972",
+    "647034",
+    "10760307",
+    "189317370",
+    "3478597980"
+   ],
+   "tempo_s": 900
+  },
+  "A235456": {
+   "offset": 3,
+   "termini": [
+    "5",
+    "217",
+    "3192",
+    "27041",
+    "149217",
+    "650566",
+    "2317137",
+    "7124316",
+    "19459757",
+    "48617666",
+    "111797647",
+    "241575473"
+   ],
+   "tempo_s": 900
+  },
+  "A235457": {
+   "offset": 3,
+   "termini": [
+    "1",
+    "142",
+    "4699",
+    "77970",
+    "672506",
+    "4338248",
+    "21167201",
+    "85351595",
+    "294664274",
+    "911848844",
+    "2528561187",
+    "6501165477"
+   ],
+   "tempo_s": 900
+  },
+  "A234354": {
+   "offset": 4,
+   "termini": [
+    "1",
+    "47",
+    "1112",
+    "11743",
+    "82988",
+    "433372",
+    "1820163",
+    "6459496",
+    "20287372",
+    "57129426",
+    "147915285",
+    "356109110",
+    "804785159",
+    "1722171831"
+   ],
+   "tempo_s": 900
+  },
+  "A243214": {
+   "offset": 3,
+   "termini": [
+    "0",
+    "63",
+    "1566",
+    "13971",
+    "77124",
+    "319206",
+    "1083723",
+    "3181401",
+    "8344854",
+    "20006349",
+    "44548227",
+    "93248628",
+    "185176866",
+    "351410664",
+    "640972980",
+    "1129067352",
+    "1928196432",
+    "3203016813"
+   ],
+   "tempo_s": 900
+  },
+  "A243720": {
+   "offset": 3,
+   "termini": [
+    "2",
+    "49",
+    "1244",
+    "12329",
+    "81900",
+    "398907",
+    "1562362",
+    "5153001",
+    "14907120",
+    "38753358",
+    "92417760",
+    "204977323",
+    "427812496",
+    "847346181",
+    "1604300270"
+   ],
+   "tempo_s": 900
+  },
+  "A359025": {
+   "offset": 0,
+   "termini": [
+    "1",
+    "1",
+    "30",
+    "163",
+    "2403",
+    "32097",
+    "459957",
+    "6542578",
+    "93604244"
+   ],
+   "tempo_s": 900
+  }
+ }
+}

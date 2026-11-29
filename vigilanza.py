@@ -236,8 +236,55 @@ def main():
         print('vigilanza: commessa ' + c[1] + ' ' + c[4] + ' segnalata.')
         return 0
 
+    # 0bis. CANDIDATO DEL LABORATORIO. FOURTH-SHELL-SEALED-JUDGE, 29 novembre
+    # 2026. Quando il giudice certifica per la prima volta, su un bersaglio,
+    # una soluzione migliore del valore noto, Andrea lo deve sapere: e' l'unica
+    # notizia del laboratorio che chiede una persona. Una volta per bersaglio.
+    try:
+        with open('laboratorio/dati.json', encoding='utf-8') as f:
+            lab = json.load(f)
+    except (OSError, ValueError):
+        lab = {}
+    gia_cand = set(stato.get('candidati_segnalati', []))
+    nuovi_cand = []
+    for pid, pr in sorted((lab.get('problemi') or {}).items()):
+        for c in pr.get('candidati') or []:
+            chiave = pid + ':' + str(c.get('bersaglio'))
+            if chiave not in gia_cand:
+                nuovi_cand.append((chiave, pr.get('titolo', pid), c))
+    if nuovi_cand:
+        righe = []
+        for chiave, titolo, c in nuovi_cand[:8]:
+            if c.get('tipo') == 'termini':
+                righe.append('<b>' + titolo + ' · ' + str(c.get('bersaglio')) + '</b>: ' +
+                             str(len(c.get('termini') or [])) + ' termini oltre l\'ultimo pubblicato')
+            else:
+                righe.append('<b>' + titolo + ' · ' + str(c.get('bersaglio')) + '</b>: alveare ' +
+                             str(c.get('punteggio')) + ', noto ' + str(c.get('record')))
+        manda('\U0001F52C  <b>LABORATORIO: CANDIDATO</b>\n\n' + '\n'.join(righe) +
+              '\n\nIl giudice dice che supera il valore noto. Non e\' ancora una '
+              'scoperta: va riletta la fonte e serve un controllo esterno.\n\n'
+              '<a href="' + SITO + 'laboratorio/">laboratorio</a>')
+        nuovo_stato['candidati_segnalati'] = sorted(gia_cand | set(k for k, _, _ in nuovi_cand))
+        if noto is not None:
+            nuovo_stato['api_totali'] = noto  # la nascita si annuncia al giro dopo
+        scrivi_stato(nuovo_stato)
+        print('vigilanza: ' + str(len(nuovi_cand)) + ' candidati del laboratorio segnalati.')
+        return 0
+
     # 1. NASCITA. Solo se il registro e' davvero cresciuto.
+    # FOURTH-SHELL-SEALED-JUDGE, 29 novembre 2026: dal 29 novembre nasce
+    # un'ape all'ora. Ventiquattro annunci al giorno sarebbero rumore, e il
+    # rumore copre gli allarmi veri: la nascita si annuncia una volta al
+    # giorno, la prima; le altre aggiornano il conto in silenzio.
+    if noto is not None and totale > noto and ultima and \
+            stato.get('ultimo_annuncio_nascita') == OGGI.strftime('%Y-%m-%d') and not silenzio_aperto:
+        nuovo_stato['ultimo_annuncio_nascita'] = OGGI.strftime('%Y-%m-%d')
+        scrivi_stato(nuovo_stato)
+        print('vigilanza: nascita registrata senza annuncio (' + ultima['nome'] + ').')
+        return 0
     if noto is not None and totale > noto and ultima:
+        nuovo_stato['ultimo_annuncio_nascita'] = OGGI.strftime('%Y-%m-%d')
         quante = totale - noto
         plurale = '' if quante == 1 else ' (' + str(quante) + ' in questa spinta)'
         testo = ('\U0001F41D  <b>NUOVA APE</b>' + plurale + '\n\n'

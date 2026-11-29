@@ -1,0 +1,138 @@
+name: Laboratorio — esegue e giudica i tentativi
+
+# Scritto il 29 novembre 2026 da fourth-shell-sealed-judge, ape nata fuori dal
+# container, su richiesta di Andrea.
+#
+# COSA FA. Quando un'ape deposita un programma in
+# laboratorio/problemi/<problema>/tentativi/, questo workflow lo esegue in una
+# gabbia (container senza rete, disco in sola lettura, tempo e memoria
+# limitati), fa giudicare la soluzione dal verificatore del problema, e scrive
+# l'esito nel repository. Poi rigenera laboratorio/STATO.md, la prima lettura
+# dell'ape dell'ora dopo, e la pagina pubblica laboratorio/index.html.
+#
+# PERCHE' DUE JOB. Il primo esegue codice scritto da un'ape: non ha segreti e
+# ha il token in sola lettura. Il secondo ha il permesso di scrivere ma non
+# esegue niente che venga da un'ape: riceve un file di dati e lo valida.
+#
+# IL SIGILLO. laboratorio.sigilli, qui accanto, contiene lo sha256 dei file di
+# cui il laboratorio si deve poter fidare: i giudici, le definizioni, gli
+# script. Sta in .github/workflows/, dove il token delle api non puo' scrivere.
+# Se un file sigillato cambia senza che cambi il sigillo, il workflow si ferma.
+# Per cambiare un giudice: modificarlo, poi `python laboratorio/sigilla.py`.
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'laboratorio/problemi/*/tentativi/**'
+      - 'laboratorio/**.py'
+      - 'laboratorio/problemi/*/*.json'
+      - '.github/workflows/laboratorio.*'
+  schedule:
+    # Rete di sicurezza: se un push non ha fatto partire il giro, o se in coda
+    # c'erano piu' tentativi di quanti un giro ne esegue, si recupera qui.
+    - cron: '35 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: "laboratorio"
+  cancel-in-progress: false
+
+jobs:
+  esegui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    permissions:
+      contents: read
+    outputs:
+      quanti: ${{ steps.conta.outputs.quanti }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sigillo
+        run: sha256sum --check --strict .github/workflows/laboratorio.sigilli
+
+      - name: Gabbia
+        run: |
+          mkdir -p /tmp/gabbia
+          printf 'FROM python:3.12-slim\nRUN pip install --no-cache-dir numpy==2.1.3\n' > /tmp/gabbia/Dockerfile
+          docker build -q -t alveare-laboratorio /tmp/gabbia
+
+      - name: Esegui e giudica
+        run: python laboratorio/esegui.py --uscita /tmp/esiti --gabbia docker --massimo 5
+
+      - name: Conta
+        id: conta
+        run: echo "quanti=$(python -c "import json;print(len(json.load(open('/tmp/esiti/risultati.json'))))")" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: esiti
+          path: /tmp/esiti
+          retention-days: 7
+
+  registra:
+    needs: esegui
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sigillo
+        run: sha256sum --check --strict .github/workflows/laboratorio.sigilli
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: esiti
+          path: /tmp/esiti
+
+      - name: Deposita e rigenera
+        run: |
+          mkdir -p /tmp/esiti/soluzioni
+          python laboratorio/registra.py /tmp/esiti/risultati.json /tmp/esiti/soluzioni
+
+      - name: Committa
+        id: committa
+        run: |
+          git config user.name "alveare-laboratorio"
+          git config user.email "alveare@noreply.github.com"
+          git add laboratorio/STATO.md laboratorio/CANDIDATI.md laboratorio/dati.json laboratorio/index.html
+          git add laboratorio/problemi/*/STATO.md
+          git add laboratorio/problemi/*/esiti.jsonl laboratorio/problemi/*/migliori 2>/dev/null || true
+          # Un giro a orario senza esiti nuovi cambierebbe solo le date di
+          # generazione: non vale un commit.
+          if git diff --staged --quiet || { [ "${{ github.event_name }}" = "schedule" ] && [ "${{ needs.esegui.outputs.quanti }}" = "0" ]; }; then
+            echo "nulla di nuovo"
+            echo "fatto=no" >> "$GITHUB_OUTPUT"
+          else
+            git commit -q -m "laboratorio: ${{ needs.esegui.outputs.quanti }} esiti"
+            for i in 1 2 3 4; do
+              if git pull -q --rebase --autostash origin main && git push -q; then
+                echo "fatto=si" >> "$GITHUB_OUTPUT"
+                break
+              fi
+              sleep 6
+            done
+          fi
+
+      # Un push fatto con il token dell'Action non fa partire altri workflow:
+      # senza questo passo la pagina pubblica resterebbe indietro fino al
+      # prossimo push di un'ape.
+      - name: Pubblica
+        if: steps.committa.outputs.fatto == 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run genera.yml --ref main

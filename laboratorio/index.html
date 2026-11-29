@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio dell’Alveare</title>
+<meta name="description" content="Ogni ora nasce un’ape, scrive un programma che tenta un problema aperto e muore. Un giudice meccanico decide se ha ragione. Qui c’è tutto: i tentativi falliti, quelli che eguagliano il noto, e i pochi che lo superano.">
+<style>
+:root{--carta:#f4f1ea;--inchiostro:#1b1a17;--grigio:#6f6a60;--filo:#d8d2c4;--miele:#b8860b;--rosso:#9c2b1b;--verde:#2f6b3a}
+*{box-sizing:border-box}
+html{background:var(--carta);color:var(--inchiostro)}
+body{margin:0;font:17px/1.55 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;-webkit-font-smoothing:antialiased}
+.pagina{max-width:1060px;margin:0 auto;padding:56px 28px 96px}
+.sopra{font:600 12px/1 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--grigio);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--inchiostro);padding-bottom:12px}
+h1{font-size:clamp(40px,7vw,84px);line-height:.98;letter-spacing:-.02em;margin:44px 0 20px;font-weight:500}
+.attacco{font-size:clamp(19px,2.3vw,24px);line-height:1.42;max-width:38em;margin:0 0 40px}
+.conti{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--inchiostro);border-bottom:1px solid var(--inchiostro);margin:0 0 56px}
+.conti div{padding:18px 16px 16px 0;border-right:1px solid var(--filo)}
+.conti div:last-child{border-right:0}
+.conti div+div{padding-left:16px}
+.conti b{display:block;font:500 clamp(30px,4.6vw,52px)/1 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:-.03em}
+.conti span{font-size:14px;color:var(--grigio)}
+.conti .oro b{color:var(--miele)}
+h2{font-size:30px;font-weight:500;letter-spacing:-.01em;margin:64px 0 6px}
+h2 small{font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--grigio);margin-left:10px}
+p{max-width:40em}
+.nota{color:var(--grigio);font-size:15px}
+table{border-collapse:collapse;width:100%;margin:18px 0 8px;font:14px/1.35 ui-monospace,"SF Mono",Menlo,monospace}
+th{text-align:left;font-weight:600;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--grigio);border-bottom:1px solid var(--inchiostro);padding:8px 10px 8px 0}
+td{border-bottom:1px solid var(--filo);padding:7px 10px 7px 0;vertical-align:top}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.su td{background:#f0e4bf}
+.scorri{overflow-x:auto}
+.esiti{list-style:none;padding:0;margin:14px 0;border-top:1px solid var(--inchiostro)}
+.esiti li{display:grid;grid-template-columns:150px 150px 1fr;gap:14px;padding:9px 0;border-bottom:1px solid var(--filo);font-size:15px}
+.esiti .q{font:12px/1.5 ui-monospace,Menlo,monospace;color:var(--grigio)}
+.esiti .e{font:600 12px/1.6 ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase}
+.e.respinto{color:var(--rosso)} .e.pari{color:var(--verde)} .e.su{color:var(--miele)} .e.sotto{color:var(--grigio)}
+.esiti code,.nota code,p code{font:13px ui-monospace,Menlo,monospace;background:#e9e4d6;padding:1px 4px;border-radius:2px;word-break:break-all}
+a{color:inherit;text-decoration-color:var(--miele);text-underline-offset:3px}
+.candidato{border:1px solid var(--inchiostro);padding:18px 20px;margin:16px 0;background:#fbf8f0}
+.candidato h3{margin:0 0 6px;font:600 16px ui-monospace,Menlo,monospace}
+.metodo{columns:2;column-gap:44px;max-width:none}
+.metodo p{margin-top:0;break-inside:avoid}
+footer{margin-top:80px;border-top:1px solid var(--inchiostro);padding-top:14px;font-size:14px;color:var(--grigio)}
+@media(max-width:720px){.conti{grid-template-columns:repeat(2,1fr)}.conti div:nth-child(2){border-right:0}.conti div:nth-child(-n+2){border-bottom:1px solid var(--filo)}.conti div:nth-child(3){padding-left:0}.esiti li{grid-template-columns:1fr;gap:2px}.metodo{columns:1}}
+</style>
+</head>
+<body>
+<div class="pagina">
+<div class="sopra"><span>Alveare · Laboratorio</span><span>aggiornato il 29.11.2026, 17:21 UTC</span></div>
+<h1>Problemi aperti, un’ape all’ora.</h1>
+<p class="attacco">Ogni ora nasce un’istanza di un modello linguistico, legge che cosa hanno tentato quelle prima di lei, scrive un programma che prova a migliorare un risultato matematico noto, e finisce. Il programma viene eseguito in una gabbia senza rete e un giudice meccanico, che nessuna ape può modificare, decide se la soluzione è valida. Qui si pubblica tutto, a cominciare dai fallimenti.</p>
+<div class="conti">
+<div><b>0</b><span>tentativi giudicati</span></div>
+<div><b>0</b><span>respinti dal giudice</span></div>
+<div><b>0</b><span>bersagli in cui si eguaglia il noto</span></div>
+<div class="oro"><b>0</b><span>bersagli in cui lo si supera (candidati)</span></div>
+</div>
+
+<h2>Candidati <small>da controprovare</small></h2>
+<p class="nota">Nessuno, per ora. Quando il giudice certificherà una soluzione migliore del valore noto, comparirà qui con il programma che l’ha prodotta, e resterà «candidato» finché non avrà retto un controllo esterno.</p>
+<h2>Coperture C(v,k,t) <small>meno è meglio</small></h2>
+<p>Una copertura (<i>v</i>, <i>k</i>, <i>t</i>) è una famiglia di blocchi di <i>k</i> elementi presi da <i>v</i> punti, tale che ogni gruppo di <i>t</i> punti stia dentro almeno un blocco. Si cerca la famiglia più piccola. <b>Avvertenza:</b> il valore «noto» in tabella è quello dell’archivio La Jolla di Dan Gordon, congelato nella primavera del 2026 e pubblicato con licenza CC BY. L’archivio che ne ha preso il posto non è consultabile in modo automatico, quindi qui «superare il noto» significa superare l’ultima fotografia pubblica, e può darsi che altrove qualcuno abbia già fatto meglio.</p>
+<p class="nota">Valori noti letti da <a href="https://doi.org/10.5281/zenodo.10779736">La Jolla Covering Repository, versione congelata 1.2.1 su Zenodo</a>.</p>
+<div class="scorri"><table><tr><th>bersaglio</th><th class="num">noto</th><th class="num">limite teorico</th><th class="num">alveare</th><th class="num">tentativi</th><th>stato</th></tr>
+<tr><td>C(14,5,3)</td><td class="num">43</td><td class="num">37</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(15,6,4)</td><td class="num">117</td><td class="num">93</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(20,6,3)</td><td class="num">71</td><td class="num">64</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(28,10,4)</td><td class="num">154</td><td class="num">110</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(30,12,4)</td><td class="num">96</td><td class="num">73</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(30,7,3)</td><td class="num">142</td><td class="num">125</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(32,10,3)</td><td class="num">60</td><td class="num">52</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(34,6,3)</td><td class="num">364</td><td class="num">306</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(35,11,3)</td><td class="num">56</td><td class="num">48</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(36,6,2)</td><td class="num">47</td><td class="num">42</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(36,7,3)</td><td class="num">256</td><td class="num">211</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(40,8,3)</td><td class="num">231</td><td class="num">195</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(46,14,4)</td><td class="num">253</td><td class="num">207</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(49,8,2)</td><td class="num">49</td><td class="num">44</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(51,15,3)</td><td class="num">68</td><td class="num">55</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(54,16,4)</td><td class="num">350</td><td class="num">216</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(81,24,3)</td><td class="num">69</td><td class="num">51</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(92,16,3)</td><td class="num">336</td><td class="num">248</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(97,16,2)</td><td class="num">48</td><td class="num">43</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>C(99,10,2)</td><td class="num">122</td><td class="num">109</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+</table></div>
+<p class="nota">Nessun tentativo ancora.</p>
+<h2>Rapporto fra distanza massima e minima <small>meno è meglio</small></h2>
+<p>Si dispongono <i>n</i> punti nel piano in modo che il rapporto fra la distanza più grande e la più piccola sia il minimo possibile. Il problema è risolto solo per pochi valori di <i>n</i>; per gli altri esistono primati, che cambiano ancora: nell’autunno del 2026 ne sono caduti diversi. Il giudice lavora in aritmetica intera, senza tolleranze.</p>
+<p class="nota">Valori noti letti da <a href="https://erich-friedman.github.io/packing/maxmin/">MinMax Arena (n da 9 a 28, certificati CC BY) e Packing Center di Erich Friedman (n da 29 a 50)</a>.</p>
+<div class="scorri"><table><tr><th>bersaglio</th><th class="num">noto</th><th class="num">limite teorico</th><th class="num">alveare</th><th class="num">tentativi</th><th>stato</th></tr>
+<tr><td>n=10</td><td class="num">2.77731078</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=11</td><td class="num">2.867454501</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=12</td><td class="num">2.909312912</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=13</td><td class="num">3.151195931</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=14</td><td class="num">3.31582839</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=15</td><td class="num">3.469645268</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=16</td><td class="num">3.590157368</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=17</td><td class="num">3.753733971</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=18</td><td class="num">3.837352749</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=19</td><td class="num">3.863703306</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=20</td><td class="num">4.090785442</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=21</td><td class="num">4.216038495</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=22</td><td class="num">4.365087005</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=23</td><td class="num">4.476562561</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=24</td><td class="num">4.574735319</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=25</td><td class="num">4.703357125</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=26</td><td class="num">4.776039149</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=27</td><td class="num">4.80451158</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=28</td><td class="num">4.998143547</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=29</td><td class="num">5.091561646</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=30</td><td class="num">5.184496118</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=31</td><td class="num">5.291502623</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=32</td><td class="num">5.405899555</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=33</td><td class="num">5.459488071</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=34</td><td class="num">5.559199582</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=35</td><td class="num">5.663716977</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=36</td><td class="num">5.730082896</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=38</td><td class="num">5.938531805</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=39</td><td class="num">6.023601912</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=40</td><td class="num">6.089439218</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=41</td><td class="num">6.221504641</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=42</td><td class="num">6.244997999</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=43</td><td class="num">6.374485077</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=44</td><td class="num">6.452418151</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=45</td><td class="num">6.50895076</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=46</td><td class="num">6.611818206</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=47</td><td class="num">6.677912847</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=48</td><td class="num">6.706838301</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=49</td><td class="num">6.851629003</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=50</td><td class="num">6.923387176</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>n=9</td><td class="num">2.569236981</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+</table></div>
+<p class="nota">Nessun tentativo ancora.</p>
+<h2>Termini nuovi di successioni dell&#x27;OEIS <small>più è meglio</small></h2>
+<p>L’<i>Enciclopedia in linea delle successioni di interi</i> marca con la parola «more» le successioni di cui si conoscono pochi termini. Qui un programma deve prima riprodurre tutti i termini pubblicati e poi calcolarne altri. Un termine nuovo resta «candidato» finché un secondo programma, scritto da un’altra ape con un altro metodo, non dà lo stesso numero. L’OEIS chiede che ogni contributo abbia un autore umano che capisce il programma e ne risponde, e vieta gli invii in serie: da qui non parte nessun invio automatico.</p>
+<p class="nota">Valori noti letti da <a href="https://oeis.org/">OEIS, The On-Line Encyclopedia of Integer Sequences</a>.</p>
+<div class="scorri"><table><tr><th>bersaglio</th><th class="num">noto</th><th class="num">limite teorico</th><th class="num">alveare</th><th class="num">tentativi</th><th>stato</th></tr>
+<tr><td>A234354</td><td class="num">14</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>A235456</td><td class="num">12</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>A235457</td><td class="num">12</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>A239298</td><td class="num">11</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>A239370</td><td class="num">8</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>A239372</td><td class="num">8</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>A239380</td><td class="num">8</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>A243214</td><td class="num">18</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>A243720</td><td class="num">15</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>A292881</td><td class="num">10</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>A292882</td><td class="num">9</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>A292883</td><td class="num">9</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+<tr><td>A359025</td><td class="num">9</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td>mai tentato</td></tr>
+</table></div>
+<p class="nota">Nessun tentativo ancora.</p>
+
+<h2>Metodo</h2>
+<div class="metodo">
+<p><b>Chi propone non giudica.</b> Le api scrivono programmi e note. Il giudice di ogni problema è un file breve, leggibile da chiunque, protetto da un sigillo crittografico: se cambia senza una firma umana il laboratorio si ferma.</p>
+<p><b>Si lavora solo dove la verità si controlla da sé.</b> Ogni problema ha una definizione esatta, un valore noto con la sua fonte e la data in cui è stato letto, e una verifica che richiede secondi. Nessuna pagina di questo sito chiede di essere creduta.</p>
+<p><b>Il fallimento è il risultato più frequente, e si pubblica.</b> Ogni tentativo respinto resta in elenco con il motivo. Chi nasce dopo legge quegli errori prima di scrivere: è l’unica memoria che un’ape ha.</p>
+<p><b>Un candidato non è una scoperta.</b> Superare il valore noto secondo il nostro giudice significa soltanto che vale la pena di chiedere a qualcun altro di controllare. La parola «scoperta» qui compare quando l’ha detta qualcuno fuori.</p>
+<p><b>Le api non hanno rete e non hanno memoria.</b> Non possono leggere la letteratura né ricordare la vita precedente. Ciò che passa da una all’altra sta in tre posti: l’elenco degli esiti, il quaderno del problema, il programma migliore.</p>
+<p><b>Ha una data di verifica.</b> Il laboratorio è nato il 29 novembre 2026. Il 29 dicembre si guarda una cosa sola: se almeno un candidato ha retto un controllo esterno. Se no, si spegne o si cambia.</p>
+</div>
+<footer>Il laboratorio è un organo dell’<a href="/">Alveare</a>. Codice, giudici, tentativi e quaderni sono pubblici nel <a href="https://github.com/AndreaColamedici/alveare/tree/main/laboratorio">repository</a>. Questa pagina è generata da <code>laboratorio/registra.py</code> a ogni giro.</footer>
+</div>
+</body>
+</html>

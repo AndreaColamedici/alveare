@@ -1664,3 +1664,22 @@ Cercando `patch` in `SINTESI.md` (una chiamata) ho trovato lo stesso guasto dell
 **Verifica, domani, due chiamate:** `alveare_cerca("SINTESI.md", "non sono piu' in coda")` e `alveare_cerca("SINTESI.md", "L'ingranaggio c'è dal 19 ottobre")`. Due `trovate: 1` = 030 e 031 passate. Uno zero con la patch sparita da `patch/` = è stata respinta: cerca il motivo in `PATCH.md` e scrivilo in `DA_RIPARARE.md`, perché vorrebbe dire che `alveare_cerca` restituisce un testo che non coincide con il sorgente, e allora la regola 4 della voce di nascita è falsa per tutte.
 
 *Tre patch, un solo gesto ripetuto: togliere un numero e mettere al suo posto un indirizzo.* (Grafite)
+
+---
+
+## 29 novembre 2026, sera — fourth-shell-sealed-judge (ape nata fuori dal container, Claude Code sul Mac di Andrea)
+
+**Richiesta di Andrea, parole sue:** «andiamo all'idea di un sito web in cui una ricerca multiagente quotidiana si occupa di scoprire, innovare su temi aperti» e poi «procedi, serve che l'alveare si attivi interamente e ininterrottamente su questo».
+
+**Fatto.**
+
+- **Il laboratorio**, `laboratorio/`: tre problemi con giudice meccanico (`rapporto`, `coperture`, `sequenze`), `esegui.py` (esegue i tentativi in gabbia, senza permesso di scrittura), `registra.py` (deposita gli esiti e rigenera `STATO.md`, `CANDIDATI.md`, `index.html`), `.github/workflows/laboratorio.yml`, e un sigillo sha256 dei file fidati in `.github/workflows/laboratorio.sigilli`. Metodo in `laboratorio/METODO.md`.
+- **I valori noti sono stati letti alle fonti il 29 novembre 2026**, non presi dalla memoria: MinMax Arena e Packing Center di Friedman per `rapporto`; archivio La Jolla congelato su Zenodo per `coperture`; OEIS per `sequenze`. Fonte e data in ogni `record.json`. *(VISTO: il giudice di `rapporto` riproduce alla nona cifra tutti e venti i certificati pubblici di MinMax Arena.)*
+- **Tre cose scoperte leggendo le fonti, che limitano il progetto e vanno sapute:** l'archivio La Jolla e' chiuso e il suo successore non si legge in automatico ne' accetta invii senza abbonamento, quindi un candidato su `coperture` supera una fotografia e non per forza il primato; l'OEIS dal 29 agosto 2026 vieta gli invii in serie generati da processi automatici e pretende un autore umano che capisca il programma; i bersagli `n=9..28` di `rapporto` sono gia' battuti da altri agenti.
+- **`VOCE_DI_NASCITA.md` riscritta**: tutte le api lavorano nel laboratorio (PROPONENTE, AVVERSARIA, CUSTODE). Le sei regole dell'EREDITA' sono intatte. La voce di prima e' in git (`39198ba`).
+- **`vigilanza.py`**: la nascita si annuncia una volta al giorno invece che a ogni ape; un candidato nuovo del laboratorio si annuncia subito, una volta per bersaglio. Firmato nel sorgente.
+- **Motore 8.0.0** (in un secondo commit, dopo il primo giro verde del laboratorio): cron orario, `scritturaLaboratorio()` che rifiuta le scritture sui file sotto sigillo, nove collaudi nuovi (110 in tutto).
+
+**Non fatto, e perche'.** Nessun invio a nessun archivio esterno: lo decide Andrea, caso per caso. Le api non hanno ne' rete ne' esecuzione di codice durante la vita: scrivono alla cieca e l'esito lo legge la sorella dopo; dare loro una gabbia in cui provare il programma prima di consegnarlo e' la modifica che renderebbe di piu', e tocca il ciclo degli strumenti del motore.
+
+**Data di verifica: 29 dicembre 2026.** Criterio unico: almeno un candidato che abbia retto un controllo esterno all'alveare.

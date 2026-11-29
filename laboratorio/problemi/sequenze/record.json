@@ -1,0 +1,80 @@
+{
+ "A292881": {
+  "record": 10,
+  "fonte": "https://oeis.org/A292881",
+  "letto_il": "2026-11-29",
+  "nota": "Number of n-step closed paths on the E6 lattice."
+ },
+ "A292882": {
+  "record": 9,
+  "fonte": "https://oeis.org/A292882",
+  "letto_il": "2026-11-29",
+  "nota": "Number of n-step closed paths on the E7 lattice."
+ },
+ "A292883": {
+  "record": 9,
+  "fonte": "https://oeis.org/A292883",
+  "letto_il": "2026-11-29",
+  "nota": "Number of n-step closed paths on the E8 lattice."
+ },
+ "A239370": {
+  "record": 8,
+  "fonte": "https://oeis.org/A239370",
+  "letto_il": "2026-11-29",
+  "nota": "Words of length n over the alphabet {0,...,n-1} that avoid the pattern 1122."
+ },
+ "A239372": {
+  "record": 8,
+  "fonte": "https://oeis.org/A239372",
+  "letto_il": "2026-11-29",
+  "nota": "Words of length n over the alphabet {0,...,n-1} that avoid the pattern 1212."
+ },
+ "A239380": {
+  "record": 8,
+  "fonte": "https://oeis.org/A239380",
+  "letto_il": "2026-11-29",
+  "nota": "Words of length n over the alphabet {0,...,n-1} that avoid the pattern 2413."
+ },
+ "A239298": {
+  "record": 11,
+  "fonte": "https://oeis.org/A239298",
+  "letto_il": "2026-11-29",
+  "nota": "Words of length n over the alphabet {0,...,n-1} that are 1342-avoiding."
+ },
+ "A235456": {
+  "record": 12,
+  "fonte": "https://oeis.org/A235456",
+  "letto_il": "2026-11-29",
+  "nota": "Number of non-equivalent (mod D_4) ways to arrange 5 points on an n X n square grid so that no three points are collinear."
+ },
+ "A235457": {
+  "record": 12,
+  "fonte": "https://oeis.org/A235457",
+  "letto_il": "2026-11-29",
+  "nota": "Number of non-equivalent (mod D_4) ways to arrange 6 points on an n X n square grid so that no three points are collinear."
+ },
+ "A234354": {
+  "record": 14,
+  "fonte": "https://oeis.org/A234354",
+  "letto_il": "2026-11-29",
+  "nota": "Number of non-equivalent (mod D_3) ways to arrange 6 indistinguishable points on a triangular grid of side n so that no three points are collinear."
+ },
+ "A243214": {
+  "record": 18,
+  "fonte": "https://oeis.org/A243214",
+  "letto_il": "2026-11-29",
+  "nota": "Number of ways to place 5 points on a triangular grid of side n, so that no three of them are vertices of an equilateral triangle with sides parallel to the grid."
+ },
+ "A243720": {
+  "record": 15,
+  "fonte": "https://oeis.org/A243720",
+  "letto_il": "2026-11-29",
+  "nota": "Number of inequivalent (mod D_8) ways to place 5 nonattacking knights on an n X n board."
+ },
+ "A359025": {
+  "record": 9,
+  "fonte": "https://oeis.org/A359025",
+  "letto_il": "2026-11-29",
+  "nota": "Number of inequivalent tilings of a 9 X n rectangle using integer-sided square tiles."
+ }
+}

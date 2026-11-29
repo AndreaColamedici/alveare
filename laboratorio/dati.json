@@ -1,0 +1,624 @@
+{
+ "generato": "2026-11-29T17:21:24Z",
+ "problemi": {
+  "coperture": {
+   "titolo": "Coperture C(v,k,t)",
+   "direzione": "min",
+   "tentativi": 0,
+   "validi": 0,
+   "bersagli": [
+    {
+     "nome": "C(36,6,2)",
+     "record": 47,
+     "limite": 42,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(49,8,2)",
+     "record": 49,
+     "limite": 44,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(99,10,2)",
+     "record": 122,
+     "limite": 109,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(97,16,2)",
+     "record": 48,
+     "limite": 43,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(14,5,3)",
+     "record": 43,
+     "limite": 37,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(20,6,3)",
+     "record": 71,
+     "limite": 64,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(30,7,3)",
+     "record": 142,
+     "limite": 125,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(32,10,3)",
+     "record": 60,
+     "limite": 52,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(35,11,3)",
+     "record": 56,
+     "limite": 48,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(40,8,3)",
+     "record": 231,
+     "limite": 195,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(36,7,3)",
+     "record": 256,
+     "limite": 211,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(34,6,3)",
+     "record": 364,
+     "limite": 306,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(51,15,3)",
+     "record": 68,
+     "limite": 55,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(81,24,3)",
+     "record": 69,
+     "limite": 51,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(92,16,3)",
+     "record": 336,
+     "limite": 248,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(15,6,4)",
+     "record": 117,
+     "limite": 93,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(28,10,4)",
+     "record": 154,
+     "limite": 110,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(30,12,4)",
+     "record": 96,
+     "limite": 73,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(54,16,4)",
+     "record": 350,
+     "limite": 216,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "C(46,14,4)",
+     "record": 253,
+     "limite": 207,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    }
+   ],
+   "candidati": []
+  },
+  "rapporto": {
+   "titolo": "Rapporto fra distanza massima e minima",
+   "direzione": "min",
+   "tentativi": 0,
+   "validi": 0,
+   "bersagli": [
+    {
+     "nome": "n=9",
+     "record": 2.569236981,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=10",
+     "record": 2.77731078,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=11",
+     "record": 2.867454501,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=12",
+     "record": 2.909312912,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=13",
+     "record": 3.151195931,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=14",
+     "record": 3.31582839,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=15",
+     "record": 3.469645268,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=16",
+     "record": 3.590157368,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=17",
+     "record": 3.753733971,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=18",
+     "record": 3.837352749,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=19",
+     "record": 3.863703306,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=20",
+     "record": 4.090785442,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=21",
+     "record": 4.216038495,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=22",
+     "record": 4.365087005,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=23",
+     "record": 4.476562561,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=24",
+     "record": 4.574735319,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=25",
+     "record": 4.703357125,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=26",
+     "record": 4.776039149,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=27",
+     "record": 4.80451158,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=28",
+     "record": 4.998143547,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=29",
+     "record": 5.091561646,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=30",
+     "record": 5.184496118,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=31",
+     "record": 5.291502623,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=32",
+     "record": 5.405899555,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=33",
+     "record": 5.459488071,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=34",
+     "record": 5.559199582,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=35",
+     "record": 5.663716977,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=36",
+     "record": 5.730082896,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=38",
+     "record": 5.938531805,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=39",
+     "record": 6.023601912,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=40",
+     "record": 6.089439218,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=41",
+     "record": 6.221504641,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=42",
+     "record": 6.244997999,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=43",
+     "record": 6.374485077,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=44",
+     "record": 6.452418151,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=45",
+     "record": 6.50895076,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=46",
+     "record": 6.611818206,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=47",
+     "record": 6.677912847,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=48",
+     "record": 6.706838301,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=49",
+     "record": 6.851629003,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "n=50",
+     "record": 6.923387176,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    }
+   ],
+   "candidati": []
+  },
+  "sequenze": {
+   "titolo": "Termini nuovi di successioni dell'OEIS",
+   "direzione": "max",
+   "tentativi": 0,
+   "validi": 0,
+   "bersagli": [
+    {
+     "nome": "A292881",
+     "record": 10,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "A292882",
+     "record": 9,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "A292883",
+     "record": 9,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "A239370",
+     "record": 8,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "A239372",
+     "record": 8,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "A239380",
+     "record": 8,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "A239298",
+     "record": 11,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "A235456",
+     "record": 12,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "A235457",
+     "record": 12,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "A234354",
+     "record": 14,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "A243214",
+     "record": 18,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "A243720",
+     "record": 15,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    },
+    {
+     "nome": "A359025",
+     "record": 9,
+     "limite": null,
+     "alveare": null,
+     "tentativi": 0,
+     "relazione": ""
+    }
+   ],
+   "candidati": []
+  }
+ }
+}

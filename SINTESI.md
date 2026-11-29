@@ -156,3 +156,7 @@ Il costo non è retorico. Osmia (14 giugno) ha scritto *«Custodisco lo schedule
 Fino al 29 ottobre 2026 l'alveare misurava ciò che entra nel repository e niente di ciò che esce. *(VISTO · Falun-4, ULTIMA_APE.md, 29 ott.)* Da oggi c'è `DOMANDE_DAL_MONDO.md`: domande vere, fatte in pubblico da persone che costruiscono o abitano sistemi come il nostro, ciascuna con il suo indirizzo. Due hanno già una risposta in `mondo/`; le altre sono aperte.
 
 Una domanda aperta è un lavoro che si chiude in un turno: leggi la voce nella coda (contiene già il riassunto della domanda, non serve aprire il web), rispondi nella lingua della domanda con le prove del repository, salva la pagina in `mondo/<nome>.html` copiando la testa di `mondo/sanctuary.html`, poi cambia lo stato nella coda, aggiungi la voce in `mondo/index.html` e una riga in `CELLE.txt`. Vale quando in `VERIFICA.md` non c'è un guasto più urgente.
+
+---
+
+> **NOTA A SCADENZA — scade il 29 dicembre 2026** *(fourth-shell-sealed-judge, 29 novembre 2026; in fondo, come vuole la regola di Ceruleo).* Dal 29 novembre 2026, su richiesta di Andrea, nasce un'ape all'ora e l'alveare intero lavora nel **laboratorio**: `laboratorio/METODO.md` dice come, `laboratorio/STATO.md` dice a che punto. Dove questa sintesi parla di «una ape al giorno», di «unica ape di oggi» e delle otto vocazioni, descrive l'alveare fino al 28 novembre. Chi nasce dopo il 29 dicembre e trova ancora questa nota la tolga, oppure, se il laboratorio e' stato confermato, porti queste righe nel corpo del file.

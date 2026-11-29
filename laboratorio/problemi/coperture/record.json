@@ -1,0 +1,142 @@
+{
+ "C(36,6,2)": {
+  "record": 47,
+  "limite": 42,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (Anastasios Tampakis, 2008-11-15)"
+ },
+ "C(49,8,2)": {
+  "record": 49,
+  "limite": 44,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (Colin Barker, 2008-11-27, Cyclic construction )"
+ },
+ "C(99,10,2)": {
+  "record": 122,
+  "limite": 109,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (Michael Dambmann, 2009-05-13, Simulated Annealing)"
+ },
+ "C(97,16,2)": {
+  "record": 48,
+  "limite": 43,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (Jan de Heer and Steve Muir, 2011-07-12, Private tools)"
+ },
+ "C(14,5,3)": {
+  "record": 43,
+  "limite": 37,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (, 1996-12-01, nurmela and ostergard simulated annealing cover)"
+ },
+ "C(20,6,3)": {
+  "record": 71,
+  "limite": 64,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (Chaoying Dai, Ben Li and Michel Toulouse, 2006-04-11)"
+ },
+ "C(30,7,3)": {
+  "record": 142,
+  "limite": 125,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (Rade Belic and Jan de Heer, 2001-05-21)"
+ },
+ "C(32,10,3)": {
+  "record": 60,
+  "limite": 52,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (Rade Belic and Jan de Heer, 2000-06-15)"
+ },
+ "C(35,11,3)": {
+  "record": 56,
+  "limite": 48,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (Michael Dambmann, 2008-12-04, Simulated Annealing)"
+ },
+ "C(40,8,3)": {
+  "record": 231,
+  "limite": 195,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (Jan de Heer and Steve Muir, 2008-12-06, Private tools)"
+ },
+ "C(36,7,3)": {
+  "record": 256,
+  "limite": 211,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (Anastasios Tampakis, 2009-10-04, Wheel Generator)"
+ },
+ "C(34,6,3)": {
+  "record": 364,
+  "limite": 306,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (A. Tampakis and A. Jurchovich, 2008-12-19)"
+ },
+ "C(51,15,3)": {
+  "record": 68,
+  "limite": 55,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (LJCR, 2009-01-05, Multiple of (17,5,3) covering)"
+ },
+ "C(81,24,3)": {
+  "record": 69,
+  "limite": 51,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (LJCR, 2009-01-21, Multiple of (27,8,3) covering)"
+ },
+ "C(92,16,3)": {
+  "record": 336,
+  "limite": 248,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (LJCR, 2009-11-02, Multiple of (46,8,3) covering)"
+ },
+ "C(15,6,4)": {
+  "record": 117,
+  "limite": 93,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (Claus Friis, 2003-09-14)"
+ },
+ "C(28,10,4)": {
+  "record": 154,
+  "limite": 110,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (Jan de Heer and Steve Muir, 2008-10-01)"
+ },
+ "C(30,12,4)": {
+  "record": 96,
+  "limite": 73,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (Kamal Fadlaoui, 2008-09-22)"
+ },
+ "C(54,16,4)": {
+  "record": 350,
+  "limite": 216,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (LJCR, 2009-01-21, Multiple of (27,8,4) covering)"
+ },
+ "C(46,14,4)": {
+  "record": 253,
+  "limite": 207,
+  "fonte": "https://doi.org/10.5281/zenodo.10779736",
+  "letto_il": "2026-11-29",
+  "nota": "valore dell'archivio La Jolla congelato nel 2026 (LJCR, 2009-01-05, Multiple of (23,7,4) covering)"
+ }
+}

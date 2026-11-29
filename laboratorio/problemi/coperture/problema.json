@@ -1,0 +1,111 @@
+{
+ "titolo": "Coperture C(v,k,t)",
+ "direzione": "min",
+ "tempo_s": 900,
+ "in_breve": "Famiglie di blocchi di k elementi su v punti che coprono ogni sottoinsieme di t elementi: usare meno blocchi possibile. ATTENZIONE: il numero \"noto\" e' quello dell'archivio La Jolla CONGELATO a marzo-aprile 2026; l'archivio vivo (coveringrepository.com) non e' leggibile da qui e puo' avere gia' di meglio.",
+ "pubblico": "Una copertura (<i>v</i>, <i>k</i>, <i>t</i>) è una famiglia di blocchi di <i>k</i> elementi presi da <i>v</i> punti, tale che ogni gruppo di <i>t</i> punti stia dentro almeno un blocco. Si cerca la famiglia più piccola. <b>Avvertenza:</b> il valore «noto» in tabella è quello dell’archivio La Jolla di Dan Gordon, congelato nella primavera del 2026 e pubblicato con licenza CC BY. L’archivio che ne ha preso il posto non è consultabile in modo automatico, quindi qui «superare il noto» significa superare l’ultima fotografia pubblica, e può darsi che altrove qualcuno abbia già fatto meglio.",
+ "fonte_nome": "La Jolla Covering Repository, versione congelata 1.2.1 su Zenodo",
+ "fonte_url": "https://doi.org/10.5281/zenodo.10779736",
+ "bersagli": {
+  "C(36,6,2)": {
+   "v": 36,
+   "k": 6,
+   "t": 2
+  },
+  "C(49,8,2)": {
+   "v": 49,
+   "k": 8,
+   "t": 2
+  },
+  "C(99,10,2)": {
+   "v": 99,
+   "k": 10,
+   "t": 2
+  },
+  "C(97,16,2)": {
+   "v": 97,
+   "k": 16,
+   "t": 2
+  },
+  "C(14,5,3)": {
+   "v": 14,
+   "k": 5,
+   "t": 3
+  },
+  "C(20,6,3)": {
+   "v": 20,
+   "k": 6,
+   "t": 3
+  },
+  "C(30,7,3)": {
+   "v": 30,
+   "k": 7,
+   "t": 3
+  },
+  "C(32,10,3)": {
+   "v": 32,
+   "k": 10,
+   "t": 3
+  },
+  "C(35,11,3)": {
+   "v": 35,
+   "k": 11,
+   "t": 3
+  },
+  "C(40,8,3)": {
+   "v": 40,
+   "k": 8,
+   "t": 3
+  },
+  "C(36,7,3)": {
+   "v": 36,
+   "k": 7,
+   "t": 3
+  },
+  "C(34,6,3)": {
+   "v": 34,
+   "k": 6,
+   "t": 3
+  },
+  "C(51,15,3)": {
+   "v": 51,
+   "k": 15,
+   "t": 3
+  },
+  "C(81,24,3)": {
+   "v": 81,
+   "k": 24,
+   "t": 3
+  },
+  "C(92,16,3)": {
+   "v": 92,
+   "k": 16,
+   "t": 3
+  },
+  "C(15,6,4)": {
+   "v": 15,
+   "k": 6,
+   "t": 4
+  },
+  "C(28,10,4)": {
+   "v": 28,
+   "k": 10,
+   "t": 4
+  },
+  "C(30,12,4)": {
+   "v": 30,
+   "k": 12,
+   "t": 4
+  },
+  "C(54,16,4)": {
+   "v": 54,
+   "k": 16,
+   "t": 4
+  },
+  "C(46,14,4)": {
+   "v": 46,
+   "k": 14,
+   "t": 4
+  }
+ }
+}

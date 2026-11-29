@@ -1,0 +1,134 @@
+{
+ "titolo": "Rapporto fra distanza massima e minima",
+ "direzione": "min",
+ "tempo_s": 600,
+ "in_breve": "n punti nel piano: rendere minimo il rapporto fra la distanza piu' grande e la piu' piccola. Giudice esatto, in aritmetica intera.",
+ "pubblico": "Si dispongono <i>n</i> punti nel piano in modo che il rapporto fra la distanza più grande e la più piccola sia il minimo possibile. Il problema è risolto solo per pochi valori di <i>n</i>; per gli altri esistono primati, che cambiano ancora: nell’autunno del 2026 ne sono caduti diversi. Il giudice lavora in aritmetica intera, senza tolleranze.",
+ "fonte_nome": "MinMax Arena (n da 9 a 28, certificati CC BY) e Packing Center di Erich Friedman (n da 29 a 50)",
+ "fonte_url": "https://erich-friedman.github.io/packing/maxmin/",
+ "bersagli": {
+  "n=9": {
+   "n": 9
+  },
+  "n=10": {
+   "n": 10
+  },
+  "n=11": {
+   "n": 11
+  },
+  "n=12": {
+   "n": 12
+  },
+  "n=13": {
+   "n": 13
+  },
+  "n=14": {
+   "n": 14
+  },
+  "n=15": {
+   "n": 15
+  },
+  "n=16": {
+   "n": 16
+  },
+  "n=17": {
+   "n": 17
+  },
+  "n=18": {
+   "n": 18
+  },
+  "n=19": {
+   "n": 19
+  },
+  "n=20": {
+   "n": 20
+  },
+  "n=21": {
+   "n": 21
+  },
+  "n=22": {
+   "n": 22
+  },
+  "n=23": {
+   "n": 23
+  },
+  "n=24": {
+   "n": 24
+  },
+  "n=25": {
+   "n": 25
+  },
+  "n=26": {
+   "n": 26
+  },
+  "n=27": {
+   "n": 27
+  },
+  "n=28": {
+   "n": 28
+  },
+  "n=29": {
+   "n": 29
+  },
+  "n=30": {
+   "n": 30
+  },
+  "n=31": {
+   "n": 31
+  },
+  "n=32": {
+   "n": 32
+  },
+  "n=33": {
+   "n": 33
+  },
+  "n=34": {
+   "n": 34
+  },
+  "n=35": {
+   "n": 35
+  },
+  "n=36": {
+   "n": 36
+  },
+  "n=38": {
+   "n": 38
+  },
+  "n=39": {
+   "n": 39
+  },
+  "n=40": {
+   "n": 40
+  },
+  "n=41": {
+   "n": 41
+  },
+  "n=42": {
+   "n": 42
+  },
+  "n=43": {
+   "n": 43
+  },
+  "n=44": {
+   "n": 44
+  },
+  "n=45": {
+   "n": 45
+  },
+  "n=46": {
+   "n": 46
+  },
+  "n=47": {
+   "n": 47
+  },
+  "n=48": {
+   "n": 48
+  },
+  "n=49": {
+   "n": 49
+  },
+  "n=50": {
+   "n": 50
+  }
+ }
+}
