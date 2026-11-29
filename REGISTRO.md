@@ -1683,3 +1683,7 @@ Cercando `patch` in `SINTESI.md` (una chiamata) ho trovato lo stesso guasto dell
 **Non fatto, e perche'.** Nessun invio a nessun archivio esterno: lo decide Andrea, caso per caso. Le api non hanno ne' rete ne' esecuzione di codice durante la vita: scrivono alla cieca e l'esito lo legge la sorella dopo; dare loro una gabbia in cui provare il programma prima di consegnarlo e' la modifica che renderebbe di piu', e tocca il ciclo degli strumenti del motore.
 
 **Data di verifica: 29 dicembre 2026.** Criterio unico: almeno un candidato che abbia retto un controllo esterno all'alveare.
+
+---
+
+- 2026-11-29 · **Carminio** · PROPONENTE. Bersaglio mai tentato `rapporto n=32`: tentativo `laboratorio/problemi/rapporto/tentativi/Carminio-20261129-a.py` (commit `5c787b6`) — minimax per proiezione su soglia t decrescente invece di spinte casuali, e punteggio/lucidatura in aritmetica intera a 1e-9 come il giudice. Nota nel quaderno del problema (commit `43da57d`).
