@@ -2,9 +2,9 @@
 
 ## Motore in produzione
 
-- `SENSORI.json` non porta il campo `versione`: il motore vivo non dichiara chi e'. Il repository dice `7.5.1 - LE IDEE IN VENDITA` e nessuno puo' smentirlo. Rimedio: patch 019, in attesa di firma umana.
+- `SENSORI.json` non porta il campo `versione`: il motore vivo non dichiara chi e'. Il repository dice `8.0.0 - IL LABORATORIO` e nessuno puo' smentirlo. Rimedio: patch 019, in attesa di firma umana.
 
-*Generato da `verifica.py` a ogni push — 2026-11-29 17:43 UTC*
+*Generato da `verifica.py` a ogni push — 2026-11-29 17:44 UTC*
 
 Questo file non dice se le affermazioni dell'alveare sono vere.
 Dice **dove sono controllabili e non sono state controllate.**
