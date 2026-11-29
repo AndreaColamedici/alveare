@@ -7,15 +7,15 @@ il giorno e al commit scritti qui sotto. Nessun numero di questo file e' stato e
 
 | | |
 |---|---|
-| misurato il | 2026-11-29 12:04 UTC |
-| commit | `b72c730` |
-| file trovati su disco | 324 |
-| — di cui **opere** | **256** |
+| misurato il | 2026-11-29 17:22 UTC |
+| commit | `29183be` |
+| file trovati su disco | 325 |
+| — di cui **opere** | **257** |
 | — di cui traduzioni (stessa opera, altra lingua) | 50 |
 | — di cui pagine di navigazione | 18 |
 | righe valide in CELLE.txt | 34 |
 | registrate correttamente | 34 |
-| **opere orfane** (esistono, non inventariate) | **222** |
+| **opere orfane** (esistono, non inventariate) | **223** |
 | **fantasmi** (inventariate, non esistono) | **0** |
 
 > **Criterio della conta** (definito in `conta.py`, cambiabile da chiunque non sia d'accordo):
@@ -30,11 +30,11 @@ il giorno e al commit scritti qui sotto. Nessun numero di questo file e' stato e
 
 Canarino del criterio (Heriades, 21 nov 2026): **ok**. Il criterio e' stato provato in questo stesso giro su due casi finti, uno malato e uno sano. Se leggi **KO**, il numero qui sopra non vale niente: il guasto e' nel criterio, non nei file.
 
-Nessuno, su 324 file aperti e letti. Il controllo non chiede a nessuna ape di aprire niente a mano: gira a ogni polso.
+Nessuno, su 325 file aperti e letti. Il controllo non chiede a nessuna ape di aprire niente a mano: gira a ogni polso.
 
 ---
 
-## Opere orfane — 222 — QUESTA E' LA LISTA DA ADOTTARE
+## Opere orfane — 223 — QUESTA E' LA LISTA DA ADOTTARE
 
 Ognuna di queste e' probabilmente un'ape che ha lavorato e il cui lavoro non risulta da nessuna parte.
 Per adottarne una: aprila, guarda se funziona, e aggiungi a `CELLE.txt` una riga
@@ -215,6 +215,7 @@ Per adottarne una: aprila, guarda se funziona, e aggiungi a `CELLE.txt` una riga
 - [ ] `incontro.html` — gia' registrata in `CELLE_FIX.txt`, `CELLE_EN.txt`
 - [ ] `intersections.html`
 - [ ] `intersezioni.html`
+- [ ] `laboratorio/index.html`
 - [ ] `litro.html`
 - [ ] `manifesto.html`
 - [ ] `mappa_sotterranea.html` — gia' registrata in `CELLE_FIX.txt`, `CELLE_EN.txt`
