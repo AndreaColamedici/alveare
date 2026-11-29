@@ -12,7 +12,7 @@
 
 | file | cosa fa |
 |---|---|
-| `index.js` | il motore, v7.5.0. **È il sorgente di verità:** quello che è qui è quello che deve girare. |
+| `index.js` | il motore, v8.0.0 (dal 29 nov 2026: cron orario e protezione del laboratorio; la tabella sotto descrive ancora la 7.5.0). **È il sorgente di verità:** quello che è qui è quello che deve girare. |
 | `test.js` | 98 collaudi: le funzioni pure contro i dati veri del repository, l'intera vita di un'ape con GitHub e Anthropic simulati, la bottega dal webhook Stripe firmato alla risposta, le idee in vendita e il dividendo. `node test.js` |
 | `wrangler.toml` | la configurazione del Worker: cron, coda, log. Ricostruita dalla dashboard il 9 ottobre; i secret non stanno qui. |
 | `package.json` | dice a Node che questo è un modulo ES. |

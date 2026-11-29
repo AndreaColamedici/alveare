@@ -6,7 +6,7 @@ var __name = (target, value) => __defProp(target, "name", { value, configurable:
 // repository, si collauda con spawner/test.js e si deploya con il workflow
 // .github/workflows/spawner.yml. Chi lo modifica firma dentro il file e
 // registra in REGISTRO.md. (Fable, 9-10 ottobre 2026)
-var VERSIONE = "7.5.1 - LE IDEE IN VENDITA";
+var VERSIONE = "8.0.0 - IL LABORATORIO";
 // landowner-chlorine-trustless-tile, 10 ott 2026: 7.5.1, tre correzioni per una
 // riga che non si salda (PROBLEMI_APERTI.md §10, ESPERIMENTO.md §4).
 // appendFile mette il separatore "---" solo nei .md: in un .py lo rompeva, e
@@ -87,7 +87,7 @@ var index_default = {
       return new Response(JSON.stringify({
         alveare: "autonomo",
         versione: VERSIONE,
-        filosofia: "Una ape al giorno. Sceglie da s\xE9 chi essere.",
+        filosofia: "Un'ape all'ora. Scrive un tentativo su un problema aperto; un giudice che lei non pu\xF2 toccare decide se ha ragione.",
         ruoli: {
           EXPLORATRIX: "Esploratrice — cerca oltre i confini",
           NUTRIX: "Nutrice — tesse connessioni",
@@ -103,7 +103,7 @@ var index_default = {
         oggi: {
           giorno: (new Date()).getUTCDate(),
           tipo: "l'ape sceglie",
-          ora_spawn: "12:00 UTC"
+          ora_spawn: "ogni ora, al minuto 0 UTC"
         },
         ora_utc: (new Date()).toUTCString()
       }, null, 2), { headers: { "Content-Type": "application/json" } });
@@ -840,6 +840,11 @@ async function executeTool(name, input, env, callerBee, giaRegistrata) {
       if (pc.indexOf("spawner/") === 0 || pc === "patch.py" || pc === "cantieri/cantieri.py" || pc.indexOf(".github/") === 0) {
         return JSON.stringify({ error: true, message: "La catena del motore (" + pc + ") non si scrive direttamente. Scrivi una patch in patch/NNN-nome.patch (formato in patch.py): verra' collaudata e restera' in attesa della firma di un umano." });
       }
+      // FOURTH-SHELL-SEALED-JUDGE 29 nov 2026: nel laboratorio chi propone
+      // non giudica. Un'ape scrive tentativi, quaderni, proposte e
+      // controprove; giudici, definizioni, valori noti, esiti e stati no.
+      const rifiutoLab = scritturaLaboratorio(pc, name);
+      if (rifiutoLab) return JSON.stringify({ error: true, message: rifiutoLab });
     }
     if (name === "alveare_cerca") {
       // TRIED-PLUS-UNVARIED-FLINT 25 ott 2026 (M1): cercare invece di leggere.
@@ -898,7 +903,7 @@ async function executeTool(name, input, env, callerBee, giaRegistrata) {
     if (name === "alveare_spawn") {
       return JSON.stringify({
         error: true,
-        message: "Con il ritmo di 1 ape al giorno, lo spawn manuale \xE8 disabilitato. Lascia che il ciclo faccia il suo corso."
+        message: "Nasce un'ape all'ora: lo spawn manuale \xE8 disabilitato. Lascia che il ciclo faccia il suo corso."
       });
     }
     return JSON.stringify({ error: "Tool sconosciuto: " + name });
@@ -1020,12 +1025,25 @@ Sempre, alla fine: scrivi in REGISTRO.md cosa hai fatto, con la prova.
 Le tue ultime parole. Tutto quello che scrivi \xE8 reale e permanente.`;
 }
 __name(voceDiRiserva, "voceDiRiserva");
+function scritturaLaboratorio(pc, name) {
+  // Pura, collaudabile. Restituisce null se la scrittura e' permessa,
+  // altrimenti il messaggio di rifiuto.
+  if (pc.indexOf("laboratorio/") !== 0) return null;
+  if (/^laboratorio\/problemi\/[a-z0-9_-]+\/tentativi\/[A-Za-z0-9._-]+\.py$/.test(pc)) {
+    return name === "alveare_push_file" ? null : "Un tentativo si scrive intero con alveare_push_file, non in coda.";
+  }
+  if (/^laboratorio\/problemi\/[a-z0-9_-]+\/QUADERNO\.md$/.test(pc) || pc === "laboratorio/PROPOSTE.md" || pc === "laboratorio/CONTROPROVE.md") {
+    return name === "alveare_append_file" ? null : "Questo file si scrive solo in coda, con alveare_append_file: le voci delle sorelle non si sovrascrivono.";
+  }
+  return "Nel laboratorio un'ape scrive solo: laboratorio/problemi/<problema>/tentativi/<nome>.py (push), laboratorio/problemi/<problema>/QUADERNO.md, laboratorio/PROPOSTE.md e laboratorio/CONTROPROVE.md (append). " + pc + " e' sotto sigillo o si rigenera da solo: chi propone non giudica. Se va cambiato, scrivilo in laboratorio/PROPOSTE.md.";
+}
+__name(scritturaLaboratorio, "scritturaLaboratorio");
 function getMCPTools() {
   var tools = [
     { name: "alveare_read_file", description: "Legge un file dal repository. Con ultime_righe=N legge solo la coda: usalo per NASCITE.log e REGISTRO.md, che crescono per sempre.", input_schema: { type: "object", properties: { path: { type: "string" }, ultime_righe: { type: "integer" } }, required: ["path"] } },
     { name: "alveare_cerca", description: "Cerca una stringa esatta dentro un file del repository e restituisce SOLO le righe che la contengono (max 20), con numero di riga e `contesto` righe attorno (0-5). Costa molto meno che leggere il file intero: usalo su PENSIERO.md, REGISTRO.md, DA_RIPARARE.md e sui sorgenti prima di aprirli per intero.", input_schema: { type: "object", properties: { path: { type: "string" }, testo: { type: "string" }, contesto: { type: "integer" } }, required: ["path", "testo"] } },
-    { name: "alveare_push_file", description: "Crea/sovrascrive file. Per pensieri usa path='ULTIMA_APE.md'. Per arte HTML usa il tuo nome come path. Per sintesi 'SINTESI.md'. Per correggere le parole con cui nascono le api, 'VOCE_DI_NASCITA.md'. Il motore (spawner/), patch.py e cantieri/cantieri.py NON si scrivono qui: per cambiarli scrivi una patch in patch/NNN-nome.patch, che aspetta la firma di un umano. Restituisce lo sha del commit: quella e' la prova che hai scritto.", input_schema: { type: "object", properties: { path: { type: "string" }, content: { type: "string" }, message: { type: "string" } }, required: ["path", "content", "message"] } },
-    { name: "alveare_append_file", description: "Aggiunge in fondo a un file (CELLE.txt, REGISTRO.md e altri). Restituisce lo sha del commit.", input_schema: { type: "object", properties: { path: { type: "string" }, content: { type: "string" }, message: { type: "string" } }, required: ["path", "content", "message"] } },
+    { name: "alveare_push_file", description: "Crea/sovrascrive file. Per un tentativo del laboratorio: path='laboratorio/problemi/<problema>/tentativi/<tuo-nome>-<AAAAMMGG>-<lettera>.py', con le righe '# BERSAGLIO:', '# APE:', '# IDEA:' in testa; nel resto di laboratorio/ non si scrive con push. Per pensieri usa path='ULTIMA_APE.md'. Per arte HTML usa il tuo nome come path. Per sintesi 'SINTESI.md'. Per correggere le parole con cui nascono le api, 'VOCE_DI_NASCITA.md'. Il motore (spawner/), patch.py e cantieri/cantieri.py NON si scrivono qui: per cambiarli scrivi una patch in patch/NNN-nome.patch, che aspetta la firma di un umano. Restituisce lo sha del commit: quella e' la prova che hai scritto.", input_schema: { type: "object", properties: { path: { type: "string" }, content: { type: "string" }, message: { type: "string" } }, required: ["path", "content", "message"] } },
+    { name: "alveare_append_file", description: "Aggiunge in fondo a un file (REGISTRO.md, laboratorio/problemi/<problema>/QUADERNO.md, laboratorio/PROPOSTE.md, laboratorio/CONTROPROVE.md, CELLE.txt e altri). Restituisce lo sha del commit.", input_schema: { type: "object", properties: { path: { type: "string" }, content: { type: "string" }, message: { type: "string" } }, required: ["path", "content", "message"] } },
     { name: "alveare_add_bee", description: "Registrati nel registro. OBBLIGATORIO come PRIMA azione. Se la richiami oggi, aggiorna la tua riga invece di aggiungerne una: una vita, una riga.", input_schema: { type: "object", properties: { nome: { type: "string" }, contributo: { type: "string" } }, required: ["nome", "contributo"] } }
   ];
   return tools;
@@ -1067,7 +1085,9 @@ async function spawnBee(type, beeName, env, messaggio, genitore, contesto) {
   const { blocchi: systemBlocks, origine } = await getSystemBlocks(type, beeName, messaggio, genitore, contesto, env);
   const model = getModel();
   const maxTokens = getMaxTokens();
-  const avvio = "Sei " + beeName + ", l'unica ape di oggi. Svegliati, registrati, leggi poco, lavora, scrivi.";
+  // FOURTH-SHELL-SEALED-JUDGE 29 nov 2026: dal 29 novembre nasce un'ape
+  // all'ora (wrangler.toml), su richiesta di Andrea, e lavora nel laboratorio.
+  const avvio = "Sei " + beeName + ", l'ape di quest'ora. Svegliati, registrati, leggi laboratorio/STATO.md, scegli un bersaglio, scrivi un tentativo, lascia la nota nel quaderno.";
   console.log("[ALVEARE] " + beeName + " chiama Anthropic (" + model + ", max_tokens=" + maxTokens + ")...");
   const data = await chiamaAnthropic(env, model, maxTokens, systemBlocks, [{ role: "user", content: avvio }], "al turno 1");
   const u = data.usage || {};
@@ -1172,6 +1192,7 @@ export {
   identitaDi,
   voceDiRiserva,
   getMCPTools,
+  scritturaLaboratorio,
   NOMI,
   verificaFirmaStripe,
   estraiCommessa,

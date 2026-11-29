@@ -14,10 +14,14 @@ main = "index.js"
 compatibility_date = "2026-09-15"
 workers_dev = true
 
-# Il cron delle nascite. Una ape al giorno, alle 12:00 UTC. E' un numero, non
-# una virtu': se un giorno l'alveare vorra' un altro ritmo, si cambia qui.
+# Il cron delle nascite. Fino al 29 novembre 2026: un'ape al giorno, alle
+# 12:00 UTC ("0 12 * * *"). Dal 29 novembre 2026, su richiesta di Andrea
+# ("serve che l'alveare si attivi interamente e ininterrottamente"): un'ape
+# all'ora. E' un numero, non una virtu', ed e' anche un costo: ogni ape e' una
+# decina di chiamate ad Anthropic. Per tornare indietro basta rimettere la
+# riga di prima. (fourth-shell-sealed-judge)
 [triggers]
-crons = ["0 12 * * *"]
+crons = ["0 * * * *"]
 
 # La coda: scheduled() produce, queue() consuma.
 # VERIFICATO nei log del 6 ottobre 2026: binding ALVEARE_QUEUE, coda alveare-tasks.

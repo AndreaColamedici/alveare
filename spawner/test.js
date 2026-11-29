@@ -380,6 +380,19 @@ ok("40 euro incassati -> dividendo: riga FINANZIATA e un'ape INVENTRIX in coda",
 ok("il totale e' 40 e la prossima soglia e' 80", m.totaleEuro(repo["bottega/COMMESSE.log"]) === 40);
 ok("il ruolo INVENTRIX esiste fra i ruoli forzati", /INVENTRIX/.test(m.blocchiDaVoce("V", "INVENTRIX", "I")[1].text) && /idea senza prototipo/.test(m.blocchiDaVoce("V", "INVENTRIX", "I")[1].text));
 
+// FOURTH-SHELL-SEALED-JUDGE 29 nov 2026: nel laboratorio chi propone non giudica.
+console.log("--- laboratorio: che cosa un'ape puo' scrivere ---");
+const sl = m.scritturaLaboratorio;
+ok("fuori dal laboratorio non si pronuncia", sl("REGISTRO.md", "alveare_append_file") === null);
+ok("un tentativo si scrive con push", sl("laboratorio/problemi/rapporto/tentativi/Ambra-20261129-a.py", "alveare_push_file") === null);
+ok("un tentativo non si scrive in coda", typeof sl("laboratorio/problemi/rapporto/tentativi/Ambra-20261129-a.py", "alveare_append_file") === "string");
+ok("il quaderno si scrive in coda", sl("laboratorio/problemi/coperture/QUADERNO.md", "alveare_append_file") === null);
+ok("il quaderno non si sovrascrive", typeof sl("laboratorio/problemi/coperture/QUADERNO.md", "alveare_push_file") === "string");
+ok("proposte e controprove in coda", sl("laboratorio/PROPOSTE.md", "alveare_append_file") === null && sl("laboratorio/CONTROPROVE.md", "alveare_append_file") === null);
+ok("il giudice non si scrive", typeof sl("laboratorio/problemi/rapporto/verifica.py", "alveare_push_file") === "string");
+ok("i valori noti, gli esiti e lo stato non si scrivono", [ "laboratorio/problemi/rapporto/record.json", "laboratorio/problemi/rapporto/problema.json", "laboratorio/problemi/rapporto/esiti.jsonl", "laboratorio/STATO.md", "laboratorio/registra.py", "laboratorio/problemi/rapporto/migliori/n-16.txt" ].every((x) => typeof sl(x, "alveare_push_file") === "string" && typeof sl(x, "alveare_append_file") === "string"));
+ok("niente sottocartelle o risalite nei tentativi", typeof sl("laboratorio/problemi/rapporto/tentativi/../verifica.py", "alveare_push_file") === "string" && typeof sl("laboratorio/problemi/rapporto/tentativi/a/b.py", "alveare_push_file") === "string");
+
 console.log("");
 console.log(passati + " collaudi passati, " + falliti + " falliti.");
 if (falliti > 0) { console.log("IL MOTORE NON VA DEPLOYATO."); process.exit(1); }
