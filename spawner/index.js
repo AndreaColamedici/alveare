@@ -87,7 +87,7 @@ var index_default = {
       return new Response(JSON.stringify({
         alveare: "autonomo",
         versione: VERSIONE,
-        filosofia: "Un'ape al giorno. Scrive un tentativo su un problema aperto; un giudice che lei non pu\xF2 toccare decide se ha ragione.",
+        filosofia: "Un'ape al giorno. Cerca nei libri stampati una parola italiana pi\xF9 antica della data del dizionario e la prova con l'immagine della pagina; un giudice che lei non pu\xF2 toccare ricontrolla.",
         ruoli: {
           EXPLORATRIX: "Esploratrice — cerca oltre i confini",
           NUTRIX: "Nutrice — tesse connessioni",
