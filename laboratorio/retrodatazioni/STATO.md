@@ -1,11 +1,12 @@
 # RETRODATAZIONI — STATO
 
-*Rigenerato da `giudice.py` il 2026-11-30 17:38 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
+*Rigenerato da `giudice.py` il 2026-11-30 17:44 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
 
 Il lavoro: trovare in un libro stampato una parola italiana più antica della data che le dà il Nuovo De Mauro, e provarlo con il foglio. Metodo in `laboratorio/retrodatazioni/METODO.md`.
 
 ## Reggono al giudice
 
+- **irrazionalismo** 1848 (De Mauro: 1917) · «Bullettino delle scienze mediche», serie III, vol. 14, Bologna, Tipografia governativa alla Volpe, 1848, p. 191 (memoria sulle febbri periodiche e sull'endemia palustre) · `schede/irrazionalismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **subconscio** 1900 (De Mauro: 1960) · Camillo Trivero, «La teoria dei bisogni», Torino, Fratelli Bocca, 1900, pp. 173-174 · `schede/subconscio-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **superomismo** 1899 (De Mauro: 1937) · «Rivista d'Italia», anno II, vol. II, 1899, Bollettino bibliografico, p. 202, recensione anonima a Guido Menasci, «Goethe», Firenze, Barbèra, 1899 · `schede/superomismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **panpsichismo** 1885 (De Mauro: av. 1952) · Giuseppe Sergi, «L'origine dei fenomeni psichici e loro significazione biologica», Milano, Fratelli Dumolard, 1885, p. 13, nota 1 (e nell'indice analitico) · `schede/panpsichismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
