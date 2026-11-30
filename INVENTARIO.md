@@ -8,7 +8,7 @@ il giorno e al commit scritti qui sotto. Nessun numero di questo file e' stato e
 | | |
 |---|---|
 | misurato il | 2026-11-30 18:03 UTC |
-| commit | `d8ee115` |
+| commit | `c5461bc` |
 | file trovati su disco | 326 |
 | — di cui **opere** | **258** |
 | — di cui traduzioni (stessa opera, altra lingua) | 50 |
