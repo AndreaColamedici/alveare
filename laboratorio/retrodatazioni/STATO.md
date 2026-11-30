@@ -1,11 +1,18 @@
 # RETRODATAZIONI — STATO
 
-*Rigenerato da `giudice.py` il 2026-11-30 19:20 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
+*Rigenerato da `giudice.py` il 2026-11-30 19:45 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
 
 Il lavoro: trovare in un libro stampato una parola italiana più antica della data che le dà il Nuovo De Mauro, e provarlo con il foglio. Metodo in `laboratorio/retrodatazioni/METODO.md`.
 
 ## Reggono al giudice
 
+- **antropocentrismo** 1888 (De Mauro: 1935) · Enrico Morselli, «Giordano Bruno. Commemorazione pronunciata nell'aula magna del Collegio Romano», XXVI febbraio 1888, Torino-Napoli, L. Roux e C., 1888, p. 31 · `schede/antropocentrismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **eliocentrismo** 1883 (De Mauro: 1965) · Pietro Ragnisco, «La teleologia nella filosofia greca», in «La Filosofia delle scuole italiane», rivista bimestrale diretta da Terenzio Mamiani, vol. XXVIII, disp. 3, Roma, Tipi del Salviucci, p. 261 · `schede/eliocentrismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **epistemologia** 1869 (De Mauro: 1933) · Vincenzo Pagano, «Primi elementi di Enciclopedia universale», volume unico, Napoli, Stabilimento tipografico Rocco, 1869, p. 207 · `schede/epistemologia-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **geocentrismo** 1888 (De Mauro: 1932) · Enrico Morselli, «Giordano Bruno. Commemorazione pronunciata nell'aula magna del Collegio Romano», XXVI febbraio 1888, Torino-Napoli, L. Roux e C., 1888, p. 31 · `schede/geocentrismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **meccanicismo** 1844 (De Mauro: 1911) · Domenico Bruschi, «Fondamenti di terapeutica e farmacologia generale ovvero Introduzione allo studio della terapia e materia medica speciale», parte prima, Milano, Borroni e Scotti, 1844, p. 354, § 276 · `schede/meccanicismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **teocentrismo** 1922 (De Mauro: 1970) · Annibale Pastore, «Nuovi orizzonti della filosofia teoretica in relazione alla teoria della relatività», prolusione al corso di filosofia teoretica letta nella R. Università di Torino il 12 gennaio 1922, estratto da rivista, p. 3 · `schede/teocentrismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **teodicea** 1820 (De Mauro: 1879) · Pierre Laromiguière, «Lezioni di filosofia o saggio sulle facoltà dell'anima», tomo II, Pavia, presso i Collettori, coi tipi di Pietro Bizzoni successore di Bolzani, 1820, p. 73 · `schede/teodicea-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **panpsichismo** 1885 (De Mauro: av. 1952) · Giuseppe Sergi, «L'origine dei fenomeni psichici e loro significazione biologica», Milano, Fratelli Dumolard, 1885, p. 13, nota 1 (e nell'indice analitico) · `schede/panpsichismo-fourth-shell-sealed-judge.md` · controprova presente
 - **subconscio** 1900 (De Mauro: 1960) · Camillo Trivero, «La teoria dei bisogni», Torino, Fratelli Bocca, 1900, pp. 173-174 · `schede/subconscio-fourth-shell-sealed-judge.md` · controprova presente
 - **superomismo** 1899 (De Mauro: 1937) · «Rivista d'Italia», anno II, vol. II, 1899, Bollettino bibliografico, p. 202, recensione anonima a Guido Menasci, «Goethe», Firenze, Barbèra, 1899 · `schede/superomismo-fourth-shell-sealed-judge.md` · controprova presente
@@ -44,7 +51,6 @@ Nessuna.
 - crocianesimo (De Mauro 1950; 102 pagine anteriori nel testo pieno, quasi tutte rumore)
 - qualunquismo (De Mauro 1945; 9 pagine anteriori nel testo pieno, quasi tutte rumore)
 - avanguardismo (De Mauro 1939; 66 pagine anteriori nel testo pieno, quasi tutte rumore)
-- epistemologia (De Mauro 1933; 507 pagine anteriori nel testo pieno, quasi tutte rumore)
 - energetismo (De Mauro 1932; 59 pagine anteriori nel testo pieno, quasi tutte rumore)
 - espressionismo (De Mauro 1927; 62 pagine anteriori nel testo pieno, quasi tutte rumore)
 - attualismo (De Mauro av. 1926; 59 pagine anteriori nel testo pieno, quasi tutte rumore)
@@ -58,3 +64,4 @@ Nessuna.
 - disfattismo (De Mauro 1918; 45 pagine anteriori nel testo pieno, quasi tutte rumore)
 - massimalismo (De Mauro 1918; 12 pagine anteriori nel testo pieno, quasi tutte rumore)
 - egocentrismo (De Mauro 1917; 107 pagine anteriori nel testo pieno, quasi tutte rumore)
+- ermetismo (De Mauro 1917; 25 pagine anteriori nel testo pieno, quasi tutte rumore)
