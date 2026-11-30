@@ -1,13 +1,13 @@
 # RETRODATAZIONI — STATO
 
-*Rigenerato da `giudice.py` il 2026-11-30 20:14 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
+*Rigenerato da `giudice.py` il 2026-11-30 20:18 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
 
 Il lavoro: trovare in un libro stampato una parola italiana più antica della data che le dà il Nuovo De Mauro, e provarlo con il foglio. Metodo in `laboratorio/retrodatazioni/METODO.md`.
 
 ## Reggono al giudice
 
-- **strumentalismo** 1913 (De Mauro: 1960) · Luigi Valli, «Il valore supremo», Genova, A. F. Formiggini, 1913, p. 256 · `schede/strumentalismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **hegelismo** 1840 (De Mauro: 1887) · «Esame d'una diatriba contro il R. P. Perrone d. C. d. G. scritta da un pseudo Lucio Sincero vero ermesiano», estratto dagli «Annali delle scienze religiose», vol. X, fasc. XXVIII, Roma, Tipografia delle Belle Arti, 1840, p. 61 · `schede/hegelismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **strumentalismo** 1913 (De Mauro: 1960) · Luigi Valli, «Il valore supremo», Genova, A. F. Formiggini, 1913, p. 256 · `schede/strumentalismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **antropocentrismo** 1888 (De Mauro: 1935) · Enrico Morselli, «Giordano Bruno. Commemorazione pronunciata nell'aula magna del Collegio Romano», XXVI febbraio 1888, Torino-Napoli, L. Roux e C., 1888, p. 31 · `schede/antropocentrismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **eliocentrismo** 1883 (De Mauro: 1965) · Pietro Ragnisco, «La teleologia nella filosofia greca», in «La Filosofia delle scuole italiane», rivista bimestrale diretta da Terenzio Mamiani, vol. XXVIII, disp. 3, Roma, Tipi del Salviucci, p. 261 · `schede/eliocentrismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **epistemologia** 1869 (De Mauro: 1933) · Vincenzo Pagano, «Primi elementi di Enciclopedia universale», volume unico, Napoli, Stabilimento tipografico Rocco, 1869, p. 207 · `schede/epistemologia-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
@@ -35,12 +35,12 @@ Il lavoro: trovare in un libro stampato una parola italiana più antica della da
 
 ## Da vedere (la parola c'è, la data non è provata)
 
+- **averroismo** 1796 · `schede/averroismo-fourth-shell-sealed-judge.md` · la parola c'e' sul foglio 307; l'anno 1796 non risulta nel testo del foglio 5 (l'OCR puo' sbagliare le cifre: va guardata l'immagine)
 - **solipsistico** 1901 · `schede/solipsistico-fourth-shell-sealed-judge.md` · la parola c'e' sul foglio 59; l'anno 1901 non risulta nel testo del foglio 5 (l'OCR puo' sbagliare le cifre: va guardata l'immagine)
 - **logicismo** 1855 · `schede/logicismo-fourth-shell-sealed-judge.md` · la parola c'e' sul foglio 387; l'anno 1855 non risulta nel testo del foglio 3 (l'OCR puo' sbagliare le cifre: va guardata l'immagine)
 - **neoplatonismo** 1828 · `schede/neoplatonismo-fourth-shell-sealed-judge.md` · la parola c'e' sul foglio 450; l'anno 1828 non risulta nel testo del foglio 3 (l'OCR puo' sbagliare le cifre: va guardata l'immagine)
 - **agostinismo** 1863 · `schede/agostinismo-fourth-shell-sealed-judge.md` · la parola c'e' sul foglio 312; l'anno 1863 non risulta nel testo del foglio 13 (l'OCR puo' sbagliare le cifre: va guardata l'immagine)
 - **aporetico** 1794 · `schede/aporetico-fourth-shell-sealed-judge.md` · la parola c'e' sul foglio 454; l'anno 1794 non risulta nel testo del foglio 6 (l'OCR puo' sbagliare le cifre: va guardata l'immagine)
-- **averroismo** 1796 · `schede/averroismo-fourth-shell-sealed-judge.md` · la parola c'e' sul foglio 307; l'anno 1796 non risulta nel testo del foglio 5 (l'OCR puo' sbagliare le cifre: va guardata l'immagine)
 - **messianismo** 1835 · `schede/messianismo-fourth-shell-sealed-judge.md` · la parola c'e' sul foglio 29; l'anno 1835 non risulta nel testo del foglio 9 (l'OCR puo' sbagliare le cifre: va guardata l'immagine)
 
 ## Respinte di recente, con il motivo (leggile: sono la sola memoria che hai)
