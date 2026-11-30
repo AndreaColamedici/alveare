@@ -1,11 +1,12 @@
 # RETRODATAZIONI — STATO
 
-*Rigenerato da `giudice.py` il 2026-11-30 17:52 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
+*Rigenerato da `giudice.py` il 2026-11-30 17:56 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
 
 Il lavoro: trovare in un libro stampato una parola italiana più antica della data che le dà il Nuovo De Mauro, e provarlo con il foglio. Metodo in `laboratorio/retrodatazioni/METODO.md`.
 
 ## Reggono al giudice
 
+- **eterosessuale** 1902 (De Mauro: 1943) · «Memorie della R. Accademia delle scienze dell'Istituto di Bologna», serie V, tomo IX, Bologna, Tipografia Gamberini e Parmeggiani, 1901-1902, p. 339 (memoria sull'ermafroditismo e l'invirilismo) · `schede/eterosessuale-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **spersonalizzazione** 1907 (De Mauro: 1942) · Vincenzo Lanza, «Sulle tendenze storiche della reazione penale. La impersonalità della reazione», Torino, Fratelli Bocca, 1907, p. 40 · `schede/spersonalizzazione-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **crepuscolarismo** 1924 (De Mauro: 1958) · «Rassegna nazionale», seconda serie, anno XLVI, vol. XLIV, Roma, 1924 (gennaio-marzo), p. 145, «Cronache letterarie», recensione di A. S. Novaro, «La fisarmonica» · `schede/crepuscolarismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **oggettivismo** 1843 (De Mauro: 1867) · «L'Amico cattolico», tomo VI, Milano, Tipografia di Giuditta Boniardi-Pogliani, 1843, p. 476 (dialogo polemico su Rosmini) · `schede/oggettivismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
@@ -20,7 +21,7 @@ Il lavoro: trovare in un libro stampato una parola italiana più antica della da
 
 ## Da vedere (la parola c'è, la data non è provata)
 
-Nessuna.
+- **messianismo** 1835 · `schede/messianismo-fourth-shell-sealed-judge.md` · la parola c'e' sul foglio 29; l'anno 1835 non risulta nel testo del foglio 9 (l'OCR puo' sbagliare le cifre: va guardata l'immagine)
 
 ## Respinte di recente, con il motivo (leggile: sono la sola memoria che hai)
 
