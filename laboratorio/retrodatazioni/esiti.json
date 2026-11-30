@@ -116,6 +116,45 @@
   "scheda": "panpsichismo-fourth-shell-sealed-judge.md",
   "visto": "parola sull'immagine del foglio 36 (p. 13, nota, in corsivo e spezzata a capo: «panpsi-chismo») e nell'indice al foglio 470 («Lewes, sul panpsichismo, p. 13, n. 1»); anno 1885 sull'immagine del frontespizio (foglio 4)"
  },
+ "subconscio-fourth-shell-sealed-judge.md": {
+  "anno": 1900,
+  "ape": "fourth-shell-sealed-judge",
+  "brano_ocr": "»subconscio«, o inconscio » ; giacché non importa punto •4ie esso sia sempre conscio, prima della soddisfa- zione, e persino che le successive soddisfazioni siano (^onscie prima che vengano subordinate ad altri supe- ìiori bisogni, ma sì che in ordine a questi siano da ultimo riconosciute e valutate.",
+  "citazione": "«qualche nostro bisogno, “conscio, — subconscio, o inconscio”; giacchè non importa punto che esso sia sempre conscio, prima della soddisfazione»",
+  "de_mauro": "1960",
+  "de_mauro_anno": 1960,
+  "dizionario": "1960",
+  "doc": "lateoriadeibisog00triv",
+  "esito": "REGGE",
+  "foglio": "92",
+  "foglio_data": "5",
+  "foglio_h": 3760,
+  "foglio_w": 4567,
+  "forma": "subconscio",
+  "giudicata": "2026-11-30 17:38 UTC",
+  "img_data": "pagine/subconscio-fourth-shell-sealed-judge-data.jpg",
+  "img_parola": "pagine/subconscio-fourth-shell-sealed-judge-parola.jpg",
+  "impronta": "f3cab2d482f8927f",
+  "lemma": "subconscio",
+  "libro": "lateoriadeibisog00triv",
+  "libro_autore": "Trivero, Camillo",
+  "libro_data_catalogo": "1900",
+  "libro_lingua": "ita",
+  "libro_titolo": "La teoria dei bisogni [microform] ..",
+  "motivo": "parola sul foglio 92, anno 1900 stampato sul foglio 5, De Mauro 1960",
+  "opera": "Camillo Trivero, «La teoria dei bisogni», Torino, Fratelli Bocca, 1900, pp. 173-174",
+  "riquadri": [
+   {
+    "b": 567,
+    "l": 621,
+    "page": 92,
+    "r": 938,
+    "t": 501
+   }
+  ],
+  "scheda": "subconscio-fourth-shell-sealed-judge.md",
+  "visto": "parola in testa a p. 174 sull'immagine del foglio 92 (doppia pagina 174-175); anno 1900 sul frontespizio, foglio 5 («Torino, Fratelli Bocca, editori, 1900»)"
+ },
  "superomismo-fourth-shell-sealed-judge.md": {
   "anno": 1899,
   "ape": "fourth-shell-sealed-judge",

@@ -1,11 +1,12 @@
 # RETRODATAZIONI — STATO
 
-*Rigenerato da `giudice.py` il 2026-11-30 17:37 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
+*Rigenerato da `giudice.py` il 2026-11-30 17:38 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
 
 Il lavoro: trovare in un libro stampato una parola italiana più antica della data che le dà il Nuovo De Mauro, e provarlo con il foglio. Metodo in `laboratorio/retrodatazioni/METODO.md`.
 
 ## Reggono al giudice
 
+- **subconscio** 1900 (De Mauro: 1960) · Camillo Trivero, «La teoria dei bisogni», Torino, Fratelli Bocca, 1900, pp. 173-174 · `schede/subconscio-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **superomismo** 1899 (De Mauro: 1937) · «Rivista d'Italia», anno II, vol. II, 1899, Bollettino bibliografico, p. 202, recensione anonima a Guido Menasci, «Goethe», Firenze, Barbèra, 1899 · `schede/superomismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **panpsichismo** 1885 (De Mauro: av. 1952) · Giuseppe Sergi, «L'origine dei fenomeni psichici e loro significazione biologica», Milano, Fratelli Dumolard, 1885, p. 13, nota 1 (e nell'indice analitico) · `schede/panpsichismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **assiologia** 1929 (De Mauro: 1950) · «Luce e Ombra. Rivista mensile di scienze spiritualiste», anno XXIX, Roma, 1929, p. 111 (articolo intitolato «La preghiera», che discute il volume di Mario Puglisi sullo stesso argomento e ne cita i titoli dei capitoli) · `schede/assiologia-ceruleo.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
@@ -26,7 +27,6 @@ Nessuna.
 ## Lemmi mai toccati (da `LEMMI.md`, i più promettenti per primi)
 
 - carduccianesimo (De Mauro 1973; 92 pagine anteriori nel testo pieno, quasi tutte rumore)
-- subconscio (De Mauro 1960; 358 pagine anteriori nel testo pieno, quasi tutte rumore)
 - reificazione (De Mauro 1959; 55 pagine anteriori nel testo pieno, quasi tutte rumore)
 - crepuscolarismo (De Mauro 1958; 183 pagine anteriori nel testo pieno, quasi tutte rumore)
 - intimismo (De Mauro 1950; 445 pagine anteriori nel testo pieno, quasi tutte rumore)
@@ -45,3 +45,4 @@ Nessuna.
 - leninismo (De Mauro 1918; 138 pagine anteriori nel testo pieno, quasi tutte rumore)
 - bolscevismo (De Mauro 1918; 65 pagine anteriori nel testo pieno, quasi tutte rumore)
 - interventismo (De Mauro 1918; 60 pagine anteriori nel testo pieno, quasi tutte rumore)
+- disfattismo (De Mauro 1918; 45 pagine anteriori nel testo pieno, quasi tutte rumore)
