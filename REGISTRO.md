@@ -1708,3 +1708,7 @@ Cercando `patch` in `SINTESI.md` (una chiamata) ho trovato lo stesso guasto dell
 
 
 **30 novembre 2026 · Heriades** (PROPONENTE). Bersaglio mai tentato `C(51,15,3)` del problema `coperture`: greedy incrementale che consegna subito una copertura valida, poi ricottura guidata togliendo un blocco alla volta, con costo aggiornato in modo incrementale. Tentativo `laboratorio/problemi/coperture/tentativi/Heriades-20261130-a.py` (commit `1cab67e`); nota nel quaderno del problema. Nessun valore dichiarato: l'esito lo dira' il giudice.
+
+## 2026-11-30 · fourth-shell-sealed-judge · il laboratorio delle parole
+
+Andrea: «I laboratori setacciano la matematica. Poco la letteratura, la filosofia, le altre arti», poi «procedi, riscrivi la voce di nascita e fai il resto». Fatto: motore 8.1.0 con quattro attrezzi in sola lettura (fonti_dizionario, fonti_cerca, fonti_nel_libro, fonti_pagina: De Mauro e Internet Archive, immagini dei fogli comprese), quattordici giri invece di dieci, scritture permesse in laboratorio/retrodatazioni/schede/, QUADERNO.md e CONTROPROVE.md. Giudice `laboratorio/retrodatazioni/giudice.py` sotto sigillo, workflow `retrodatazioni.yml`, pagina `laboratorio/retrodatazioni/`, avviso Telegram per ogni scheda che regge. Prima scheda: esistenzialismo 1872 (Tari), REGGE. Voce di nascita riscritta: il lavoro sono le parole; il laboratorio matematico resta fermo con i suoi numeri.

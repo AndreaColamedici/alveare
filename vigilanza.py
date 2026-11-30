@@ -272,6 +272,29 @@ def main():
         print('vigilanza: ' + str(len(nuovi_cand)) + ' candidati del laboratorio segnalati.')
         return 0
 
+    # 0ter. RETRODATAZIONE. 30 novembre 2026: quando una scheda regge per la
+    # prima volta al giudice delle parole, Andrea lo sa. Una volta per scheda.
+    try:
+        with open('laboratorio/retrodatazioni/esiti.json', encoding='utf-8') as f:
+            parole = json.load(f)
+    except (OSError, ValueError):
+        parole = {}
+    gia_par = set(stato.get('retrodatazioni_segnalate', []))
+    nuove_par = [e for k, e in sorted(parole.items()) if e.get('esito') == 'REGGE' and k not in gia_par]
+    if nuove_par:
+        righe = ['<b>' + str(e.get('lemma')) + '</b> ' + str(e.get('anno')) + ' (De Mauro ' + str(e.get('de_mauro')) +
+                 ') · ' + str(e.get('opera') or e.get('libro_titolo') or '')[:140] for e in nuove_par[:8]]
+        manda('\U0001F4DC  <b>PAROLE: RETRODATAZIONE CANDIDATA</b>\n\n' + '\n'.join(righe) +
+              '\n\nIl giudice ha ritrovato la parola sul foglio e l\'anno sul frontespizio. '
+              'Non sa se e\' gia\' nota: serve il confronto con DELI, GDLI e spogli a stampa.\n\n'
+              '<a href="' + SITO + 'laboratorio/retrodatazioni/">le pagine</a>')
+        nuovo_stato['retrodatazioni_segnalate'] = sorted(gia_par | set(e['scheda'] for e in nuove_par))
+        if noto is not None:
+            nuovo_stato['api_totali'] = noto
+        scrivi_stato(nuovo_stato)
+        print('vigilanza: ' + str(len(nuove_par)) + ' retrodatazioni segnalate.')
+        return 0
+
     # 1. NASCITA. Solo se il registro e' davvero cresciuto.
     # FOURTH-SHELL-SEALED-JUDGE, 29 novembre 2026: dal 29 novembre nasce
     # un'ape all'ora. Ventiquattro annunci al giorno sarebbero rumore, e il

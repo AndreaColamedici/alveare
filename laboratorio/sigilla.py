@@ -12,7 +12,8 @@ import os
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(RADICE)
-elenco = sorted(glob.glob("laboratorio/*.py") + glob.glob("laboratorio/problemi/*/verifica.py") +
+elenco = sorted(glob.glob("laboratorio/*.py") + glob.glob("laboratorio/retrodatazioni/*.py") +
+                glob.glob("laboratorio/problemi/*/verifica.py") +
                 glob.glob("laboratorio/problemi/*/problema.json"))
 with open(".github/workflows/laboratorio.sigilli", "w") as f:
     for p in elenco:

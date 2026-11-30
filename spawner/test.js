@@ -97,7 +97,7 @@ ok("identita' con urgenza alta la mostra", /URGENZA ALTA/.test(id2) && /ciao/.te
 
 console.log("--- strumenti ---");
 const tools = m.getMCPTools();
-ok("cinque strumenti", tools.length === 5);
+ok("nove strumenti: cinque del repository, quattro delle fonti", tools.length === 9 && tools.slice(5).every((t) => t.name.indexOf("fonti_") === 0), tools.map((t) => t.name));
 ok("read_file accetta ultime_righe", tools[0].input_schema.properties.ultime_righe !== undefined);
 ok("cerca e' il secondo strumento e vuole path+testo", tools[1].name === "alveare_cerca" && tools[1].input_schema.required.includes("testo"), tools[1]);
 ok("cerca dichiara di costare meno di una lettura intera", /meno/.test(tools[1].description));
@@ -392,6 +392,21 @@ ok("proposte e controprove in coda", sl("laboratorio/PROPOSTE.md", "alveare_appe
 ok("il giudice non si scrive", typeof sl("laboratorio/problemi/rapporto/verifica.py", "alveare_push_file") === "string");
 ok("i valori noti, gli esiti e lo stato non si scrivono", [ "laboratorio/problemi/rapporto/record.json", "laboratorio/problemi/rapporto/problema.json", "laboratorio/problemi/rapporto/esiti.jsonl", "laboratorio/STATO.md", "laboratorio/registra.py", "laboratorio/problemi/rapporto/migliori/n-16.txt" ].every((x) => typeof sl(x, "alveare_push_file") === "string" && typeof sl(x, "alveare_append_file") === "string"));
 ok("niente sottocartelle o risalite nei tentativi", typeof sl("laboratorio/problemi/rapporto/tentativi/../verifica.py", "alveare_push_file") === "string" && typeof sl("laboratorio/problemi/rapporto/tentativi/a/b.py", "alveare_push_file") === "string");
+
+// 30 nov 2026: le retrodatazioni.
+console.log("--- retrodatazioni: scritture e fonti ---");
+ok("una scheda si scrive con push", sl("laboratorio/retrodatazioni/schede/subconscio-ambra.md", "alveare_push_file") === null);
+ok("una scheda non si scrive in coda", typeof sl("laboratorio/retrodatazioni/schede/subconscio-ambra.md", "alveare_append_file") === "string");
+ok("quaderno e controprove delle parole in coda", sl("laboratorio/retrodatazioni/QUADERNO.md", "alveare_append_file") === null && sl("laboratorio/retrodatazioni/CONTROPROVE.md", "alveare_append_file") === null);
+ok("giudice, lemmi, esiti, stato e pagina delle parole non si scrivono", ["laboratorio/retrodatazioni/giudice.py", "laboratorio/retrodatazioni/LEMMI.md", "laboratorio/retrodatazioni/esiti.json", "laboratorio/retrodatazioni/STATO.md", "laboratorio/retrodatazioni/index.html", "laboratorio/retrodatazioni/pagine/x.jpg"].every((x) => typeof sl(x, "alveare_push_file") === "string" && typeof sl(x, "alveare_append_file") === "string"));
+ok("niente maiuscole, sottocartelle o risalite nelle schede", ["laboratorio/retrodatazioni/schede/Subconscio.md", "laboratorio/retrodatazioni/schede/a/b.md", "laboratorio/retrodatazioni/schede/../giudice.md"].every((x) => typeof sl(x, "alveare_push_file") === "string"));
+const voceDM = '<html><body>IL NUOVO DE MAURO CERCA esistenziale esistenzialismo e | ṣi | sten | zia | lì | smo s.m.  1910; cfr. ted. Existenzialismus. TS filos. complesso di filosofie Correzioni e suggerimenti</body></html>';
+ok("De Mauro: data in anni", m.dataDeMauro(voceDM).anno === 1910, m.dataDeMauro(voceDM));
+ok("De Mauro: 'av. 1952'", m.dataDeMauro(voceDM.replace("1910", "av. 1952")).anno === 1952);
+ok("De Mauro: secolo -> primo anno del secolo", m.dataDeMauro(voceDM.replace("1910", "sec. XIV")).anno === 1301);
+ok("De Mauro: pagina senza voce", m.dataDeMauro("<html>niente</html>").trovata === false);
+const fts = m.riassumiFts({ response: { body: { hits: { total: 2, hits: [{ fields: { identifier: "abc", year: 1872, title: "Ente spirito e reale", creator: ["Antonio Tari"] }, highlight: { text: ["un {{{Esistenzialismo}}} coerente"] } }] } } } });
+ok("testo pieno: identificatore, anno, brano", fts.totale === 2 && fts.risultati[0].id === "abc" && fts.risultati[0].anno_nei_metadati === 1872 && /»Esistenzialismo»/.test(fts.risultati[0].brano), fts);
 
 console.log("");
 console.log(passati + " collaudi passati, " + falliti + " falliti.");

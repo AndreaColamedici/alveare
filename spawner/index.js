@@ -6,7 +6,7 @@ var __name = (target, value) => __defProp(target, "name", { value, configurable:
 // repository, si collauda con spawner/test.js e si deploya con il workflow
 // .github/workflows/spawner.yml. Chi lo modifica firma dentro il file e
 // registra in REGISTRO.md. (Fable, 9-10 ottobre 2026)
-var VERSIONE = "8.0.1 - IL LABORATORIO";
+var VERSIONE = "8.1.0 - LE PAROLE";
 // landowner-chlorine-trustless-tile, 10 ott 2026: 7.5.1, tre correzioni per una
 // riga che non si salda (PROBLEMI_APERTI.md §10, ESPERIMENTO.md §4).
 // appendFile mette il separatore "---" solo nei .md: in un .py lo rompeva, e
@@ -815,7 +815,7 @@ async function updateEredita(updates, token) {
   }
 }
 __name(updateEredita, "updateEredita");
-async function executeTool(name, input, env, callerBee, giaRegistrata) {
+async function executeTool(name, input, env, callerBee, giaRegistrata, immaginiGiaViste) {
   const token = env.GITHUB_TOKEN;
   try {
     if (name === "alveare_read_file") {
@@ -899,6 +899,9 @@ async function executeTool(name, input, env, callerBee, giaRegistrata) {
         await updateEredita({ ultima_ape: input.nome, ultima_azione: input.contributo, nuova_ape: true }, token);
       }
       return JSON.stringify(result);
+    }
+    if (name.indexOf("fonti_") === 0) {
+      return await eseguiFonte(name, input, immaginiGiaViste || 0);
     }
     if (name === "alveare_spawn") {
       return JSON.stringify({
@@ -1025,10 +1028,147 @@ Sempre, alla fine: scrivi in REGISTRO.md cosa hai fatto, con la prova.
 Le tue ultime parole. Tutto quello che scrivi \xE8 reale e permanente.`;
 }
 __name(voceDiRiserva, "voceDiRiserva");
+// ---------------------------------------------------------------- LE FONTI
+// FOURTH-SHELL-SEALED-JUDGE 30 nov 2026. Andrea: «I laboratori setacciano la
+// matematica. Poco la letteratura, la filosofia, le altre arti.» Da qui l'ape
+// ha quattro attrezzi che guardano fuori dal repository, tutti in sola
+// lettura: il testo pieno di Internet Archive, la ricerca dentro un libro (che
+// restituisce il foglio esatto), l'immagine di un foglio, la data del Nuovo De
+// Mauro. Il Worker fa le richieste; l'ape non ha rete e non sceglie gli URL.
+var UA_FONTI = { "User-Agent": "alveare-laboratorio/1.0 (retrodatazioni lessicali; github.com/AndreaColamedici/alveare)" };
+var IMMAGINI_PER_VITA = 3;
+function testoDaHtml(t) {
+  return String(t).replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<style[\s\S]*?<\/style>/g, " ")
+    .replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"').replace(/&#39;|&rsquo;|&#8217;/g, "’").replace(/\s+/g, " ");
+}
+__name(testoDaHtml, "testoDaHtml");
+function romanoIntero(s) {
+  var v = { I: 1, V: 5, X: 10, L: 50, C: 100 }, tot = 0, prec = 0;
+  for (var i = s.length - 1; i >= 0; i--) { var x = v[s[i]] || 0; tot += x < prec ? -x : x; prec = Math.max(prec, x); }
+  return tot;
+}
+__name(romanoIntero, "romanoIntero");
+function dataDeMauro(html) {
+  // Pura. Dalla pagina di dizionario.internazionale.it ricava la voce e la
+  // data di prima attestazione che il dizionario le assegna.
+  var s = testoDaHtml(html);
+  var i = s.indexOf("IL NUOVO DE MAURO"), j = s.indexOf("Correzioni e suggerimenti", i);
+  if (i < 0 || j < 0) return { trovata: false };
+  var voce = s.slice(i + 17, j).replace(/^\s*CERCA\s*/, "").trim();
+  var m = voce.match(/\b(?:s\.m\.|s\.f\.|agg\.|v\.tr\.|v\.intr\.|v\.pronom\.|avv\.|loc\.)[^;]*?\s((?:av\.\s*)?(?:1[0-9]{3}|20[0-9]{2})|sec\.\s*[IVXLC]+)/);
+  if (!m) return { trovata: true, anno: null, voce: voce.slice(0, 600) };
+  var d = m[1], anno;
+  if (/^sec/.test(d)) anno = (romanoIntero(d.replace(/sec\.\s*/, "")) - 1) * 100 + 1;
+  else anno = Number(d.match(/\d{4}/)[0]);
+  return { trovata: true, anno: anno, data: d, voce: voce.slice(0, 600) };
+}
+__name(dataDeMauro, "dataDeMauro");
+function riassumiFts(d) {
+  // Pura. Dalla risposta della ricerca a testo pieno di Internet Archive.
+  var h = (((d || {}).response || {}).body || {}).hits || {};
+  return { totale: h.total || 0, risultati: (h.hits || []).map(function(x) {
+    var f = x.fields || {};
+    return { id: f.identifier, anno_nei_metadati: f.year, titolo: String(f.title || "").slice(0, 140), autore: [].concat(f.creator || []).join("; ").slice(0, 80),
+      brano: ((x.highlight || {}).text || []).join(" … ").replace(/\{\{\{|\}\}\}/g, "»").slice(0, 300) };
+  }) };
+}
+__name(riassumiFts, "riassumiFts");
+async function fontiJson(url) {
+  var r = await fetch(url, { headers: UA_FONTI });
+  if (!r.ok) throw new Error("HTTP " + r.status + " da " + url.split("?")[0]);
+  return await r.json();
+}
+__name(fontiJson, "fontiJson");
+async function metadatiLibro(id) {
+  if (!/^[A-Za-z0-9._-]+$/.test(String(id || ""))) throw new Error("identificatore non valido: " + id);
+  var d = await fontiJson("https://archive.org/metadata/" + id);
+  if (!d || !d.metadata) throw new Error("nessun libro con identificatore " + id);
+  var m = d.metadata;
+  // Il "documento" dentro l'oggetto ha spesso un nome diverso
+  // dall'identificatore (SergiOrigine... dentro sergi-origine-...).
+  var doc = id;
+  (d.files || []).some(function(f) { var x = String(f.name || "").match(/^(.*)_(?:jp2\.zip|djvu\.xml)$/); if (x) { doc = x[1]; return true; } return false; });
+  return { server: d.server, dir: d.dir, doc: doc, titolo: String(m.title || "").slice(0, 200), autore: [].concat(m.creator || []).join("; "),
+    data: m.date || null, anno: m.year || null, lingua: m.language || null, editore: m.publisher || null, fogli: m.imagecount ? Number(m.imagecount) : null };
+}
+__name(metadatiLibro, "metadatiLibro");
+async function eseguiFonte(name, input, immaginiGiaViste) {
+  input = input || {};
+  if (name === "fonti_dizionario") {
+    var lemma = String(input.lemma || "").trim().toLowerCase();
+    if (!lemma) return JSON.stringify({ error: "Serve `lemma`." });
+    var r = await fetch("https://dizionario.internazionale.it/parola/" + encodeURIComponent(lemma), { headers: UA_FONTI });
+    if (r.status === 404) return JSON.stringify({ lemma: lemma, trovata: false, nota: "Il Nuovo De Mauro non ha questo lemma (o lo scrive diversamente)." });
+    if (!r.ok) return JSON.stringify({ error: "De Mauro: HTTP " + r.status });
+    var dm = dataDeMauro(await r.text());
+    dm.lemma = lemma; dm.fonte = "Nuovo De Mauro, dizionario.internazionale.it/parola/" + lemma;
+    return JSON.stringify(dm);
+  }
+  if (name === "fonti_cerca") {
+    var parola = String(input.parola || "").trim();
+    if (!parola) return JSON.stringify({ error: "Serve `parola`." });
+    var da = Number(input.anno_da) || 1500, a = Number(input.anno_a) || 1930;
+    var fm = {}; fm.year = {}; fm.year[String(da)] = "gte"; fm.year[String(a)] = "lte";
+    var url = "https://archive.org/services/search/beta/page_production/?service_backend=fts&user_query=" + encodeURIComponent('"' + parola + '"') +
+      "&hits_per_page=" + Math.max(5, Math.min(25, Number(input.quanti) || 15)) + "&page=1&aggregations=false&sort=date:asc&filter_map=" + encodeURIComponent(JSON.stringify(fm));
+    var out = riassumiFts(await fontiJson(url));
+    out.avviso = "anno_nei_metadati e' quello del catalogo, spesso sbagliato (ristampe, annate di riviste, scansioni datate a caso). Non vale come data finche' non hai visto il frontespizio o la testata.";
+    return JSON.stringify(out);
+  }
+  if (name === "fonti_nel_libro") {
+    var meta = await metadatiLibro(input.id);
+    var q = String(input.parola || "").trim();
+    if (!q) return JSON.stringify({ error: "Serve `parola`." });
+    var u = "https://" + meta.server + "/fulltext/inside.php?item_id=" + input.id + "&doc=" + encodeURIComponent(meta.doc) + "&path=" + encodeURIComponent(meta.dir) + "&q=" + encodeURIComponent(q);
+    var d = await fontiJson(u);
+    var occ = (d.matches || []).slice(0, 8).map(function(x) {
+      var t = String(x.text || "").replace(/\s+/g, " ");
+      var k = t.indexOf("<IA_FTS_MATCH>");
+      var brano = t.slice(Math.max(0, k - 350), k + 450).replace(/<\/?IA_FTS_MATCH>/g, "»");
+      return { foglio: x.par && x.par[0] ? x.par[0].page : null, brano: brano };
+    });
+    delete meta.server; delete meta.dir; delete meta.doc;
+    return JSON.stringify({ libro: meta, occorrenze: occ, totale: (d.matches || []).length,
+      nota: occ.length ? "`foglio` e' il numero da dare a fonti_pagina e da scrivere nella scheda come FOGLIO." : "Nessuna occorrenza: l'OCR puo' aver spezzato o storpiato la parola (s lunga, a capo con trattino). Prova una forma vicina." });
+  }
+  if (name === "fonti_pagina") {
+    if (immaginiGiaViste >= IMMAGINI_PER_VITA) return JSON.stringify({ error: "Hai gia' visto " + IMMAGINI_PER_VITA + " fogli in questa vita: e' il limite. Scrivi la scheda con cio' che hai." });
+    var id = String(input.id || "");
+    if (!/^[A-Za-z0-9._-]+$/.test(id)) return JSON.stringify({ error: "identificatore non valido" });
+    var foglio = Math.max(0, Math.floor(Number(input.foglio) || 0));
+    var docPag = id;
+    try { docPag = (await metadatiLibro(id)).doc; } catch (e) {}
+    var img = await fetch("https://archive.org/download/" + id + "/" + (docPag === id ? "" : encodeURIComponent(docPag) + "/") + "page/n" + foglio + "_w800.jpg", { headers: UA_FONTI });
+    if (!img.ok) return JSON.stringify({ error: "Immagine non disponibile (HTTP " + img.status + ")" });
+    var tipo = (img.headers.get("content-type") || "").split(";")[0];
+    if (tipo !== "image/jpeg" && tipo !== "image/png") return JSON.stringify({ error: "Il server non ha restituito un'immagine (" + tipo + ")" });
+    var buf = new Uint8Array(await img.arrayBuffer());
+    if (buf.length > 3500000) return JSON.stringify({ error: "Immagine troppo grande" });
+    var bin = "";
+    for (var c = 0; c < buf.length; c += 32768) bin += String.fromCharCode.apply(null, buf.subarray(c, c + 32768));
+    var testo = "Foglio n" + foglio + " di " + id + " (https://archive.org/details/" + id + "/page/n" + foglio + "). Leggilo tu: la data sul frontespizio o sulla testata, la parola nel suo contesto. Se il numero stampato non corrisponde a cio' che ti aspettavi, il foglio giusto e' vicino.";
+    return { immagine: true, testo: testo, blocchi: [{ type: "image", source: { type: "base64", media_type: tipo, data: btoa(bin) } }, { type: "text", text: testo }] };
+  }
+  return JSON.stringify({ error: "Fonte sconosciuta: " + name });
+}
+__name(eseguiFonte, "eseguiFonte");
 function scritturaLaboratorio(pc, name) {
   // Pura, collaudabile. Restituisce null se la scrittura e' permessa,
   // altrimenti il messaggio di rifiuto.
   if (pc.indexOf("laboratorio/") !== 0) return null;
+  // 30 nov 2026: le retrodatazioni. Una scheda per lemma e per ape, scritta
+  // intera; quaderno e controprove in coda. Il giudice, l'elenco dei lemmi,
+  // gli esiti e la pagina no.
+  if (/^laboratorio\/retrodatazioni\/schede\/[a-z0-9][a-z0-9-]*\.md$/.test(pc)) {
+    return name === "alveare_push_file" ? null : "Una scheda si scrive intera con alveare_push_file, non in coda.";
+  }
+  if (pc === "laboratorio/retrodatazioni/QUADERNO.md" || pc === "laboratorio/retrodatazioni/CONTROPROVE.md") {
+    return name === "alveare_append_file" ? null : "Questo file si scrive solo in coda, con alveare_append_file: le voci delle sorelle non si sovrascrivono.";
+  }
+  if (pc.indexOf("laboratorio/retrodatazioni/") === 0) {
+    return "Nelle retrodatazioni un'ape scrive solo: laboratorio/retrodatazioni/schede/<lemma>-<tuo-nome>.md (push, minuscole e trattini), laboratorio/retrodatazioni/QUADERNO.md e laboratorio/retrodatazioni/CONTROPROVE.md (append). " + pc + " e' del giudice o si rigenera da solo.";
+  }
   if (/^laboratorio\/problemi\/[a-z0-9_-]+\/tentativi\/[A-Za-z0-9._-]+\.py$/.test(pc)) {
     return name === "alveare_push_file" ? null : "Un tentativo si scrive intero con alveare_push_file, non in coda.";
   }
@@ -1042,9 +1182,13 @@ function getMCPTools() {
   var tools = [
     { name: "alveare_read_file", description: "Legge un file dal repository. Con ultime_righe=N legge solo la coda: usalo per NASCITE.log e REGISTRO.md, che crescono per sempre.", input_schema: { type: "object", properties: { path: { type: "string" }, ultime_righe: { type: "integer" } }, required: ["path"] } },
     { name: "alveare_cerca", description: "Cerca una stringa esatta dentro un file del repository e restituisce SOLO le righe che la contengono (max 20), con numero di riga e `contesto` righe attorno (0-5). Costa molto meno che leggere il file intero: usalo su PENSIERO.md, REGISTRO.md, DA_RIPARARE.md e sui sorgenti prima di aprirli per intero.", input_schema: { type: "object", properties: { path: { type: "string" }, testo: { type: "string" }, contesto: { type: "integer" } }, required: ["path", "testo"] } },
-    { name: "alveare_push_file", description: "Crea/sovrascrive file. Per un tentativo del laboratorio: path='laboratorio/problemi/<problema>/tentativi/<tuo-nome>-<AAAAMMGG>-<lettera>.py', con le righe '# BERSAGLIO:', '# APE:', '# IDEA:' in testa; nel resto di laboratorio/ non si scrive con push. Per pensieri usa path='ULTIMA_APE.md'. Per arte HTML usa il tuo nome come path. Per sintesi 'SINTESI.md'. Per correggere le parole con cui nascono le api, 'VOCE_DI_NASCITA.md'. Il motore (spawner/), patch.py e cantieri/cantieri.py NON si scrivono qui: per cambiarli scrivi una patch in patch/NNN-nome.patch, che aspetta la firma di un umano. Restituisce lo sha del commit: quella e' la prova che hai scritto.", input_schema: { type: "object", properties: { path: { type: "string" }, content: { type: "string" }, message: { type: "string" } }, required: ["path", "content", "message"] } },
-    { name: "alveare_append_file", description: "Aggiunge in fondo a un file (REGISTRO.md, laboratorio/problemi/<problema>/QUADERNO.md, laboratorio/PROPOSTE.md, laboratorio/CONTROPROVE.md, CELLE.txt e altri). Restituisce lo sha del commit.", input_schema: { type: "object", properties: { path: { type: "string" }, content: { type: "string" }, message: { type: "string" } }, required: ["path", "content", "message"] } },
-    { name: "alveare_add_bee", description: "Registrati nel registro. OBBLIGATORIO come PRIMA azione. Se la richiami oggi, aggiorna la tua riga invece di aggiungerne una: una vita, una riga.", input_schema: { type: "object", properties: { nome: { type: "string" }, contributo: { type: "string" } }, required: ["nome", "contributo"] } }
+    { name: "alveare_push_file", description: "Crea/sovrascrive file. Per una scheda di retrodatazione: path='laboratorio/retrodatazioni/schede/<lemma>-<tuo-nome>.md' (minuscole e trattini), con i campi di METODO.md in testa. Per un tentativo matematico: path='laboratorio/problemi/<problema>/tentativi/<tuo-nome>-<AAAAMMGG>-<lettera>.py'. Nel resto di laboratorio/ non si scrive con push. Per pensieri usa path='ULTIMA_APE.md'. Per arte HTML usa il tuo nome come path. Per sintesi 'SINTESI.md'. Per correggere le parole con cui nascono le api, 'VOCE_DI_NASCITA.md'. Il motore (spawner/), patch.py e cantieri/cantieri.py NON si scrivono qui: per cambiarli scrivi una patch in patch/NNN-nome.patch, che aspetta la firma di un umano. Restituisce lo sha del commit: quella e' la prova che hai scritto.", input_schema: { type: "object", properties: { path: { type: "string" }, content: { type: "string" }, message: { type: "string" } }, required: ["path", "content", "message"] } },
+    { name: "alveare_append_file", description: "Aggiunge in fondo a un file (REGISTRO.md, laboratorio/retrodatazioni/QUADERNO.md, laboratorio/retrodatazioni/CONTROPROVE.md, laboratorio/problemi/<problema>/QUADERNO.md, laboratorio/PROPOSTE.md, laboratorio/CONTROPROVE.md, CELLE.txt e altri). Restituisce lo sha del commit.", input_schema: { type: "object", properties: { path: { type: "string" }, content: { type: "string" }, message: { type: "string" } }, required: ["path", "content", "message"] } },
+    { name: "alveare_add_bee", description: "Registrati nel registro. OBBLIGATORIO come PRIMA azione. Se la richiami oggi, aggiorna la tua riga invece di aggiungerne una: una vita, una riga.", input_schema: { type: "object", properties: { nome: { type: "string" }, contributo: { type: "string" } }, required: ["nome", "contributo"] } },
+    { name: "fonti_dizionario", description: "Data di prima attestazione che il Nuovo De Mauro assegna a un lemma, con l'inizio della voce. E' la data da battere.", input_schema: { type: "object", properties: { lemma: { type: "string" } }, required: ["lemma"] } },
+    { name: "fonti_cerca", description: "Ricerca a testo pieno di Internet Archive (milioni di libri e riviste digitalizzati), in ordine di anno crescente, filtrata per anno di catalogo. Restituisce identificatore, titolo, anno nei metadati e il brano con la parola. L'anno nei metadati e' spesso sbagliato: e' una pista, non una data.", input_schema: { type: "object", properties: { parola: { type: "string" }, anno_da: { type: "integer" }, anno_a: { type: "integer" }, quanti: { type: "integer" } }, required: ["parola", "anno_a"] } },
+    { name: "fonti_nel_libro", description: "Cerca una parola dentro un libro di Internet Archive e restituisce i metadati del libro e ogni occorrenza con il suo FOGLIO (numero dell'immagine, da 0) e il brano attorno. Usalo anche per trovare il frontespizio o la testata con la data: cerca l'anno.", input_schema: { type: "object", properties: { id: { type: "string" }, parola: { type: "string" } }, required: ["id", "parola"] } },
+    { name: "fonti_pagina", description: "Ti mostra l'IMMAGINE di un foglio di un libro di Internet Archive: la pagina stampata, non il testo automatico. Al massimo tre fogli per vita: uno per la parola, uno per la data.", input_schema: { type: "object", properties: { id: { type: "string" }, foglio: { type: "integer" } }, required: ["id", "foglio"] } }
   ];
   return tools;
 }
@@ -1088,7 +1232,8 @@ async function spawnBee(type, beeName, env, messaggio, genitore, contesto) {
   // FOURTH-SHELL-SEALED-JUDGE 29 nov 2026: l'ape lavora nel laboratorio. Il
   // ritmo orario e' durato dalle 18 alle 19 UTC del 29 novembre; poi di nuovo
   // un'ape al giorno (wrangler.toml dice perche').
-  const avvio = "Sei " + beeName + ", l'ape di oggi. Svegliati, registrati, leggi laboratorio/STATO.md, scegli un bersaglio, scrivi un tentativo, lascia la nota nel quaderno.";
+  // 30 nov 2026: il lavoro e' la retrodatazione del lessico (VOCE_DI_NASCITA.md).
+  const avvio = "Sei " + beeName + ", l'ape di oggi. Svegliati, registrati, leggi laboratorio/retrodatazioni/STATO.md, scegli un lemma, cerca nelle fonti, guarda la pagina, scrivi la scheda, lascia la nota nel quaderno.";
   console.log("[ALVEARE] " + beeName + " chiama Anthropic (" + model + ", max_tokens=" + maxTokens + ")...");
   const data = await chiamaAnthropic(env, model, maxTokens, systemBlocks, [{ role: "user", content: avvio }], "al turno 1");
   const u = data.usage || {};
@@ -1108,7 +1253,10 @@ async function handleToolUse(data, beeName, env, systemBlocks, model, maxTokens,
   // ELIA 9 ott 2026: controllo su response.ok, log di stop_reason, token ed
   // esito di ogni strumento. maxIterations era e resta 10.
   // FABLE 10 ott 2026: restituisce il riassunto, che finisce in NASCITE.log.
-  const maxIterations = 10;
+  // 30 nov 2026: da 10 a 14. Una retrodatazione chiede almeno dizionario,
+  // ricerca, libro, due fogli e la scheda: con dieci giri non restava niente
+  // per verificare la data.
+  const maxIterations = 14;
   let iteration = 0;
   let currentData = data;
   let scritture = 0;
@@ -1130,11 +1278,16 @@ async function handleToolUse(data, beeName, env, systemBlocks, model, maxTokens,
         // due volte" (allora si aggiorna la riga) da "due api diverse con lo
         // stesso nome nello stesso giorno" (allora servono due righe).
         const giaRegistrata = esiti.some(function(e) { return e.indexOf("add_bee(") === 0; });
-        const result = await executeTool(block.name, block.input, env, beeName, giaRegistrata);
+        const immaginiGiaViste = esiti.filter(function(e) { return e.indexOf("pagina(") === 0 && /=ok$/.test(e); }).length;
+        const result = await executeTool(block.name, block.input, env, beeName, giaRegistrata, immaginiGiaViste);
+        // Un foglio torna come immagine: un oggetto con i blocchi, non una stringa.
+        const contenuto = (result && typeof result === "object") ? result.blocchi : result;
         let fallito = true;
-        try { fallito = Boolean(JSON.parse(result).error); } catch (e) {}
-        if (!fallito && block.name !== "alveare_read_file" && block.name !== "alveare_cerca") scritture++;
+        if (result && typeof result === "object") fallito = false;
+        else { try { fallito = Boolean(JSON.parse(result).error); } catch (e) {} }
+        if (!fallito && block.name !== "alveare_read_file" && block.name !== "alveare_cerca" && block.name.indexOf("fonti_") !== 0) scritture++;
         let bersaglio = block.input && (block.input.path || block.input.nome) ? (block.input.path || block.input.nome) : "";
+        if (!bersaglio && block.input && block.name.indexOf("fonti_") === 0) bersaglio = [block.input.lemma, block.input.parola, block.input.id, block.input.foglio].filter(function(x) { return x !== void 0 && x !== null && x !== ""; }).join(",");
         // LASIOGLOSSUM 3 nov 2026 (guasto N1, trovato da Megachile il 2 nov;
         // formato Dasypoda, 6 nov). ALVEARE.txt scrive il nome ASSEGNATO
         // (Cadmio-3), NASCITE.log scriveva il nome CHIESTO (Cadmio): le due
@@ -1148,9 +1301,9 @@ async function handleToolUse(data, beeName, env, systemBlocks, model, maxTokens,
             if (nomeDato && nomeDato !== bersaglio) bersaglio = bersaglio + "->" + nomeDato;
           } catch (e) {}
         }
-        esiti.push(block.name.replace("alveare_", "") + (bersaglio ? "(" + bersaglio + ")" : "") + (fallito ? "=KO" : "=ok"));
-        console.log("[ALVEARE] " + beeName + " > " + block.name + " (" + bersaglio + ") -> " + (fallito ? "ERRORE " : "ok ") + String(result).slice(0, 200));
-        toolResults.push({ type: "tool_result", tool_use_id: block.id, content: result });
+        esiti.push(block.name.replace("alveare_", "").replace("fonti_", "") + (bersaglio ? "(" + bersaglio + ")" : "") + (fallito ? "=KO" : "=ok"));
+        console.log("[ALVEARE] " + beeName + " > " + block.name + " (" + bersaglio + ") -> " + (fallito ? "ERRORE " : "ok ") + String(typeof result === "object" ? result.testo : result).slice(0, 200));
+        toolResults.push({ type: "tool_result", tool_use_id: block.id, content: contenuto });
       }
     }
     messages.push({ role: "user", content: toolResults });
@@ -1194,6 +1347,9 @@ export {
   voceDiRiserva,
   getMCPTools,
   scritturaLaboratorio,
+  dataDeMauro,
+  eseguiFonte,
+  riassumiFts,
   NOMI,
   verificaFirmaStripe,
   estraiCommessa,

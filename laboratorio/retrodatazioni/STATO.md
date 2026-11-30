@@ -1,0 +1,44 @@
+# RETRODATAZIONI — STATO
+
+*Rigenerato da `giudice.py` il 2026-11-30 16:28 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
+
+Il lavoro: trovare in un libro stampato una parola italiana più antica della data che le dà il Nuovo De Mauro, e provarlo con il foglio. Metodo in `laboratorio/retrodatazioni/METODO.md`.
+
+## Reggono al giudice
+
+- **esistenzialismo** 1872 (De Mauro: 1910) · Antonio Tari, «Ente spirito e reale. Confessioni filosofiche», Napoli, Stamperia della R. Università, 1872, p. 78 (estratto; poi negli Atti della R. Accademia di scienze morali e politiche di Napoli, vol. IX, 1873, p. 78) · `schede/esistenzialismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+
+## Da vedere (la parola c'è, la data non è provata)
+
+Nessuna.
+
+## Respinte di recente, con il motivo (leggile: sono la sola memoria che hai)
+
+Nessuna.
+
+## Strade già battute senza esito
+
+Nessuna.
+
+## Lemmi mai toccati (da `LEMMI.md`, i più promettenti per primi)
+
+- carduccianesimo (De Mauro 1973; 92 pagine anteriori nel testo pieno, quasi tutte rumore)
+- subconscio (De Mauro 1960; 358 pagine anteriori nel testo pieno, quasi tutte rumore)
+- reificazione (De Mauro 1959; 55 pagine anteriori nel testo pieno, quasi tutte rumore)
+- crepuscolarismo (De Mauro 1958; 183 pagine anteriori nel testo pieno, quasi tutte rumore)
+- panpsichismo (De Mauro av. 1952; 150 pagine anteriori nel testo pieno, quasi tutte rumore)
+- intimismo (De Mauro 1950; 445 pagine anteriori nel testo pieno, quasi tutte rumore)
+- crocianesimo (De Mauro 1950; 102 pagine anteriori nel testo pieno, quasi tutte rumore)
+- assiologia (De Mauro 1950; 22 pagine anteriori nel testo pieno, quasi tutte rumore)
+- qualunquismo (De Mauro 1945; 9 pagine anteriori nel testo pieno, quasi tutte rumore)
+- spersonalizzazione (De Mauro 1942; 86 pagine anteriori nel testo pieno, quasi tutte rumore)
+- avanguardismo (De Mauro 1939; 66 pagine anteriori nel testo pieno, quasi tutte rumore)
+- superomismo (De Mauro 1937; 25 pagine anteriori nel testo pieno, quasi tutte rumore)
+- epistemologia (De Mauro 1933; 507 pagine anteriori nel testo pieno, quasi tutte rumore)
+- energetismo (De Mauro 1932; 59 pagine anteriori nel testo pieno, quasi tutte rumore)
+- espressionismo (De Mauro 1927; 62 pagine anteriori nel testo pieno, quasi tutte rumore)
+- attualismo (De Mauro av. 1926; 59 pagine anteriori nel testo pieno, quasi tutte rumore)
+- surrealismo (De Mauro 1925; 82 pagine anteriori nel testo pieno, quasi tutte rumore)
+- tolstoismo (De Mauro av. 1923; 238 pagine anteriori nel testo pieno, quasi tutte rumore)
+- dadaismo (De Mauro 1923; 100 pagine anteriori nel testo pieno, quasi tutte rumore)
+- fascismo (De Mauro 1919; 661 pagine anteriori nel testo pieno, quasi tutte rumore)

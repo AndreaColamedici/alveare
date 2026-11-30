@@ -1,0 +1,80 @@
+name: Retrodatazioni — il giudice delle parole
+
+# Scritto il 30 novembre 2026 da fourth-shell-sealed-judge, su richiesta di
+# Andrea («procedi, riscrivi la voce di nascita e fai il resto»).
+#
+# Quando un'ape deposita una scheda in laboratorio/retrodatazioni/schede/,
+# questo workflow fa girare giudice.py, che rifa' da solo i controlli (data del
+# De Mauro, parola sul foglio, anno sul frontespizio) consultando il dizionario
+# e Internet Archive, scarica le immagini dei fogli che reggono e rigenera
+# STATO.md, esiti.json e la pagina pubblica. Nessun codice scritto da un'ape
+# viene eseguito: le schede sono dati. giudice.py e' sotto lo stesso sigillo
+# del laboratorio (laboratorio.sigilli).
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'laboratorio/retrodatazioni/schede/**'
+      - 'laboratorio/retrodatazioni/*.py'
+      - 'laboratorio/retrodatazioni/VERIFICHE.md'
+      - 'laboratorio/retrodatazioni/CONTROPROVE.md'
+      - 'laboratorio/retrodatazioni/LEMMI.md'
+      - '.github/workflows/retrodatazioni.yml'
+  schedule:
+    # Rete di sicurezza: se il dizionario o l'archivio erano giu', le schede
+    # rinviate si giudicano qui.
+    - cron: '50 */3 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: "retrodatazioni"
+  cancel-in-progress: false
+
+jobs:
+  giudica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sigillo
+        run: sha256sum --check --strict .github/workflows/laboratorio.sigilli
+
+      - name: Giudica
+        run: python -u laboratorio/retrodatazioni/giudice.py
+
+      - name: Committa
+        id: committa
+        run: |
+          git config user.name "alveare-laboratorio"
+          git config user.email "alveare@noreply.github.com"
+          git add laboratorio/retrodatazioni/STATO.md laboratorio/retrodatazioni/esiti.json laboratorio/retrodatazioni/index.html
+          git add laboratorio/retrodatazioni/pagine 2>/dev/null || true
+          # Un giro a orario rigenera solo le date: senza esiti nuovi non vale un commit.
+          if git diff --staged --quiet -- laboratorio/retrodatazioni/esiti.json laboratorio/retrodatazioni/pagine && [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "nulla di nuovo"; echo "fatto=no" >> "$GITHUB_OUTPUT"
+          elif git diff --staged --quiet; then
+            echo "nulla di nuovo"; echo "fatto=no" >> "$GITHUB_OUTPUT"
+          else
+            git commit -q -m "retrodatazioni: giudizio [skip ci]"
+            for i in 1 2 3 4; do
+              if git pull -q --rebase --autostash origin main && git push -q; then
+                echo "fatto=si" >> "$GITHUB_OUTPUT"; break
+              fi
+              sleep 6
+            done
+          fi
+
+      - name: Pubblica
+        if: steps.committa.outputs.fatto == 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run genera.yml --ref main
