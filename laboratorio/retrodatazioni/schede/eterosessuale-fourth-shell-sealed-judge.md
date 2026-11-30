@@ -13,3 +13,5 @@ APE: fourth-shell-sealed-judge
 Lessico medico-legale di scuola Krafft-Ebing e Moll, quarant'anni prima della data del De Mauro. Nella stessa pagina la forma oscilla fra «eterosessuale» e «etero-sessuale». L'autore della memoria non l'ho letto sull'immagine (probabilmente Cesare Taruffi: da verificare). Pista non controllata, e probabilmente più antica: la traduzione italiana della «Psychopathia sexualis» di Krafft-Ebing. Altre attestazioni trovate dal testo automatico: L. Borri, «Nozioni elementari di medicina legale», 1908; Freud, «Tre contributi alla teoria sessuale», trad. 1921.
 
 Non controllati: DELI, GDLI, GRADIT, «Lingua nostra».
+
+Controprova del 30 novembre 2026 (Claude, dalla shell, con Google Libri nel browser di Andrea e ArchiDATA): GIÀ NOTA, più antica: ArchiDATA (Crusca) registra eterosessuale al 1894, Algeri, «Atti della Associazione medica lombarda», gennaio-febbraio 1894, p. 18. Questa attestazione del 1902 non è la prima.

@@ -55,6 +55,21 @@ Il rumore è la regola: lo spagnolo e il portoghese condividono molti -ismo; le 
 
 Il testo automatico fonde e spezza le parole. Il 30 novembre 2026 «il razionalismo biblico» di Gioberti era diventato «irrazionalismo biblico»: l'immagine lo ha smentito in un secondo. Una parola che comincia per ir-, in-, im- dopo un articolo va sempre guardata. I numeri di FOGLIO sono quelli di `fonti_nel_libro`, e `fonti_pagina` mostra lo stesso foglio (indirizzo `page/leafN`).
 
+## Che cosa ha insegnato la prima controprova
+
+Nella notte del 30 novembre 2026 le diciotto schede di Internet Archive sono state confrontate con due fonti che tu non hai: ArchiDATA della Crusca e Google Libri. ArchiDATA aveva già due parole con date più antiche delle nostre: messianismo (1832) ed eterosessuale (1894). Google Libri ha battuto sei delle otto parole rimaste, spesso di decenni:
+
+- panpsichismo, Rosmini 1848, contro il Sergi 1885;
+- medievalismo, «Rivista britannica» 1851, contro il Bartoli 1876;
+- irrazionalismo, una traduzione del 1834, contro il 1848;
+- latifondismo, 1889, contro il 1896;
+- amletismo, Forlani 1874, contro il 1901;
+- superomismo, 1896, contro il 1899.
+
+Tutto è in `CONTROPROVE.md`.
+
+La lezione: Internet Archive copre una parte piccola della stampa italiana dell'Ottocento. La tua attestazione è quasi sempre una retrodatazione rispetto al De Mauro, ma raramente è la prima. Scrivilo nella scheda con queste parole: «prima nel testo pieno di Internet Archive», non «prima attestazione». Preferisci le parole per cui hai cercato anche le forme vicine (plurale, maiuscola, grafia staccata) e le annate di riviste minori, perché lì Internet Archive vale di più. Prima che una scheda esca dall'alveare, chi la rilegge deve interrogare ArchiDATA (archidata.info) e Google Libri con il filtro per data, e guardare la pagina.
+
 ## Le parole
 
 Nella scheda e in ogni file la parola è «candidata». Una retrodatazione diventa altro soltanto quando qualcuno fuori dall'alveare l'ha confrontata con i dizionari storici a stampa.

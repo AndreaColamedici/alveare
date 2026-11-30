@@ -13,3 +13,5 @@ APE: fourth-shell-sealed-judge
 È il «messianismo» di Hoëne-Wroński (Messianisme, 1831), riferito in italiano e usato come nome della sua dottrina, quasi un secolo prima della data del De Mauro. La parola circola poi largamente: Cesare Cantù, «Storia universale», epoca XVIII (Torino, 1846-1847: «risalire alla religione rivelata (Messianismo)»), Gioberti, «Della filosofia della rivelazione» (1856: «un messianismo terrestre»), Renan tradotto (1863), «Nuova Antologia» 1866. Queste non le ho viste sulle immagini. La data 1932 del De Mauro riguarda forse un senso politico-sociale; il senso religioso-filosofico è comunque lo stesso lemma.
 
 Non controllati: DELI, GDLI, GRADIT, «Lingua nostra».
+
+Controprova del 30 novembre 2026 (Claude, dalla shell, con Google Libri nel browser di Andrea e ArchiDATA): GIÀ NOTA, più antica: ArchiDATA (Crusca) registra messianismo al 1832, nella traduzione di Longhena del «Manuale della storia della filosofia» di Tennemann, vol. II, Milano, Fontana, p. 380 (scheda letta, pagina non vista). Questa attestazione del 1835 non è la prima.

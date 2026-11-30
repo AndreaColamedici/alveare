@@ -15,3 +15,5 @@ Aggettivo nella serie «conscio, subconscio, inconscio», riferito a un bisogno:
 Il sostantivo è a stampa almeno dal 1907: Rendiconti della R. Accademia dei Lincei, Classe di scienze morali, serie V, vol. XVI, seduta del 19 maggio 1907 («si tratta di un effacement parziale di essa, di un subconscio»; archive.org rendicontidella07filogoog, foglio 232, catalogato per errore come 1892): visto solo nel testo automatico. Poi Morselli, «Psicologia e spiritismo», 1908 («nei bassifondi del nostro subconscio»).
 
 Il GDLI (ricerca libera, 30 novembre 2026) cita Moravia, Montale, Saba. Non controllati: DELI, GRADIT, «Lingua nostra».
+
+Controprova del 30 novembre 2026 (Claude, dalla shell, con Google Libri nel browser di Andrea e ArchiDATA): Regge: Google Libri prima del 1900 dà solo un testo inglese e libri moderni datati male; ArchiDATA non registra il lemma.

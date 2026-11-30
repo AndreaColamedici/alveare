@@ -17,3 +17,5 @@ Seconda attestazione, vista sull'immagine: Francesco Miglior, «L'uomo fatto ad 
 Falso positivo scartato: Gioberti, «Del primato morale e civile degli italiani» (Capolago 1846, foglio 87), dove il testo automatico legge «irrazionalismo biblico» e l'immagine dice «il razionalismo biblico».
 
 Il GDLI (ricerca libera, 30 novembre 2026) cita Croce, Vittorini, Gadda Conti. Non controllati: DELI, GRADIT, «Lingua nostra».
+
+Controprova del 30 novembre 2026 (Claude, dalla shell, con Google Libri nel browser di Andrea e ArchiDATA): Google Libri ha un'attestazione più antica, vista sull'immagine: Tomaso Moore, «Viaggi d'un gentiluomo irlandese in cerca di una religione», versione di Antonio Lissoni, Milano, Sambrunico-Vismara, 1834, p. 336: «La parte dottrinale del nuovo Testamento, essendo sciolta e strigata del suo irrazionalismo» (books.google.it/books?id=XiZSAAAAcAAJ&pg=PA336; anno sul frontespizio). È una traduzione dall'inglese (1833). Lette solo negli estratti: «Biblioteca italiana» 1834, «Il Cattolico» 1845, «Gazzetta medica di Milano» 1846. ArchiDATA non registra il lemma. Questa scheda resta valida, ma non è più la prima.
