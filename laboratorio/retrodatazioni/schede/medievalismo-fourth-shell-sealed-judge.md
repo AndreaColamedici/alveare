@@ -1,6 +1,6 @@
 LEMMA: medievalismo
 FORMA: medievalismo
-DIZIONARIO: 1939
+DIZIONARIO: av. 1939
 ANNO: 1876
 LIBRO: iprecursoridelr02bartgoog
 FOGLIO: 22

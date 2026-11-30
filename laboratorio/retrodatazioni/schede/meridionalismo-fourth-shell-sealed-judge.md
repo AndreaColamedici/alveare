@@ -1,6 +1,6 @@
 LEMMA: meridionalismo
 FORMA: meridionalismo
-DIZIONARIO: 1937
+DIZIONARIO: av. 1937
 ANNO: 1881
 LIBRO: zeitschriftfrr05tbuoft
 FOGLIO: 34
