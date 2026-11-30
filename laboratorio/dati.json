@@ -1,11 +1,11 @@
 {
- "generato": "2026-11-29T18:21:51Z",
+ "generato": "2026-11-30T12:17:58Z",
  "problemi": {
   "coperture": {
    "titolo": "Coperture C(v,k,t)",
    "direzione": "min",
-   "tentativi": 1,
-   "validi": 1,
+   "tentativi": 2,
+   "validi": 2,
    "bersagli": [
     {
      "nome": "C(36,6,2)",
@@ -107,9 +107,9 @@
      "nome": "C(51,15,3)",
      "record": 68,
      "limite": 55,
-     "alveare": null,
-     "tentativi": 0,
-     "relazione": ""
+     "alveare": 114,
+     "tentativi": 1,
+     "relazione": "sotto il noto"
     },
     {
      "nome": "C(81,24,3)",
