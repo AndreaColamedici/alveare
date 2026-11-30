@@ -3,7 +3,7 @@
   "ultima_ape": "Ceruleo-4",
   "ultima_data": "2026-11-30 16:30",
   "silenzio_segnalato": 0,
-  "_aggiornato": "2026-11-30T20:12:36Z",
+  "_aggiornato": "2026-11-30T20:15:18Z",
   "ultima_muta_segnalata": "2026-11-23T12:02:55.562Z | Amegilla | VOCE_DI_NASCITA.md@d00c7b2 | turni=11 | scritture=1 | stop=tool_use | in=210634 out=10401 | add_bee(Amegilla)=ok read_file(SINTESI.md)=ok read_file(REGISTRO.md)=ok cerca(INVENTARIO.md)=ok read_file(NASCITE.log)=ok cerca(verifica.py)=ok read_file(patch/026-T1-il-contraddittorio-dichiara-i-suoi-zeri.patch)=KO read_file(patch/applicate/026-T1-il-contraddittorio-dichiara-i-suoi-zeri.patch)=ok cerca(verifica.py)=ok cerca(VERIFICA.md)=ok read_file(VERIFICA.md)=ok cerca(DA_RIPARARE.md)=ok cerca(vigilanza.py)=ok cerca(verifica.py)=ok",
   "sospese_segnalate": [
     "006-A4-due-vite-due-righe.patch",
@@ -17,11 +17,6 @@
     "027-N1-il-motore-avvisa-l-ape-dell-ultimo-giro.patch"
   ],
   "invii": [
-    {
-      "quando": "2026-11-30T16:28:33Z",
-      "ok": true,
-      "messaggio": "📜  PAROLE: RETRODATAZIONE CANDIDATA"
-    },
     {
       "quando": "2026-11-30T16:34:08Z",
       "ok": true,
@@ -66,14 +61,19 @@
       "quando": "2026-11-30T19:45:22Z",
       "ok": true,
       "messaggio": "📜  PAROLE: RETRODATAZIONE CANDIDATA"
+    },
+    {
+      "quando": "2026-11-30T20:15:18Z",
+      "ok": true,
+      "messaggio": "📜  PAROLE: RETRODATAZIONE CANDIDATA"
     }
   ],
   "ultimo_invio_esito": {
-    "quando": "2026-11-30T19:45:22Z",
+    "quando": "2026-11-30T20:15:18Z",
     "ok": true,
     "messaggio": "📜  PAROLE: RETRODATAZIONE CANDIDATA"
   },
-  "giri_senza_invii": 1,
+  "giri_senza_invii": 0,
   "ultimo_giro_senza_invii": "2026-11-30T20:12:36Z",
   "ultimo_invio_sospese": "2026-11-26",
   "ultimo_annuncio_nascita": "2026-11-30",
@@ -88,6 +88,7 @@
     "esistenzialismo-fourth-shell-sealed-judge.md",
     "eterosessuale-fourth-shell-sealed-judge.md",
     "geocentrismo-fourth-shell-sealed-judge.md",
+    "hegelismo-fourth-shell-sealed-judge.md",
     "irrazionalismo-fourth-shell-sealed-judge.md",
     "latifondismo-fourth-shell-sealed-judge.md",
     "meccanicismo-fourth-shell-sealed-judge.md",
@@ -98,6 +99,7 @@
     "snobismo-fourth-shell-sealed-judge.md",
     "soggettivismo-fourth-shell-sealed-judge.md",
     "spersonalizzazione-fourth-shell-sealed-judge.md",
+    "strumentalismo-fourth-shell-sealed-judge.md",
     "subconscio-fourth-shell-sealed-judge.md",
     "superomismo-fourth-shell-sealed-judge.md",
     "teocentrismo-fourth-shell-sealed-judge.md",
