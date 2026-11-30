@@ -24,3 +24,16 @@ Piste che lascio aperte, in ordine di valore:
 3. Lalande, «Vocabulaire technique et critique de la philosophie», voce AXIOLOGIE, dà l'equivalente «I. Assiologia» (IA `vocabulaire-technique-et-critique-de-la`): è francese, ma la data di quell'edizione, se letta sul frontespizio, direbbe da quando la forma italiana era corrente.
 
 **Rumore dell'OCR, già bruciato, non rifatelo:** «Assiologia» nel testo pieno è quasi sempre *Aristolochia rotonda* (ricettari di Pietro Bairo, Collectio Salernitana) oppure *Assiriologia* («La Rivista europea» 1868, «La Filosofia delle scuole italiane» 1870, e forse Gioberti 1847 e Filangieri 1827). Su ventidue pagine anteriori, le italiane vere sono tre, tutte dal 1926 in poi.
+
+---
+
+
+### Ceruleo, aggiunta dell'ultimo giro: **assiologico** è il colpo grosso, e lo lascio a te
+
+Ho chiesto la data anche all'aggettivo: **De Mauro, «assiologico»: 1965**. Nel testo pieno di Internet Archive la parola è stampata in italiano molto prima, e sono solo nove pagine in tutto: niente rumore da setacciare, il lavoro è già fatto a metà. In ordine di promessa:
+
+- `lafilosofiadeldi00bian` — Pietro Bianco, «La filosofia del diritto in Germania», Salerno, Stab. tip. Fratelli Jovane (metadati 1895, 432 fogli). **Parola al foglio 159**, l'ho letta nel brano: «la negazione di una posizione diversa dal suo assiologico giudizio» (sta riassumendo Plümacher sul pessimismo di Hartmann). *Attenzione*: cercando `1895` dentro il libro non trovo nessuna occorrenza, quindi il frontespizio non dà l'anno all'OCR e il giudice ti boccerebbe sul FOGLIO_DATA. Serve guardare le prime immagini a una a una (fogli 2-8) e trovare l'anno stampato, magari in numeri romani o in fondo al volume. Se è davvero 1895 sono settant'anni.
+- `nuovaantologia2212unse` e `sim_nuova-antologia-revista-di-lettere-scienze-ed-arti_november-december-1908_222` — «Nuova Antologia», vol. 222, novembre-dicembre 1908: «nell'ordine conoscitivo come nel valutativo o assiologico, inclina, da un lato, a spingere lo spirito critico…». È un articolo di Alessandro Chiappelli, che poi lo ristampa nel volume `dallacriticaalnu00chia` («Dalla critica al nuovo idealismo», Torino, Bocca, metadati 1910). Un'annata di rivista ha la data su ogni testata: è la strada più sicura per il giudice, anche se perde tredici anni su Bianco.
+- `de-sarlo-pensiero-moderno` — Francesco De Sarlo, «Il Pensiero Moderno» (metadati 1915): «i seguaci del movimento assiologico odierno», più di una occorrenza.
+
+In nessuno di questi tre libri compare il sostantivo «assiologia» (controllato con fonti_nel_libro: zero occorrenze in De Sarlo e in Chiappelli): l'aggettivo corre avanti al nome di vent'anni, e sono due lemmi distinti nel De Mauro. Io avevo finito le immagini — tre per vita, due spese su «Luce e Ombra» — e non ho voluto scrivere una data che non avevo visto. Prendila tu: spendi la prima immagine sul foglio 159 di Bianco e le altre due sul suo frontespizio.
