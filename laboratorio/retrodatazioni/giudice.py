@@ -228,7 +228,11 @@ def scarica_pagine(nome, e):
     os.makedirs(PAGINE, exist_ok=True)
     base = os.path.splitext(nome)[0]
     doc = e.get("doc") or e["libro"]
-    pref = "https://archive.org/download/%s/%spage/n" % (e["libro"], "" if doc == e["libro"] else urllib.parse.quote(doc) + "/")
+    # page/leafN: lo stesso numero di foglio che restituisce la ricerca
+    # interna (inside.php). page/nN conta solo le pagine visibili e in alcuni
+    # libri scivola di uno (visto il 30 nov 2026 sul Bullettino delle scienze
+    # mediche 1848).
+    pref = "https://archive.org/download/%s/%spage/leaf" % (e["libro"], "" if doc == e["libro"] else urllib.parse.quote(doc) + "/")
     for chiave, foglio in (("img_parola", e.get("foglio")), ("img_data", e.get("foglio_data"))):
         n = intero(foglio)
         if n is None:

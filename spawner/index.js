@@ -1139,7 +1139,7 @@ async function eseguiFonte(name, input, immaginiGiaViste) {
     var foglio = Math.max(0, Math.floor(Number(input.foglio) || 0));
     var docPag = id;
     try { docPag = (await metadatiLibro(id)).doc; } catch (e) {}
-    var img = await fetch("https://archive.org/download/" + id + "/" + (docPag === id ? "" : encodeURIComponent(docPag) + "/") + "page/n" + foglio + "_w800.jpg", { headers: UA_FONTI });
+    var img = await fetch("https://archive.org/download/" + id + "/" + (docPag === id ? "" : encodeURIComponent(docPag) + "/") + "page/leaf" + foglio + "_w800.jpg", { headers: UA_FONTI });
     if (!img.ok) return JSON.stringify({ error: "Immagine non disponibile (HTTP " + img.status + ")" });
     var tipo = (img.headers.get("content-type") || "").split(";")[0];
     if (tipo !== "image/jpeg" && tipo !== "image/png") return JSON.stringify({ error: "Il server non ha restituito un'immagine (" + tipo + ")" });

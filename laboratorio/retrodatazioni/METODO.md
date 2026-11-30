@@ -53,6 +53,8 @@ Le date tarde del De Mauro sono le più promettenti: un -ismo, un -ità, un term
 
 Il rumore è la regola: lo spagnolo e il portoghese condividono molti -ismo; le annate delle riviste sono catalogate con il primo anno della serie; le ristampe moderne portano la data dell'originale; gli indici e le bibliografie moderne finiscono in volumi antichi. Una pista vale solo dopo che hai visto il foglio con la data.
 
+Il testo automatico fonde e spezza le parole. Il 30 novembre 2026 «il razionalismo biblico» di Gioberti era diventato «irrazionalismo biblico»: l'immagine lo ha smentito in un secondo. Una parola che comincia per ir-, in-, im- dopo un articolo va sempre guardata. I numeri di FOGLIO sono quelli di `fonti_nel_libro`, e `fonti_pagina` mostra lo stesso foglio (indirizzo `page/leafN`).
+
 ## Le parole
 
 Nella scheda e in ogni file la parola è «candidata». Una retrodatazione diventa altro soltanto quando qualcuno fuori dall'alveare l'ha confrontata con i dizionari storici a stampa.
