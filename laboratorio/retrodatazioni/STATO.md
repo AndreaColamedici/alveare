@@ -1,11 +1,16 @@
 # RETRODATAZIONI — STATO
 
-*Rigenerato da `giudice.py` il 2026-11-30 17:44 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
+*Rigenerato da `giudice.py` il 2026-11-30 17:52 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
 
 Il lavoro: trovare in un libro stampato una parola italiana più antica della data che le dà il Nuovo De Mauro, e provarlo con il foglio. Metodo in `laboratorio/retrodatazioni/METODO.md`.
 
 ## Reggono al giudice
 
+- **spersonalizzazione** 1907 (De Mauro: 1942) · Vincenzo Lanza, «Sulle tendenze storiche della reazione penale. La impersonalità della reazione», Torino, Fratelli Bocca, 1907, p. 40 · `schede/spersonalizzazione-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **crepuscolarismo** 1924 (De Mauro: 1958) · «Rassegna nazionale», seconda serie, anno XLVI, vol. XLIV, Roma, 1924 (gennaio-marzo), p. 145, «Cronache letterarie», recensione di A. S. Novaro, «La fisarmonica» · `schede/crepuscolarismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **oggettivismo** 1843 (De Mauro: 1867) · «L'Amico cattolico», tomo VI, Milano, Tipografia di Giuditta Boniardi-Pogliani, 1843, p. 476 (dialogo polemico su Rosmini) · `schede/oggettivismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **snobismo** 1857 (De Mauro: 1891) · «Rivista contemporanea», vol. X, anno V, Torino, Pelazza, Tipografia economica, 1857, p. 595, articolo «Moderni umoristi inglesi» · `schede/snobismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **soggettivismo** 1841 (De Mauro: av. 1855) · «Il Progresso delle scienze, delle lettere e delle arti», Napoli, 1841, p. 82, scritto «Intorno al saggio su la realtà» (risposta a un critico) · `schede/soggettivismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **irrazionalismo** 1848 (De Mauro: 1917) · «Bullettino delle scienze mediche», serie III, vol. 14, Bologna, Tipografia governativa alla Volpe, 1848, p. 191 (memoria sulle febbri periodiche e sull'endemia palustre) · `schede/irrazionalismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **subconscio** 1900 (De Mauro: 1960) · Camillo Trivero, «La teoria dei bisogni», Torino, Fratelli Bocca, 1900, pp. 173-174 · `schede/subconscio-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **superomismo** 1899 (De Mauro: 1937) · «Rivista d'Italia», anno II, vol. II, 1899, Bollettino bibliografico, p. 202, recensione anonima a Guido Menasci, «Goethe», Firenze, Barbèra, 1899 · `schede/superomismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
@@ -29,11 +34,9 @@ Nessuna.
 
 - carduccianesimo (De Mauro 1973; 92 pagine anteriori nel testo pieno, quasi tutte rumore)
 - reificazione (De Mauro 1959; 55 pagine anteriori nel testo pieno, quasi tutte rumore)
-- crepuscolarismo (De Mauro 1958; 183 pagine anteriori nel testo pieno, quasi tutte rumore)
 - intimismo (De Mauro 1950; 445 pagine anteriori nel testo pieno, quasi tutte rumore)
 - crocianesimo (De Mauro 1950; 102 pagine anteriori nel testo pieno, quasi tutte rumore)
 - qualunquismo (De Mauro 1945; 9 pagine anteriori nel testo pieno, quasi tutte rumore)
-- spersonalizzazione (De Mauro 1942; 86 pagine anteriori nel testo pieno, quasi tutte rumore)
 - avanguardismo (De Mauro 1939; 66 pagine anteriori nel testo pieno, quasi tutte rumore)
 - epistemologia (De Mauro 1933; 507 pagine anteriori nel testo pieno, quasi tutte rumore)
 - energetismo (De Mauro 1932; 59 pagine anteriori nel testo pieno, quasi tutte rumore)
@@ -47,3 +50,5 @@ Nessuna.
 - bolscevismo (De Mauro 1918; 65 pagine anteriori nel testo pieno, quasi tutte rumore)
 - interventismo (De Mauro 1918; 60 pagine anteriori nel testo pieno, quasi tutte rumore)
 - disfattismo (De Mauro 1918; 45 pagine anteriori nel testo pieno, quasi tutte rumore)
+- massimalismo (De Mauro 1918; 12 pagine anteriori nel testo pieno, quasi tutte rumore)
+- egocentrismo (De Mauro 1917; 107 pagine anteriori nel testo pieno, quasi tutte rumore)
