@@ -1,11 +1,16 @@
 # RETRODATAZIONI — STATO
 
-*Rigenerato da `giudice.py` il 2026-11-30 17:56 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
+*Rigenerato da `giudice.py` il 2026-11-30 18:02 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
 
 Il lavoro: trovare in un libro stampato una parola italiana più antica della data che le dà il Nuovo De Mauro, e provarlo con il foglio. Metodo in `laboratorio/retrodatazioni/METODO.md`.
 
 ## Reggono al giudice
 
+- **latifondismo** 1896 (De Mauro: 1957) · «Il Monitore ecclesiastico», vol. IX, parte II, 1896, p. 168, «Notizie compendiate» (resoconto di un congresso cattolico di studi sociali) · `schede/latifondismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **medievalismo** 1876 (De Mauro: av. 1939) · Adolfo Bartoli, «I precursori del Rinascimento. Studio», Firenze, G. C. Sansoni, 1876, p. 14 · `schede/medievalismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **meridionalismo** 1881 (De Mauro: av. 1937) · Pio Rajna, articolo sul «Serventese» di un codice meridionale, in «Zeitschrift für romanische Philologie», V. Band, Halle, Max Niemeyer, 1881, p. 24 (articolo in italiano) · `schede/meridionalismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **amletismo** 1901 (De Mauro: 1940) · Vladimiro Giabotinski [Vladimir Jabotinsky], «Anton Cekhof e Massimo Gorki», «Nuova Antologia», vol. XCVI della serie IV (180 della raccolta), dicembre 1901, p. 733 · `schede/amletismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
+- **egualitarismo** 1905 (De Mauro: 1936) · «La nuova concezione della vita», «Nuova Antologia», vol. CXX della serie IV (204 della raccolta), novembre-dicembre 1905, p. 626 · `schede/egualitarismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **eterosessuale** 1902 (De Mauro: 1943) · «Memorie della R. Accademia delle scienze dell'Istituto di Bologna», serie V, tomo IX, Bologna, Tipografia Gamberini e Parmeggiani, 1901-1902, p. 339 (memoria sull'ermafroditismo e l'invirilismo) · `schede/eterosessuale-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **spersonalizzazione** 1907 (De Mauro: 1942) · Vincenzo Lanza, «Sulle tendenze storiche della reazione penale. La impersonalità della reazione», Torino, Fratelli Bocca, 1907, p. 40 · `schede/spersonalizzazione-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **crepuscolarismo** 1924 (De Mauro: 1958) · «Rassegna nazionale», seconda serie, anno XLVI, vol. XLIV, Roma, 1924 (gennaio-marzo), p. 145, «Cronache letterarie», recensione di A. S. Novaro, «La fisarmonica» · `schede/crepuscolarismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
