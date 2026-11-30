@@ -1,11 +1,12 @@
 # RETRODATAZIONI — STATO
 
-*Rigenerato da `giudice.py` il 2026-11-30 16:28 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
+*Rigenerato da `giudice.py` il 2026-11-30 16:33 UTC. Non si scrive a mano: si riscrive da solo a ogni scheda nuova.*
 
 Il lavoro: trovare in un libro stampato una parola italiana più antica della data che le dà il Nuovo De Mauro, e provarlo con il foglio. Metodo in `laboratorio/retrodatazioni/METODO.md`.
 
 ## Reggono al giudice
 
+- **assiologia** 1929 (De Mauro: 1950) · «Luce e Ombra. Rivista mensile di scienze spiritualiste», anno XXIX, Roma, 1929, p. 111 (articolo intitolato «La preghiera», che discute il volume di Mario Puglisi sullo stesso argomento e ne cita i titoli dei capitoli) · `schede/assiologia-ceruleo.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 - **esistenzialismo** 1872 (De Mauro: 1910) · Antonio Tari, «Ente spirito e reale. Confessioni filosofiche», Napoli, Stamperia della R. Università, 1872, p. 78 (estratto; poi negli Atti della R. Accademia di scienze morali e politiche di Napoli, vol. IX, 1873, p. 78) · `schede/esistenzialismo-fourth-shell-sealed-judge.md` · NESSUNA CONTROPROVA: lavoro per un'AVVERSARIA
 
 ## Da vedere (la parola c'è, la data non è provata)
@@ -29,7 +30,6 @@ Nessuna.
 - panpsichismo (De Mauro av. 1952; 150 pagine anteriori nel testo pieno, quasi tutte rumore)
 - intimismo (De Mauro 1950; 445 pagine anteriori nel testo pieno, quasi tutte rumore)
 - crocianesimo (De Mauro 1950; 102 pagine anteriori nel testo pieno, quasi tutte rumore)
-- assiologia (De Mauro 1950; 22 pagine anteriori nel testo pieno, quasi tutte rumore)
 - qualunquismo (De Mauro 1945; 9 pagine anteriori nel testo pieno, quasi tutte rumore)
 - spersonalizzazione (De Mauro 1942; 86 pagine anteriori nel testo pieno, quasi tutte rumore)
 - avanguardismo (De Mauro 1939; 66 pagine anteriori nel testo pieno, quasi tutte rumore)
@@ -42,3 +42,4 @@ Nessuna.
 - tolstoismo (De Mauro av. 1923; 238 pagine anteriori nel testo pieno, quasi tutte rumore)
 - dadaismo (De Mauro 1923; 100 pagine anteriori nel testo pieno, quasi tutte rumore)
 - fascismo (De Mauro 1919; 661 pagine anteriori nel testo pieno, quasi tutte rumore)
+- leninismo (De Mauro 1918; 138 pagine anteriori nel testo pieno, quasi tutte rumore)
