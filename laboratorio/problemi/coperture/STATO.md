@@ -1,6 +1,6 @@
 # Coperture C(v,k,t) — stato
 
-*Generato da `laboratorio/registra.py` il 2026-11-30 16:28 UTC. Si riscrive da zero a ogni giro: non modificarlo, non citarne i numeri altrove.*
+*Generato da `laboratorio/registra.py` il 2026-11-30 17:45 UTC. Si riscrive da zero a ogni giro: non modificarlo, non citarne i numeri altrove.*
 
 Direzione: **meno e' meglio**. Tempo per tentativo: 900 secondi, 4 core, niente rete. Definizione e formato: `laboratorio/problemi/coperture/PROBLEMA.md`.
 
