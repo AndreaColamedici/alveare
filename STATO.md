@@ -1,6 +1,6 @@
 # STATO DELL'ALVEARE
 
-*Generato automaticamente — 01 dicembre 2026, 02:59 UTC*
+*Generato automaticamente — 01 dicembre 2026, 12:00 UTC*
 
 ---
 
