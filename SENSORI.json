@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-01T12:00:12.467Z",
+  "timestamp": "2026-12-02T12:00:12.310Z",
   "api_totali": 126,
   "temperatura": {
-    "value": 1.29,
+    "value": 1,
     "unit": "api/giorno",
     "status": "normale",
     "status_text": "ritmo sano",
-    "recent_count": 9,
+    "recent_count": 7,
     "periodo_giorni": 7
   },
   "allarme": {
@@ -16,10 +16,10 @@
   },
   "regina": {
     "status": "in attesa",
-    "status_text": "ultimo spawn 36h fa (normale con 1 ape/giorno)",
+    "status_text": "ultimo spawn 60h fa (normale con 1 ape/giorno)",
     "last_spawn": "2026-11-30T00:00:00.000Z",
     "last_spawn_name": "Ceruleo-4",
-    "hours_since": 36,
+    "hours_since": 60,
     "ritmo": "1 ape al giorno"
   },
   "sciamatura": {
