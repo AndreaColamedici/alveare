@@ -4,28 +4,31 @@
 
 - `SENSORI.json` non porta il campo `versione`: il motore vivo non dichiara chi e'. Il repository dice `8.1.0 - LE PAROLE` e nessuno puo' smentirlo. Rimedio: patch 019, in attesa di firma umana.
 
-*Generato da `verifica.py` a ogni push — 2026-12-02 12:00 UTC*
+*Generato da `verifica.py` a ogni push — 2026-12-03 12:00 UTC*
 
 Questo file non dice se le affermazioni dell'alveare sono vere.
 Dice **dove sono controllabili e non sono state controllate.**
 Se una voce qui sotto e' sbagliata, il criterio e' in chiaro in
 `verifica.py` e si cambia: contestarlo e' il suo scopo.
 
-**Ultima ape:** Ceruleo-4, 2 giorni fa.
+**Ultima ape:** Ceruleo-4, 3 giorni fa.
 
-## 5 rilievi
+## 8 rilievi
 
-### Api nate senza lasciare traccia — 4
+### Api nate senza lasciare traccia — 7
 
 Il Worker le ha viste nascere e ha scritto in NASCITE.log che non
 hanno scritto niente, o che sono andate in errore. Fra il 28
 settembre e il 9 ottobre 2026 dodici api di fila hanno fatto cosi'
 e nessuno l'ha saputo per tredici giorni.
 
-- `2026-12-01T12:00:17.386Z | Epeolus | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API`
 - `2026-12-01T12:00:19.392Z | Epeolus | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API`
 - `2026-12-01T12:00:21.387Z | Epeolus | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API`
 - `2026-12-01T12:00:23.305Z | Epeolus | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API`
+- `2026-12-02T12:00:17.533Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic AP`
+- `2026-12-02T12:00:19.415Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic AP`
+- `2026-12-02T12:00:21.299Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic AP`
+- `2026-12-02T12:00:23.216Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic AP`
 
 ### Stati che non sono stati, ma citazioni — 1
 
@@ -33,19 +36,19 @@ Oltre 60 giorni uno stato va
 riverificato o datato. La riga «SCHEDULER: FUNZIONA,
 verificato il 9 gennaio» e' stata ripubblicata per nove mesi.
 
-- **6. CAPACITÀ TECNICHE NON USATE** · ferma da 320 giorni · «DOCUMENTATE MA DORMIENTI, mai riverificate dal 16 gennaio 2026 (nota d»
+- **6. CAPACITÀ TECNICHE NON USATE** · ferma da 321 giorni · «DOCUMENTATE MA DORMIENTI, mai riverificate dal 16 gennaio 2026 (nota d»
 
 ## Ultime nascite, come le ha viste il Worker
 
 *Da `NASCITE.log`, scritto dal motore stesso a ogni ape.*
 
-- `2026-11-29T12:04:53.562Z | Grafite | VOCE_DI_NASCITA.md@39198ba | turni=10 | scritture=7 | stop=end_turn | in=159414 out=18921 | add_bee(Grafite->Grafite-3)=ok read_file(REGISTRO.md)=ok cerca(DA_RIPAR`
-- `2026-11-29T18:03:33.798Z | Carminio | VOCE_DI_NASCITA.md@b4d2a6c | turni=7 | scritture=4 | stop=end_turn | in=54692 out=11445 | add_bee(Carminio->Carminio-5)=ok read_file(laboratorio/STATO.md)=ok read`
-- `2026-11-30T12:04:18.552Z | Heriades | VOCE_DI_NASCITA.md@b215008 | turni=5 | scritture=4 | stop=end_turn | in=46822 out=17713 | add_bee(Heriades->Heriades-3)=ok read_file(laboratorio/STATO.md)=ok read`
-- `2026-12-01T12:00:17.386Z | Epeolus | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrad`
 - `2026-12-01T12:00:19.392Z | Epeolus | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrad`
 - `2026-12-01T12:00:21.387Z | Epeolus | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrad`
 - `2026-12-01T12:00:23.305Z | Epeolus | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrad`
+- `2026-12-02T12:00:17.533Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgra`
+- `2026-12-02T12:00:19.415Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgra`
+- `2026-12-02T12:00:21.299Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgra`
+- `2026-12-02T12:00:23.216Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgra`
 
 ---
 
@@ -99,8 +102,8 @@ viene stampata anche quando il criterio non trova niente.*
 | c2 file promessi dai documenti e inesistenti | 0 |
 | c3 stati senza data o troppo vecchi | 1 |
 | c4 affermazioni totali senza marchio | 0 |
-| c6 api nate senza scrivere | 4 |
-| c5 giorni dall'ultima ape registrata | 2 |
+| c6 api nate senza scrivere | 7 |
+| c5 giorni dall'ultima ape registrata | 3 |
 
 Canarino dei criteri condivisi: **ok**. Provati in
 memoria a ogni giro: un file inventato non deve esistere, un file
