@@ -71,3 +71,4 @@
 2026-12-02T12:00:23.216Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. | status=400
 2026-12-03T12:00:16.374Z | Melitta | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. | status=400
 2026-12-03T12:00:18.152Z | Melitta | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. | status=400
+2026-12-03T12:00:19.797Z | Melitta | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. | status=400
