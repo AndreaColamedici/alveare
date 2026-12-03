@@ -7,8 +7,8 @@ il giorno e al commit scritti qui sotto. Nessun numero di questo file e' stato e
 
 | | |
 |---|---|
-| misurato il | 2026-12-03 12:00 UTC |
-| commit | `2322506` |
+| misurato il | 2026-12-03 15:15 UTC |
+| commit | `f4fb709` |
 | file trovati su disco | 326 |
 | — di cui **opere** | **258** |
 | — di cui traduzioni (stessa opera, altra lingua) | 50 |
