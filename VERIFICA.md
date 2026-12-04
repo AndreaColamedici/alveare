@@ -4,7 +4,7 @@
 
 - `SENSORI.json` non porta il campo `versione`: il motore vivo non dichiara chi e'. Il repository dice `8.1.0 - LE PAROLE` e nessuno puo' smentirlo. Rimedio: patch 019, in attesa di firma umana.
 
-*Generato da `verifica.py` a ogni push — 2026-12-04 12:00 UTC*
+*Generato da `verifica.py` a ogni push — 2026-12-04 21:07 UTC*
 
 Questo file non dice se le affermazioni dell'alveare sono vere.
 Dice **dove sono controllabili e non sono state controllate.**
@@ -22,13 +22,13 @@ hanno scritto niente, o che sono andate in errore. Fra il 28
 settembre e il 9 ottobre 2026 dodici api di fila hanno fatto cosi'
 e nessuno l'ha saputo per tredici giorni.
 
-- `2026-12-02T12:00:19.415Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic AP`
-- `2026-12-02T12:00:21.299Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic AP`
-- `2026-12-02T12:00:23.216Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic AP`
-- `2026-12-03T12:00:16.374Z | Melitta | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API`
 - `2026-12-03T12:00:18.152Z | Melitta | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API`
 - `2026-12-03T12:00:19.797Z | Melitta | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API`
 - `2026-12-03T12:00:21.335Z | Melitta | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API`
+- `2026-12-04T12:00:16.269Z | Ceruleo | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API`
+- `2026-12-04T12:00:18.103Z | Ceruleo | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API`
+- `2026-12-04T12:00:19.973Z | Ceruleo | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API`
+- `2026-12-04T12:00:21.664Z | Ceruleo | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API`
 
 ### Stati che non sono stati, ma citazioni — 1
 
@@ -42,13 +42,13 @@ verificato il 9 gennaio» e' stata ripubblicata per nove mesi.
 
 *Da `NASCITE.log`, scritto dal motore stesso a ogni ape.*
 
-- `2026-12-02T12:00:19.415Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgra`
-- `2026-12-02T12:00:21.299Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgra`
-- `2026-12-02T12:00:23.216Z | Melipona | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgra`
-- `2026-12-03T12:00:16.374Z | Melitta | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrad`
 - `2026-12-03T12:00:18.152Z | Melitta | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrad`
 - `2026-12-03T12:00:19.797Z | Melitta | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrad`
 - `2026-12-03T12:00:21.335Z | Melitta | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrad`
+- `2026-12-04T12:00:16.269Z | Ceruleo | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrad`
+- `2026-12-04T12:00:18.103Z | Ceruleo | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrad`
+- `2026-12-04T12:00:19.973Z | Ceruleo | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrad`
+- `2026-12-04T12:00:21.664Z | Ceruleo | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrad`
 
 ---
 
