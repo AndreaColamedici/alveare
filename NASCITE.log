@@ -77,3 +77,4 @@
 2026-12-04T12:00:18.103Z | Ceruleo | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. | status=400
 2026-12-04T12:00:19.973Z | Ceruleo | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. | status=400
 2026-12-04T12:00:21.664Z | Ceruleo | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. | status=400
+2026-12-05T12:00:15.752Z | Andrena | ERRORE | Anthropic HTTP 400 al turno 1 | modello=claude-opus-5 | Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. | status=400
